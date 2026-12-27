@@ -1,0 +1,12 @@
+0 = Decidi encontrar um novo parceiro Pokémon\nperto da Rota 13.
+1 = Marvelous Bridge é impressionante!\nPor isso vou descansar um pouco!
+2 = Sabia que, antes de Marvelous Bridge ser\nconstruída, havia uma garota que sempre{BE00}\nbrincava com Abra por aqui.{BE01}\nEla era cheia de energia...
+3 = O que as pessoas compram na\nmáquina de venda?{BE01}\nSó fico verificando isso...\nEssa é a minha vida.
+4 = Ei, você!\nNão quer tentar uma Batalha Tripla?
+5 = Batalhas Triplas são batalhas com\ntrês Pokémon!{BE01}\nPrepare três Pokémon\npara batalhar, por favor!
+6 = Você é um Treinador e mesmo assim não está\npreparado para uma batalha?
+7 = Dizem que a sorte favorece\na mente preparada.
+8 = Quero pesquisar um método eficaz\nde luta para Batalhas Rotativas.{BE01}\nVocê toparia batalhar comigo?
+9 = A Batalha Rotativa é um novo tipo\nde batalha com três Pokémon.{BE01}\nPrepare pelo menos três Pokémon\npara batalhar!
+10 = Se você é Treinador, deveria ser\nmais agressivo.
+11 = Agora dá para fazer Batalhas Rotativas\ncom seus amigos!

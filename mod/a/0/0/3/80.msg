@@ -1,0 +1,15 @@
+0 = Sequência de vitórias atual: {0203:0000}!{BE01}\nPróximo vagão: Nº {0200:0001}.\nContinuar batalhando?
+1 = CONTINUAR
+2 = RECORDE
+3 = DESCANSAR
+4 = DESISTIR
+5 = Cancelar seu desafio?
+6 = Salvar e sair do jogo?
+7 = Salvando...\nNão desligue o console.
+8 = Apagar seu Vídeo de Batalha atual e\nsalvar a última batalha?
+9 = Aguardando a escolha do seu amigo.
+11 = Você escolheu desistir\ndeste desafio.
+12 = Salvando seu Vídeo de Batalha...\nNão desligue o console.
+13 = A batalha de {0100:0000} foi salva como\num Vídeo de Batalha.
+14 = Gostaria de salvar a última batalha como\nseu Vídeo de Batalha?
+15 = Comunicando. Aguarde...

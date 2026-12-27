@@ -1,0 +1,17 @@
+0 = CAIXA DE CORREIO
+1 = 
+2 = 
+3 = 
+4 = 
+5 = LER
+6 = APAGAR
+7 = DAR
+8 = CANCELAR
+9 = O que você quer fazer com\na Carta de {0100:0000}?
+10 = A mensagem será perdida.\nTudo bem?
+11 = A mensagem foi apagada.
+12 = Deixar um Pokémon segurar esta Carta?
+13 = A mensagem da Carta foi apagada,\ne ela foi guardada na Mochila.
+14 = Sua Mochila está cheia...\nA Carta foi descartada.
+15 = SIM
+16 = NÃO

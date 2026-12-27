@@ -1,0 +1,17 @@
+0 = Oi! Você tem um Pokémon chamado\n{0101:0000}?{BE01}\nQuer trocar seu {0101:0000}\npelo meu {0101:0001}?
+1 = Uau. Valeu!\nEntão, vamos trocar!{BE01}
+2 = Oba! Cuide bem do meu\n{0101:0001}!{BE01}\nVou cuidar bem do seu {0101:0000}!
+3 = Queria trocar por um {0101:0000}...
+4 = Tudo bem se não quiser...{BE01}\nMas, se mudar de ideia, vamos\ntrocar Pokémon!
+5 = Graças aos nossos Pokémon,\nnós viramos amigos!
+6 = O {0102:0000} que recebi de você\ncresceu e ficou muito forte!{BE01}\nVamos batalhar!
+7 = Oba! Vou mostrar como treinei\neste Pokémon!{BE01}
+8 = Quero mostrar como o {0102:0000}\ncresceu...
+9 = Me diverti muito!{BE01}\nTroquei meu Pokémon pelo seu e,\npara completar, batalhamos.{BE01}\nFico tão feliz com os Pokémon!
+10 = Ora, que Treinador encantador!\nQue Pokémon você tem?{BE01}\nAh, seu {0101:0000}...{BE01}
+11 = Ele é muito apegado a você!\nDeve estar feliz ao seu lado.
+12 = Ele gosta um pouquinho de você...\nÉ mais ou menos isso.
+13 = Hmm...\nTalvez ainda leve um tempo.
+14 = Fshh, fshh!
+15 = Puf...
+16 = Pokémon recebidos por troca\ncrescem depressa. Mas cuidado!{BE01}\nSe um Pokémon trocado ficar forte demais,\nele não vai obedecer.{BE01}\nMas, se tiver muitas Insígnias,\ntudo bem.

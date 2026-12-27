@@ -1,0 +1,9 @@
+0 = Deoxys está reagindo ao meteoro...{BE01}\nQuer aproximar o Deoxys\nda sua equipe do meteoro?
+1 = Qual Deoxys você quer\naproximar do meteoro?{BE01}
+2 = O Pokémon não está reagindo\nao meteoro.
+3 = O Ovo não está reagindo\nao meteoro.
+4 = {0102:0000} mudou e agora tem\natributos equilibrados!
+5 = {0102:0000} mudou e agora tem\natributos superiores para ataque!
+6 = {0102:0000} mudou e agora tem\natributos superiores para defesa!
+7 = {0102:0000} mudou e agora tem\nmais Velocidade!
+8 = Há um meteoro que caiu do espaço...

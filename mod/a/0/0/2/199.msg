@@ -1,0 +1,17 @@
+0 = Normal
+1 = Lutador
+2 = Voador
+3 = Veneno
+4 = Terra
+5 = Pedra
+6 = Inseto
+7 = Fantasma
+8 = Aço
+9 = Fogo
+10 = Água
+11 = Planta
+12 = Elétrico
+13 = Psíquico
+14 = Gelo
+15 = Dragão
+16 = Sombrio

@@ -1,0 +1,9 @@
+0 = Ele vai esquecer a frase que sabe agora.\nTudo bem?
+1 = Aperte o Botão A e depois fale\nno microfone.{BE01}
+2 = {0102:0000} aprendeu uma frase nova!{BE01}
+3 = {0102:0000} não conseguiu aprender\numa frase nova.{BE01}
+4 = 
+5 = 
+6 = Preparando o microfone...
+7 = SIM
+8 = NÃO

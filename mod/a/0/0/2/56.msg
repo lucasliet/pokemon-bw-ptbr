@@ -1,0 +1,9 @@
+0 = Um pouco de tudo
+1 = Estudante
+2 = Funcionário de escritório
+3 = Criador
+4 = Autônomo
+5 = Funcionário público
+6 = Responsável pelo lar
+7 = Artista
+8 = Sem emprego fixo

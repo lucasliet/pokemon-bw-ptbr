@@ -1,0 +1,1 @@
+0 = {0100:0000} verificou o PC!{BE01}\nNoções básicas de Pokémon...{BE01}\nNeste mundo, as pessoas vivem\nlado a lado com os Pokémon.{BE01}\nAs pessoas que batalham com Pokémon são\nchamadas de Treinadores Pokémon.

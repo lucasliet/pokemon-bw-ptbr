@@ -1,0 +1,9 @@
+0 = Bianca: Oooi, {0100:0000}!{BE01}\nVocê lembra da promessa que fez\npelo Xtransceiver, né?{BE01}\nEntão, vamos direto para a nossa\nbatalha Pokémon!{BE01}
+1 = Bianca: Olá, {0100:0000}!{BE01}\nVocê lembra da promessa que fez\npelo Xtransceiver, né?{BE01}\nEntão, vamos direto para a nossa\nbatalha Pokémon!{BE01}
+2 = Mas, antes disso...{BE01}
+3 = Disseram que a gente pode batalhar com\nPokémon no portão, desde que tome cuidado{BE00}\npara não quebrar o painel de avisos.{BE01}\nA Bianca nova e melhorada chegou!\nDessa vez vai dar tudo certo!{BE01}\nVamos recomeçar nossa batalha Pokémon!{BE01}
+4 = Bianca: Eu nunca vou ser uma Treinadora\nforte como você, o Cheren ou a Iris, mas...{BE01}\nSabe, desde que saímos de Nuvema Town,\nconheci muita gente e tenho{BE00}\npensado no que quero fazer da vida!{BE01}\nOlhando por esse lado, os Pokémon\nme deram muitas experiências novas.{BE01}
+5 = Ter meu Pokémon roubado foi duro,\nme senti muito insegura...{BE01}\nMas ainda bem que fui!{BE01}\nAprendi muito nesta jornada.\nE aprendi que estar com{BE00}\nPokémon é muito importante!{BE01}\nEspero ver você logo de novo!\nTchau, tchau, {0100:0000}!{BE01}
+6 = Talvez eu tente encontrar um\nPokémon na Rota 4 para capturar!
+7 = A Rota 4 é longa!\nTenha cuidado se pretende seguir por ela!
+8 = Nimbasa City fica no final\nda Rota 4.

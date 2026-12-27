@@ -1,0 +1,17 @@
+2 = Quer salvar o jogo?
+4 = Salvando...\nNão desligue o console.
+5 = {0100:0000} salvou o jogo.
+7 = Erro ao salvar.{BE01}
+8 = Já existe um arquivo de jogo salvo.\nNão é possível salvar.{BE01}\nConsulte o Manual de Instruções\npara detalhes.{BE01}\nPressione Cima + SELECT + Botão B na\ntela de título para apagar{BE00}\no arquivo de jogo salvo atual.
+9 = Já existe um arquivo salvo.\nNão é possível salvar.{BE01}\nConsulte o Manual de Instruções\npara mais detalhes.{BE01}\nPressione Para Cima + SELECT + Botão B na\ntela de título se quiser apagar{BE00}\no arquivo salvo atual.{BE01}
+10 = Salvando muitos dados...\nNão desligue o console.
+14 = Não é possível salvar o jogo\nenquanto você está no mundo de alguém{BE00}\nou enquanto alguém está no seu mundo.
+15 = Parece que você está se conectando\ncom alguém. Deseja desconectar?
+16 = Encerrando a comunicação.\nAguarde.
+19 = Primeiro, vamos restaurar seus Pokémon\na plena saúde.
+20 = Visite um Centro Pokémon quando os PS\ndo seu Pokémon estiverem baixos.{BE01}\nSe planeja viajar bastante,\nvocê deve comprar Poções{BE00}\nna Loja Pokémon.{BE01}\nBoa sorte, Treinador!
+21 = Prontinho, todos felizes e saudáveis!{BE01}\nBoa sorte e se cuide!
+22 = As comunicações sem fio estão DESLIGADAS.\nAtive as comunicações sem fio{BE00}\nnas Configurações do Sistema.{BE00}\nCódigo de erro: 50699{BE01}
+24 = As palavras de Juniper ecoaram...\n{0100:0000}! Há um lugar e uma hora{BE00}\npara tudo! Mas não agora.
+25 = Você não pode descer da Bike aqui.
+26 = Não há nenhum Pokémon\ncom uma Fita na sua equipe.

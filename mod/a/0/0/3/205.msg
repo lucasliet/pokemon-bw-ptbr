@@ -1,0 +1,11 @@
+0 = Bronius: Quando eu vi você em Castelia,\nnão liguei para a sua existência.{BE01}\nAqui na Chargestone Cave,\no Ghetsis testou a sua capacidade...{BE01}\nMais uma vez, vamos testá-lo\npara descobrir o que você é.{BE01}\nEquipe Plasma, apareçam!{BE01}
+1 = Equipe Plasma: Bronius dos Sete Sábios,\neu vou derrubar esse pirralho!{BE01}
+2 = Equipe Plasma: Esse pirralho é de verdade!{BE01}
+3 = Equipe Plasma: Por sua causa, agora sou\nmembro ex-Equipe Plasma.{BE01}\nSer um ex não soa legal, não é?\nComo você vai me compensar por isso?{BE01}
+4 = Equipe Plasma: Um membro ex-Equipe Plasma\nvira um Treinador Pokémon comum...{BE00}\nEste foi aquele momento.{BE01}
+5 = Bronius: Os Pokémon da nossa Equipe\nPlasma também lutam por seus Treinadores.{BE01}\nEra tão óbvio que eu não percebi...\nObrigado por me lembrar disso.{BE01}\nAqui, quero que aceite isto.{BE01}
+6 = Bronius: Os Pokémon dão o melhor de si\npor seus Treinadores mesmo feridos.{BE01}\nSerá que meu senhor N entende\no que isso significa?{BE01}
+7 = Looker: Falando em Equipe Plasma...{BE01}\nSou um oficial da\nPolícia Internacional,{BE00}\nentão seria prudente da sua parte{BE00}\ncompartilhar tudo que sabe.{BE01}
+8 = Bronius: Aqueles que deixaram a Equipe\nPlasma e agem com respeito e{BE00}\ncompreensão para com os Pokémon...{BE01}\nA eles, por favor, perdoem!\nMas aqueles que não tratam os{BE00}\nPokémon com bondade e honestidade...{BE00}\nAté eu nunca vou perdoá-los!{BE01}
+9 = Looker: Realmente, agradeço!{BE01}\nBom, deixando Ghetsis de lado, ainda\nresta {0200:0000} dos{BE00}\nSete Sábios à solta.{BE01}\nSeus pensamentos mais íntimos,\nseus maiores sonhos...{BE00}\nEu devo e vou descobri-los!{BE00}\nMais uma vez, um breve adeus!{BE01}
+10 = Looker: Obrigado!{BE01}\n{0100:0000}, há algo\nsobre o que precisamos conversar.{BE01}\nUm relatório foi recebido. Por mim. Longe\ndaqui, houve um avistamento de uma pessoa{BE00}\nparecida com N e--um Pokémon dragão.{BE01}\nPreciso ir imediatamente confirmar\ntoda essa confirmação do relatório.{BE00}\nNos veremos de novo, e em breve!{BE01}

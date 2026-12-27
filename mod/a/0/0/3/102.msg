@@ -1,0 +1,9 @@
+0 = Bom...{BE01}\nAcho que está na hora de ver pessoalmente\no que há nas suas habilidades que fez uma{BE00}\nLíder de Ginásio como a Elesa se{BE00}\ninteressar tanto por você.{BE01}
+1 = Mrrrmph. Entendi. Mas não gostei nada!{BE01}\nPra uma criança, você tem um estilo de\nbatalha imponente.{BE01}\nSei que você tem gente que consegue\ndespertar seu potencial.{BE01}\nMrmph.\nAqui! Pegue isto!{BE01}
+2 = {0100:0000} recebeu a Insígnia Terremoto\ndo Clay!{BE01}
+3 = Então esta é sua quinta Insígnia, é?{BE01}\nSe for isso, Pokémon até o Nv. 60\nvão obedecer você.{BE01}\nE também vou te dar esta MT.{BE01}\n...Bom, era o plano, mas acabei de\nlembrar que tem algo que eu quero.{BE01}\nEspere na frente da caverna no fim da\nRota 6, pode ser?
+4 = Clay: Qual o problema?{BE01}\nVá esperar na frente da caverna no fim\nda Rota 6!
+5 = Eu não sei quanto potencial você tem,\nmas se acha que pode ir, vá aonde for,{BE00}\ne se acha que pode fazer alguma coisa,{BE00}\ncontinue fazendo.{BE01}\nFaça as coisas do seu jeito!\nDecida seus próprios limites.
+6 = Clay: Mrrmph! Você, é?\nLembra do que eu disse?{BE01}\nSe acha que pode ir, vá aonde for,\ne se acha que pode fazer alguma coisa,{BE00}\ncontinue fazendo.{BE01}\nFaça as coisas do seu jeito!\nDecida seus próprios limites.
+7 = Este elevador não pode subir mais!
+8 = Este elevador não pode descer mais!

@@ -1,0 +1,9 @@
+0 = Quer subir?
+1 = Preciso revistar você.{BE01}\nRevistando...\nRevistando... Só mais uma vez...{BE01}
+2 = Você não parece ter\nnada suspeito.{BE01}\nTudo bem! Pode passar.{BE01}
+3 = Tudo bem! Pode passar.
+4 = ...Certo. Então tudo bem.
+5 = ...Certo. Então tudo bem.{BE01}
+6 = Fui convidado para uma festa, mas a pessoa\nem frente ao elevador quer{BE00}\nme revistar.{BE01}\nOu será coisa da minha cabeça?
+7 = Conversei com um monte de gente lá em cima.\nFoi divertido!
+8 = De onde você é?{BE01}\nSério? Você é de Nuvema Town?\nÉ um lugar ótimo!

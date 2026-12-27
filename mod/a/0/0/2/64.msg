@@ -1,0 +1,14 @@
+0 = Carregando...\nAguarde um momento.
+1 = O jogo inserido não é compatível.\nDesligue o console, insira um\njogo compatível e tente novamente.{BE01}
+2 = Salvando...\nNão desligue o console.
+3 = O jogo foi salvo. {BE02:003C}
+4 = O Relocator será fechado.\nDesligue o console.
+5 = Não foi possível acessar os dados salvos.\nO Relocator será fechado.{BE01}
+6 = Não foi possível conectar\nao outro sistema DS.{BE01}
+7 = Falha ao salvar...\nO Relocator será fechado.{BE01}
+8 = O Relocator está ativado.\nProcurando Pokémon...\n\nAguarde um momento.
+9 = 
+10 = 
+11 = SIM
+12 = NÃO
+13 = デバッグROM\nDP　Y\nPT　X\nGS　A

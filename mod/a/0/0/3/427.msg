@@ -1,0 +1,10 @@
+0 = {0101:0000} está\nse mexendo cheio de energia!
+1 = {0101:0000} parece feliz\nem conhecer {0100:0001}!{BE01}
+2 = {0101:0000} parece querer\nentrar na equipe de {0100:0001}...{BE01}
+3 = Gostaria de adicionar\no Pokémon à sua equipe?
+4 = Gostaria que {0101:0000}\nfosse para a Clareira Mais Profunda?
+5 = Não há mais espaço na Clareira Mais\nProfunda, então {0101:0000} não pôde ir!
+6 = Gostaria que {0101:0000}\nfosse para a Clareira da Floresta?
+7 = Não há mais espaço na Clareira da\nFloresta, então {0101:0000} não pôde ir!
+8 = {0101:0000} foi para\na Clareira Mais Profunda!{BE01}
+9 = {0101:0000} foi para\na Clareira da Floresta!{BE01}

@@ -1,0 +1,2 @@
+0 = Ah, nosso jovem andarilho!\nEstá surpreso?{BE01}\nEste castelo é a base\ndo saber científico da Equipe Plasma...{BE00}\nnão, de Ghetsis dos Sete Sábios!{BE01}\nÉ uma manifestação do conhecimento!
+1 = Ha ha! Agora podemos até invadir\no Sistema de Armazenamento de cada{BE00}\nTreinador pelo PC!{BE01}\nSe nosso rei quiser, podemos roubar todos\nos Pokémon de uma Caixa de PC e depois{BE00}\nsoltar todos eles!

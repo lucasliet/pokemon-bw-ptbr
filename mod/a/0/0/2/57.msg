@@ -1,0 +1,7 @@
+0 = TREINADORES SUCESSIVOS
+1 = Classificação {0201:0000}
+2 = Número do Trem {0202:0001}
+3 = LOCAL
+4 = {0124:0002}
+5 = {0125:0003}
+6 = FALA DO TREINADOR

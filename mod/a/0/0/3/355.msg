@@ -1,0 +1,1 @@
+0 = Quando fui buscar o Pokémon\nque deixei na Creche Pokémon,{BE00}\nele tinha aprendido golpes diferentes{BE00}\ndos que sabia quando eu o deixei lá!{BE01}\nPokémon só podem aprender quatro golpes,\nentão é bom tomar cuidado!

@@ -1,0 +1,12 @@
+0 = Cheren: {0100:0000}!{BE01}\nComo nós dois temos a Insígnia Jato agora,\nvamos ver qual de nós é mais forte!{BE01}
+1 = Alder: Foi uma ótima batalha Pokémon!{BE01}\nFico feliz em ver que vocês dois estão\ncrescendo como Treinadores!{BE01}
+2 = Cheren: Se não é o Campeão, Alder.\nEu sou fraco, então perdi!{BE01}\n...E, sinceramente, me incomoda o senhor\nchamar isso de ótima batalha apesar disso.{BE01}
+3 = Alder: Ah, sinceramente, Cheren.{BE01}\nAceite o elogio sem a observação\nmordaz.{BE01}\nJá te perguntei isso antes, mas o que\nvocê pretende fazer depois de ficar forte?{BE01}
+4 = Cheren: Se eu ficar forte e me tornar um\nCampeão, essa será a razão da minha{BE00}\nexistência.{BE00}\nQuero provar que estou realmente vivo.{BE01}
+5 = Alder: Hmmm...\nVocê me lembra o Marshal.{BE01}\nClaro, ter algo que você quer\nse tornar é importante.{BE01}\nMas o que é ainda mais importante\né o que faz com o seu novo poder.{BE01}\nDe qualquer forma, aceite isto!{BE01}
+6 = Aqui--você também.{BE01}
+7 = Alder: Se usar o golpe Surfar, você\npode atravessar a água.{BE01}\nNos veremos de novo, jovens Treinadores.{BE01}\nNão se esqueçam das necessidades\ndos Pokémon ao seu lado!{BE01}
+8 = Cheren: O que faço com meu poder...{BE01}\nAinda não sei a resposta. Primeiro, quero\nme tornar um Treinador forte para que{BE00}\ntodos reconheçam esse poder!{BE01}
+9 = {0100:0000}...\nDa próxima vez, eu vou vencer!{BE01}
+10 = Você é {0100:0000}, não é?{BE01}\nSurpreso que eu saiba?\nO Clay me contou.{BE01}\nOpa! Para entrar na Twist Mountain,\nvocê precisa de uma Insígnia de Ginásio{BE00}\ndo Ginásio de Mistralton!{BE01}\nOs Pokémon selvagens aqui são mais\nfortes. Você precisa estar pronto!
+11 = Twist Mountain adiante.\nCuidado com os Pokémon selvagens.

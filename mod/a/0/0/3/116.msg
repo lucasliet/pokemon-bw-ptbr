@@ -1,0 +1,16 @@
+0 = Quando você usa o golpe Voar, pode\nvoltar a um Centro Pokémon{BE00}\nque você já tenha visitado.{BE01}\nMas, se os Pokémon não souberem seus\ndestinos, eles não conseguem voar até lá!
+1 = Como entendo muito de aviões,\neu consigo dar manutenção neles!{BE01}\nComo entendo muito de Pokémon,\neu consigo ser forte!
+2 = Para os lugares que não consigo\nalcançar, peço ajuda a Pokémon do{BE00}\ntipo Voador ou Psíquico às vezes.{BE01}\nNão consigo nem imaginar\nmeu dia a dia sem Pokémon.
+3 = Chulululuwa!
+4 = Graças a esta torre de controle, os aviões\npodem voar com segurança no céu, onde{BE00}\nnão há estradas.{BE01}\nDisso, tiro esta lição: Se os Treinadores\nguiarem bem os Pokémon, os Pokémon{BE00}\nvão se sentir seguros e lutar bem.
+5 = Meu sonho era me tornar piloto e\nvoar para longe, bem longe...{BE00}\nAinda tenho esse sonho no coração.
+6 = Bem-vindo à cidade do céu, Mistralton!\nFique com isso como lembrança!{BE01}
+7 = Se um Pokémon segurar um item chamado\nSharp Beak, seus golpes do tipo Voador{BE00}\nficarão mais poderosos!
+8 = Olá!{BE01}\nEntregue muita carga rapidamente!\nAqui é o Serviço de Carga Mistralton.
+9 = Doces, o lindo Sweet Heart! ♪ Verifica\nos sentimentos entre duas pessoas.{BE01}\nSe forem um ótimo par, podem se encantar\npelo Sweet Heart! ♪{BE00}\nSweet Heart, tão doce que derrete! ♪{BE01}
+10 = Ah, hã, é você?\nVocê tem Sweet Heart!{BE01}\nVocê aceitaria trocar dez pedaços do seu\nSweet Heart pela minha Heart Scale?
+12 = Se você trouxer muitos Sweet Hearts,\neu troco por algo que deixe você feliz!
+13 = Iuhuuu!\nTenho muito do seu coração!{BE01}
+14 = Ah... Que pena.\nQue pena enorme!{BE01}\nVocê deve ter muitas\nHeart Scales já.
+15 = Tá bom...\nAh, que pena.
+16 = Entregou os Sweet Hearts e recebeu\n{0109:0000} em troca.{BE01}

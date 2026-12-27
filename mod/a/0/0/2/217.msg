@@ -1,0 +1,17 @@
+0 = Nenhum
+1 = Baden-Württemberg
+2 = Bayern
+3 = Berlin
+4 = Brandenburg
+5 = Bremen
+6 = Hamburg
+7 = Hesse
+8 = Mecklenburg-West Pomerania
+9 = Lower Saxony
+10 = North Rhine-Westphalia
+11 = Rhineland-Palatinate
+12 = Saarland
+13 = Saxony
+14 = Saxony-Anhalt
+15 = Schleswig-Holstein
+16 = Thuringia

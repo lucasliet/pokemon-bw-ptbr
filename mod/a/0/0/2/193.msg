@@ -1,0 +1,1 @@
+0 = {0100:0000}!{BE01}\nÉ a mamãe!\nComo vão as coisas?{BE01}\nVocê e seus Pokémon estão se dando bem\ne curtindo a jornada até agora?{BE01}\nQueria falar com você, então liguei,\nmas vou desligar{BE00}\no Xtransceiver agora.{BE01}

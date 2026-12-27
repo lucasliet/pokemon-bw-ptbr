@@ -1,0 +1,1 @@
+0 = Como parte do plano dele de tirar os\nPokémon das pessoas, o meu senhor{BE00}\nN confiou alguns Pokémon a mim.{BE01}\nTenho passado tempo com eles...\ne acho que não quero me separar deles.{BE01}\nTalvez eu não sirva pra Equipe Plasma.

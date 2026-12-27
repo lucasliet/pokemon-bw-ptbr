@@ -1,0 +1,17 @@
+0 = Boas-vindas ao Royal Unova!{BE01}\nA paisagem é deslumbrante,\nas batalhas são empolgantes.{BE01}\nA passagem custa $1.000.\nGostaria de embarcar?
+1 = O Royal Unova parte uma vez por dia,\nsomente à noite.{BE00}\nÉ um navio de cruzeiro.{BE01}
+2 = O Royal Unova só opera\nà noite.{BE00}\nPor favor, volte outra vez.
+3 = Sinto muito, você não tem dinheiro\nsuficiente. Por favor, volte outra vez.
+4 = A passagem custa $1.000.\nGostaria de embarcar?
+5 = O navio passa sob uma grande ponte\nchamada Skyarrow Bridge, na região de{BE00}\nUnova, depois dá meia-volta na Marvelous{BE00}\nBridge e retorna a Castelia City.{BE01}\nAvisaremos quando for hora de partir,\nsoando o apito cinco vezes.{BE01}
+6 = Do convés do mundialmente famoso Royal\nUnova, aprecie uma vista espetacular.{BE01}\nE as cabines dos passageiros estão cheias\nde Treinadores que adoram batalhar.{BE01}\nAproveite tanto a vista\nquanto as batalhas!{BE01}\nComo o C-Gear pode interferir nos sinais\nde rádio ou instrumentos do navio,{BE00}\npedimos que não o utilize.{BE00}\nAgradecemos.{BE01}
+7 = O C-Gear será desligado.\nTudo bem?
+8 = Partiremos do porto em breve.\nBoa viagem!{BE01}
+9 = Claro.\nVolte sempre.
+10 = Agradecemos por navegar conosco no\nRoyal Unova.{BE01}\nTenha um ótimo dia!
+11 = Estamos fechados por hoje.\nPor favor, volte amanhã.
+12 = Parabéns!{BE01}\nVocê derrotou todos os Treinadores\ndo navio!{BE01}\nPor favor, aceite este prêmio.{BE01}
+13 = O Royal Unova está em preparação.{BE01}\nTrabalhamos duro para deixar o navio\npronto para grandes Treinadores.
+14 = Embarcar
+15 = Sobre o Navio
+16 = Cancelar

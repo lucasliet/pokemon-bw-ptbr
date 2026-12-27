@@ -1,0 +1,12 @@
+0 = {0100:0000} obteve {FF00:0002}{0109:0001}{FF00:0000}!
+1 = {0100:0000} obteve o {FF00:0002}{0109:0001}{FF00:0000}!
+3 = {0100:0000} encontrou\n{0109:0001} {0107:0002}!
+4 = {0100:0000} encontrou {FF00:0002}{0109:0001}{FF00:0000}!
+5 = {0100:0000} encontrou {FF00:0002}{0109:0001}{FF00:0000}!
+6 = {0100:0000} encontrou\n{0109:0001} {0107:0002}!
+7 = Que pena! Não há mais espaço para\n{0109:0000}!{BE01}
+8 = Que pena! Não há mais espaço para\n{0109:0000}!
+10 = {0100:0000} guardou {0109:0001} na\nCaixa de {FF00:0002}{0112:0002}{FF00:0000}.{BE01}
+11 = {0100:0000} guardou {0109:0001} na\nCaixa de {FF00:0002}{0112:0002}{FF00:0000}.
+13 = Você encontra um bilhete no item.{BE01}\n“Por favor, aproveite bem este item\ndurante sua aventura! Atenciosamente,{BE01}\n{0100:0003}" Parece que {0100:0003} escondeu o item.
+14 = Que pena! A Mochila está cheia!\n{0100:0000} desistiu do item escondido.

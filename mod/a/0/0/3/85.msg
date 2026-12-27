@@ -1,0 +1,11 @@
+0 = Atletas profissionais ficam tão atraentes\ndurante um jogo!
+1 = Dá para ver como esses profissionais são\nbons só de assistir ao treino.
+2 = Quero ser alguém bom no\nfutebol americano e nas batalhas Pokémon!
+3 = Quero ser alguém bom no\nbeisebol e nas batalhas Pokémon!
+4 = Quero ser alguém bom no\nfutebol e nas batalhas Pokémon!
+5 = No campo, eles levam o jogo a sério!
+6 = Só uma bola já faz pessoas e\nPokémon sorrirem.{BE01}\nEsportes são coisas maravilhosas!
+7 = Iiiih! Vira pra cááá!
+8 = Aí!\nAí, vira assim!
+9 = Ficar seguindo a bola pra direita\ne pra esquerda me dá tontura.
+10 = Uhuuuuuul!

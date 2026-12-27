@@ -1,0 +1,5 @@
+0 = ITENS
+1 = MEDICINA
+2 = MTs e MOs
+3 = BAGAS
+4 = ITENS CHAVE

@@ -1,0 +1,17 @@
+0 = {0102:0000} parece querer sair da\nPoké Ball!{BE01}\nQuer deixá-lo sair?
+1 = A Poké Ball parou de se mexer...
+2 = {0102:0000} saiu pulando!{BE01}
+3 = Uau! Esse Pokémon! Não pode ser...{BE01}\nUma juba vermelha brilhante... e uma cauda\nexuberante... e um chifre único e nobre!{BE01}\nÉ exatamente igual à antiga lenda!{BE01}
+4 = Há muito tempo, uma guerra entre pessoas\ncomeçou um incêndio intenso nesta{BE00}\nfloresta, um jovem Pokémon ficou separado{BE00}\ndos pais.{BE01}\nCobalion, Terrakion e Virizion\nse uniram para cuidar deste Pokémon.{BE01}
+5 = Os três agiram como seus pais e\nensinaram o conhecimento e os golpes{BE00}\nde que ele precisava para sobreviver...{BE01}
+6 = O jovem Pokémon cresceu rápido, e\ndesenvolveu um poder que superava{BE00}\nseus três cuidadores.{BE01}\nPorém... Um dia, esse Pokémon\ndesapareceu da floresta.{BE01}\nNinguém sabe o motivo. Mas, quando\neu penso nisso... Os jovens são sempre{BE00}\nimprudentes e atraídos pela aventura...{BE01}
+7 = Parece que todos estão felizes por se\nreencontrarem!{BE01}\nSerá que os três estão tentando\nensinar algo ao Keldeo?{BE01}
+8 = Cobalion, Terrakion e Virizion estão\ntentando ensinar a {0102:0000}{BE00}\no novo golpe Espada Secreta!{BE01}\nEnsinar Espada Secreta a {0102:0000}?
+12 = Se não fosse por você, estes Pokémon\nnunca teriam conseguido se reencontrar{BE00}\naqui nesta floresta que guarda tantas{BE00}\nlembranças para eles.{BE01}\nEles estão muito felizes\npor terem achado um Treinador como você.{BE01}
+13 = Parece que está procurando os três\nPokémon lendários que o criaram:{BE00}\nCobalion, Terrakion e Virizion.{BE01}\nTalvez algo aconteça se você trazê-los\npara cá também...{BE01}
+14 = Como criar o Keldeo é com você...{BE01}\nÀs vezes é preciso pensar com cuidado\nem vez de agir por impulso{BE00}\nno calor do momento.{BE01}
+15 = Para o Keldeo e para os três Pokémon\nlendários da região de Unova -- Cobalion,{BE00}\nTerrakion e Virizion -- esta floresta{BE00}\ntem um significado especial.{BE01}\nSeria bom que você soubesse\nesta história também.{BE01}\nVocê se importaria de ouvir a história\nde um velho por um momento?{BE01}
+16 = Para ensinar este golpe ao Keldeo,\nvocê precisa trazer Cobalion, Terrakion,{BE00}\ne Virizion.{BE01}
+17 = Floresta verdejante e águas límpidas...\nPara os Pokémon, aqui é um paraíso.{BE01}\nTambém é muito importante para as pessoas,\nentão quero cuidar muito bem dela!
+18 = Quer ensinar este golpe ao Keldeo\nmais uma vez?
+19 = Quando você não consegue fazer algo que\nqueria, isso fica na memória, pode crer.{BE01}

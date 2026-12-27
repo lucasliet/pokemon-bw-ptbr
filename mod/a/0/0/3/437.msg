@@ -1,0 +1,14 @@
+0 = Professora Juniper: Este é um\nCentro Pokémon!{BE01}\nVocê não se sente melhor assim que\natravessa a porta?{BE01}\nEntão, vamos começar o seu passeio!{BE01}
+1 = Bianca: Ei, espera por mim!{BE01}
+2 = Professora Juniper: Um Centro\nPokémon é um lugar realmente incrível!{BE01}\nSabe por quê?\nPorque seus Pokémon podem ser curados!{BE00}\nE, além disso, é totalmente gratuito!{BE01}\nUm Centro Pokémon é o\nmelhor amigo do Treinador!{BE01}\nAqui, {0100:0000}, experimente.
+3 = Professora Juniper: Ei, {0100:0000}.\nPara onde você está indo?{BE01}\nMe faz um favor e fale com a moça do\nbalcão. Peça para ela pegar seus Pokémon.{BE01}
+4 = Professora Juniper: Você deveria estar\nfalando com a moça do balcão, não comigo...
+5 = Bianca: Tudo o que você precisa fazer\né entregar seus Pokémon a ela, {0100:0000}.
+6 = Professora Juniper: Certo. Agora que seus\nPokémon descansaram, vou mostrar como{BE00}\nusar o PC em um Centro Pokémon.{BE01}
+7 = Professora Juniper: Este é o PC.\nÉ gratuito para qualquer Treinador usar.{BE01}\nVocê pode guardar Pokémon nas suas Caixas\ndo PC ou selecionar Pokémon guardados nas{BE00}\nsuas Caixas do PC para levar com você.{BE01}\nAlém disso, se você capturar um Pokémon\nquando já tiver seis viajando{BE00}\ncom você, o que acabou de capturar é{BE00}\nenviado automaticamente para a rede do PC!{BE01}\nSurpreendente, não é? Até impressionante.\nTem mais uma coisa legal.{BE01}\nSe você escolher o meu PC, eu avalio\no progresso que você fez na sua Pokédex!{BE01}
+8 = Bianca: Professora...{BE01}\nDiz “PC de Alguém”\nna tela. Quem é Alguém?{BE01}
+9 = Professora Juniper: Muito bem, Bianca.\nÓtima observação!{BE01}\nBoa pergunta, mas por enquanto,\nignore isso e{BE00}\nsiga em frente e use o PC.{BE01}\n“Alguém” é quem criou\no Sistema de Armazenamento Pokémon.{BE01}\n...Alguém que você um dia\nvai conhecer! Certo, vamos em frente!{BE01}
+10 = Professora Juniper: Agora, esta é a\nLoja Pokémon.{BE01}\nAqui é o lugar para comprar itens úteis e\nvender os que você não precisa mais!{BE01}\nAquele cavalheiro ali vai\najudar você com um sorriso!{BE01}
+11 = Professora Juniper: Então,\nvamos terminar por aqui.{BE01}\nJá ensinei as noções básicas\nde ser um Treinador!{BE01}\nVou voltar para Nuvema Town.{BE01}\nUma última coisa...{BE01}\nQuando chegar a Striaton City,\nconheça a inventora Fennel.{BE01}\nEla é amiga minha de longa data,\nsei que vai ajudar você!{BE01}\nBoa sorte! Que suas viagens\nsejam a aventura de uma vida!{BE01}
+12 = Bianca: Ah! O que eu deveria comprar?{BE01}\nPotions e Poké Balls são definitivamente\nimportantes. Hmmm... deixa eu pensar...{BE01}
+13 = Não esqueça de salvar tudo o que\naconteceu até aqui antes de se esquecer.{BE00}\nDepois, você pode fazer uma pausa.

@@ -1,0 +1,12 @@
+0 = Há uma partida de tênis\nna Quadra Pequena agora!
+1 = Os tenistas estão treinando\nna Quadra Pequena agora!{BE01}\nDá para assistir ao treino!
+2 = Há um jogo de basquete\nna Quadra Pequena agora!
+3 = Os jogadores de basquete estão treinando\nna Quadra Pequena agora!{BE01}\nDá para assistir ao treino!
+4 = Adoramos esportes. Ver os jogos\né ótimo, mas também gostamos de{BE00}\nassistir aos treinos!
+5 = Novas modalidades de basquete e tênis,\ncriadas por pessoas e Pokémon...{BE00}\nTalvez sejam formas avançadas de esporte.
+6 = Se você falar com os atletas durante um\ntreino, eles podem desafiá-lo para uma{BE00}\nbatalha Pokémon!
+7 = Os melhores rebatedores estão esperando\npor você na quadra com seus Pokémon!
+8 = Os melhores jogadores de basquete\nesperam você na quadra com seus Pokémon!
+9 = Sinto muito.{BE01}\nMas você não pode entrar na quadra\nporque há um jogo acontecendo.
+10 = Sinto muito.{BE01}\nMas você não pode entrar na quadra\nporque há um jogo acontecendo.
+11 = Sinto muito.{BE01}\nMas você não pode entrar na quadra\nporque há um jogo acontecendo.

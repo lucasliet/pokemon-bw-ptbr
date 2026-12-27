@@ -1,0 +1,10 @@
+0 = Cheren: {0100:0000}, é difícil,\nnão é?{BE01}\nQuando você se confronta, precisa\nperceber coisas sobre si mesmo que{BE00}\nnão são lá muito lisonjeiras...{BE01}
+1 = ???: Claro!\nE ninguém consegue fugir de si mesmo.{BE01}
+2 = Cheren: ...Marshal?{BE01}
+3 = Marshal: Meu mentor me disse que\nvocê estava aqui, então vim ver.{BE01}\nEscuta. Mesmo que você perca a batalha,\nse superar o que já fez antes, você{BE00}\nterá superado a si mesmo.{BE01}\nAproveite a oportunidade de uma\nbatalha para olhar para o seu inimigo,{BE00}\nolhar para o Pokémon envolvido,{BE00}\ne olhar para você mesmo!{BE01}
+4 = Cheren: Essas são as palavras do Alder?{BE01}
+5 = Marshal: Talvez. Mas só peguei emprestado.{BE01}\nQuero batalhas com Treinadores\nque acreditam em si mesmos assim...{BE01}\nQuando me envolvo com um Treinador\nassim, meus Pokémon e eu{BE00}\nficamos ainda mais fortes.{BE01}\nBem, então vou esperar\npelo seu desafio na Liga Pokémon.{BE01}
+6 = Cheren: Acho que é isso.{BE01}\nOK, {0100:0000}!\nAceita esta batalha Pokémon!{BE01}
+7 = Cheren: Vou seguir enfrentando\nTreinadores e Pokémon assim, e{BE00}\nse descobrir que tipo de pessoa{BE00}\neu sou, isso abrirá meu caminho.{BE01}\nTenho certeza de que esse caminho vai\nme levar à pessoa que devo ser.{BE01}\nOs Pokémon sempre estarão com você e\ncomigo enquanto seguimos nossos caminhos.{BE01}\nNossos amigos importantes, os Pokémon...
+8 = Cheren: Ah, você apareceu, {0100:0000}.{BE01}\nPara me superar até este ponto,\ne vencer um Treinador Pokémon tão forte{BE00}\nquanto você, eu{BE00}\ndesafio você para uma batalha Pokémon!{BE01}
+9 = Cheren: Vou seguir enfrentando\nTreinadores e Pokémon assim, e{BE00}\nse descobrir que tipo de pessoa{BE00}\neu sou, isso abrirá meu caminho.{BE01}\nTenho certeza de que esse caminho vai\nme levar à pessoa que devo ser.{BE01}\nOs Pokémon sempre estarão com você e\ncomigo enquanto seguimos nossos caminhos.{BE01}\nNossos amigos importantes, os Pokémon...

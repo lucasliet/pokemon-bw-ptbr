@@ -1,0 +1,13 @@
+0 = Estou carregando dois Fósseis Pokémon,\nmas eles pesam demais...{BE01}\nVocê poderia ficar com um deles?
+1 = Ah, você gostou do Cover Fossil?{BE01}\nOuvi dizer que é o fóssil de um Pokémon\nque nadava no mar antigo!{BE01}
+2 = Ah, você gostou do Plume Fossil?{BE01}\nÉ o fóssil de um Pokémon pássaro\nque vivia numa floresta antiga.{BE00}\n...Mas dizem que ele não conseguia voar.{BE01}
+3 = Ah, por favor, fique com um!\nEles estão pesando muito.
+4 = Ah, mudou de ideia? Ótimo!\nPode escolher um dos Fósseis!
+5 = O museu de Nacrene City...{BE01}\nOuvi dizer que lá dá para restaurar\nPokémon a partir de Fósseis.{BE01}\nÉ que Lenora adora ossos e Fósseis!
+6 = Cover Fossil
+7 = Plume Fossil
+8 = Cancelar
+9 = Treinador! Você ainda não pode passar\nporque tem areia demais!{BE01}\nVou fazer o possível para tirar a areia.\nEspere um instante!
+10 = Treinador! Você ainda não pode passar\nporque tem areia demais!{BE01}\nVou fazer o possível para tirar a areia.\nEspere um instante!{BE01}
+11 = Pronto! A areia foi removida.\nAgora pode seguir em frente.
+12 = Aprendi duas coisas sobre areia movediça!\n{BE01}\nSe tentar atravessar pelo meio,\nvai afundar.{BE01}\nE, se tentar correr por ela,\nvai afundar.

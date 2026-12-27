@@ -1,0 +1,14 @@
+0 = Olá! Gostaria de ir a Unity Tower?
+1 = As pessoas são bem diferentes,\ndependendo de onde vivem.{BE01}\nÉ meio surpreendente que regras e\nmodos de pensar mudem só porque{BE00}\nos lugares onde vivemos são diferentes!
+2 = Uma pessoa vai embarcar!\nPor favor, suba a bordo!{BE01}
+3 = Unity Tower é um lugar onde Treinadores\nde todo o mundo se reúnem!{BE01}\nSe tiver amigos que moram longe,\ntalvez possa ter um reencontro feliz!{BE01}
+4 = Volte sempre!
+5 = Sim
+6 = Não
+7 = O que foi?
+8 = Tanto Pokémon quanto pessoas encontrarão\nseu parceiro destinado algum dia!{BE01}\nAcredito nisso porque minha irmã,\nque se casou, me disse!
+9 = Vim a Castelia City para ter\numa aula de dança!
+10 = O que você quer?{BE01}\nAh! O grupo de dança! Você vai\nme apresentar ao grupo!{BE01}\nAh! Então, antes disso, vamos fazer\numa batalha Pokémon!
+11 = Eu era ótima nas aulas de Pokémon!{BE01}
+12 = Se quiser que eu entre no seu grupo\nde dança, você precisa ser forte!
+13 = Como é?{BE01}\nAh! O grupo de dança!\nVou entrar para o grupo!{BE01}

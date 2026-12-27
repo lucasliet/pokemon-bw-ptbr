@@ -1,0 +1,9 @@
+0 = Nenhum
+1 = Australian Capital Territory
+2 = New South Wales
+3 = Northern Territory
+4 = Queensland
+5 = South Australia
+6 = Tasmania
+7 = Victoria
+8 = Western Australia

@@ -1,0 +1,9 @@
+27 = Existem muitas pessoas no mundo,\ne existem tantas outras{BE00}\ncaracterísticas e ideias diferentes.{BE01}\nEu ficaria muito feliz se pudesse\nconhecer bastante gente e ver essas{BE00}\ndiferenças de perto!
+28 = A mamãe diz que um monstro assustador\nsai do buraco enorme à noite,{BE00}\nentão temos que ficar em casa e obedecer!{BE01}\nMas esse monstro deve ser um Pokémon.\nNé? Então eu nem tenho medo!
+29 = Seguindo a estrada à frente, tem um\nlitoral que os fãs de pesca adoram.{BE01}\nEstou sem tempo para pescar à noite,\nmas pode ter peixes grandes lá!
+30 = Minha avó adora contar histórias antigas\ne vive me fazendo ouvir aquelas{BE00}\nhistórias enormes dela.{BE01}\nÀs vezes dá vontade de sair por aí\ne cair na farra!
+31 = Desde que assumi o posto aqui, não\ntenho nada para fazer.{BE01}\nQue tédio! Temo que meus músculos de\npolicial murchem por falta de{BE00}\nuso.
+32 = Meu Pokémon sempre sai\npara se divertir sem mim.{BE01}\nDe onde será que ele puxou esse jeito?
+33 = Gahoon! Gahoon!
+34 = Meu trabalho me mantém muito ocupado e\nsó volto para casa uma vez por semana.{BE01}\nDá pena deixar minha esposa sozinha, mas\né a vida de um executivo importante.{BE01}\nAh, isto é uma lembrança de viagem de\nnegócios, mas ela parece não precisar,{BE00}\nentão vou dar para você.{BE01}
+35 = Parto em viagem de negócios\nde novo amanhã.{BE01}\nEu me considero um exemplo\npara os executivos.

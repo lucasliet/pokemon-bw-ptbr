@@ -1,0 +1,9 @@
+0 = Um pouco de tudo
+1 = Exercícios
+2 = Leitura
+3 = Música
+4 = Filmes
+5 = Viagens
+6 = Culinária
+7 = Pesca
+8 = Videogames

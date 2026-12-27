@@ -1,0 +1,13 @@
+0 = U-hu!\nVocê tem uma Pokédex.{BE01}\nQuantos Pokémon você já encontrou?{BE01}\nSe encontrar 50 ou mais, eu te dou\numa coisa que vai te deixar muito feliz!
+1 = A-há!\nVocê tem uma Pokédex.{BE01}\nQuantos Pokémon você já encontrou?{BE01}\nU-hu! Você encontrou 50 ou mais!\nAgora sim! Isto é para você!{BE01}
+2 = Um Pokémon que segura uma Shell Bell\nrecupera um pouco dos PS ao causar dano{BE00}\ndurante uma batalha.{BE01}\nMas o mais importante é: você já\nmostrou a Pokédex a um professor?
+3 = Ei, ei! Bora nessa! Vou trocar\nmeu {0101:0001} pelo seu {0101:0000}!
+4 = Vamos começar a troca de Pokémon!{BE01}
+5 = Cuide bem do meu {0101:0001}, por favor!
+6 = O que eu quero é um {0101:0000}.
+7 = Ah...\nVocê deve amar muito seus Pokémon.{BE01}\nBem, se mudar de ideia,\nvamos trocar!
+8 = Vou treinar o Pokémon da nossa troca!{BE01}\nSe você ficar muito forte, talvez eu\ndeixe você batalhar comigo!
+9 = Ei, ei! Bora nessa! Meu {0102:0000}\nvai batalhar contra seu Pokémon!
+10 = Treinei e treinei o {0102:0000}\nque você trocou comigo! Não se surpreenda{BE00}\nse ele for forte demais para você!{BE01}
+11 = Ah... Não está a fim de batalhar?{BE01}\nBem, se mudar de ideia, volte\npara batalhar comigo!
+12 = Quando treino {0102:0000}, eu me lembro\nde você...{BE01}\nObrigado pela troca!

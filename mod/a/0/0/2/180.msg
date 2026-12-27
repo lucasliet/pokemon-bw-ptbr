@@ -1,0 +1,9 @@
+0 = PS
+1 = Ataque
+2 = Defesa
+3 = Velocidade
+4 = Atq. Esp.
+5 = Def. Esp.
+6 = 
+7 = 
+8 = 

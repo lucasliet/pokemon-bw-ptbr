@@ -1,0 +1,9 @@
+0 = Quer que eu toque minha música favorita?
+1 = Hehe! Por favor, ouça minha música.{BE01}
+2 = Ah, que pena.\nQuando quiser, é só me avisar.
+3 = Ela está concentrada na apresentação!
+4 = Quer ouvir minha bateria?
+5 = Meu! Coração!\nEnquanto meu coração bater!{BE00}\nVou continuar! Tocando! Bateria!!{BE01}
+6 = ...Imaginei.
+7 = Ele está concentrado na apresentação!
+8 = Piu, piu!

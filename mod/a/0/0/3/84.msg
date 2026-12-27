@@ -1,0 +1,17 @@
+0 = Agora tem um jogo de futebol americano no\nBig Stadium!
+1 = Os jogadores de futebol americano\nestão treinando no Big Stadium agora.{BE01}\nAs pessoas podem assistir ao treino deles!
+2 = Agora tem um jogo de beisebol\nno Big Stadium!
+3 = Os interbases estão treinando\nno Big Stadium agora.{BE01}\nAs pessoas podem assistir ao treino deles!
+4 = Agora tem um jogo de futebol\nno Big Stadium!
+5 = Os jogadores de futebol estão treinando\nno Big Stadium agora!{BE01}\nAs pessoas podem assistir ao treino deles!
+6 = Você admira muito os atletas\nquando é criança, né?
+7 = Eu crio o mesmo Pokémon que\no do meu atleta favorito.
+8 = Quando eu arremesso uma Poké Ball, copio a\nforma de arremessar de um quarterback!
+9 = Quando eu arremesso uma Poké Ball,\ncopio a forma de um arremessador!
+10 = Quando eu arremesso uma Poké Ball, copio o\nlance lateral de um goleiro!
+11 = Ha ha! Sou jogador de futebol americano!{BE01}\nMachuquei a mão, então não consigo dar\nautógrafos! Me desculpe por isso.{BE01}\nEntão, como é o autógrafo no seu\nCartão de Treinador?
+12 = Isso aí! Sou interbase!{BE01}\nMachuquei a mão, não consigo\nassinar! Desculpa!{BE01}\nComo assinou seu Cartão de Treinador?
+13 = Bwa ha ha! Eu sou atacante!{BE01}\nMinha mão se machucou, então não vou\nconseguir assinar autógrafos! Que pena!{BE01}\nComo é a assinatura do seu\nCartão de Treinador?
+14 = Sinto muito.{BE01}\nMas você não pode entrar no campo\nporque há um jogo em andamento.
+15 = Sinto muito.{BE01}\nMas você não pode entrar no campo\nporque há um jogo em andamento.
+16 = Sinto muito.{BE01}\nMas você não pode entrar no campo\nporque há um jogo em andamento.

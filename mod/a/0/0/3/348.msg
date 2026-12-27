@@ -1,0 +1,12 @@
+0 = Bom dia. Você deve ser {0100:0000}.{BE01}\nRecebi um Presente Misterioso para você.\nAqui está!{BE01}
+1 = Boa tarde. Você deve ser {0100:0000}.{BE01}\nRecebi um Presente Misterioso para você.\nAqui está!{BE01}
+2 = Boa noite. Você deve ser {0100:0000}.{BE01}\nRecebi um Presente Misterioso para você.\nAqui está!{BE01}
+3 = Não recebi mais nenhum presente\npara você.{BE01}\nEsperamos sua próxima visita.
+4 = Esperamos sua próxima visita.
+5 = {0100:0000} recebeu\n{0101:0001}!
+6 = Sua equipe está cheia. Abra espaço\npara receber o presente.
+7 = {0100:0000} recebeu\no {FF00:0002}{0109:0001}{FF00:0000}!
+8 = Outro {0109:0000}? Você já\ntem muitos para aceitar mais.
+9 = {0100:0000} recebeu\n{0110:0001}!
+10 = {0100:0000} já\nconhece {0110:0001}.
+11 = {0100:0000} recebeu\num Ovo Pokémon!

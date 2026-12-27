@@ -1,0 +1,11 @@
+0 = Meu nome é Loblolly.\nSou designer de itens de Decoração.{BE01}\nMas estou sem ideias... Não consigo\npensar num bom design.{BE01}\nTenho pensado em Decorações tão\nincríveis que vão aparecer num sonho...
+1 = Loblolly: Hmmm... Ainda não consigo pensar\nnuma Decoração nova e incrível.{BE01}\nVocê volta outra hora?
+2 = Loblolly: Quando eu tiver boas ideias,\npor favor, venha me ajudar de novo!
+3 = Loblolly: Finalmente criei alguns designs\nnovos. Estou muito orgulhosa!{BE01}\nMas quero saber sua opinião! Olhe estas\nDecorações e me diga qual você{BE00}\nsonharia ter!
+4 = Acho que finalmente criei Decorações\ntão incríveis que as pessoas vão sonhar{BE00}\ncom elas!{BE01}\nEntão, qual delas você sonharia ter?
+5 = Loblolly: Ah, você vai me ajudar com meu\ndesign de Decoração dos sonhos?{BE01}\nQue ótimo! Com qual destas Decorações\nvocê sonharia?
+6 = Se quiser dar sua opinião sobre minhas\nDecorações dos sonhos, volte aqui!
+7 = Nossa, você tem um gosto impecável!{BE01}\nÉ isso! Esta Decoração é tão incrível que\nas pessoas vão sonhar com ela!{BE01}\nSua opinião ajudou muito. Quando eu criar\nnovos designs, quero trocar ideias{BE00}\ncom você de novo!
+8 = Todo mundo está falando das Decorações\ncom que sonha. Você conhece?
+9 = Olá! Meu nome é Loblolly e sou\ndesigner de Decorações.{BE01}\nEstou tentando criar itens de Decoração\nque todos amem e com que sonhem.{BE01}\nMesas e cadeiras tão incríveis que você\nnão para de pensar nelas, nem{BE00}\nenquanto dorme...{BE01}\nÉ desse tipo de Decoração\nque estou falando.{BE01}
+15 = Cancelar

@@ -1,0 +1,10 @@
+0 = Boas-vindas!\nPosso ajudar?
+1 = Boas-vindas ao setor de Máquinas Técnicas!\nPosso ajudar?
+2 = Posso fazer mais alguma coisa\npor você?
+3 = Volte sempre!
+4 = Olá!{BE01}
+5 = Comprar
+6 = Vender
+7 = Não, obrigado!
+8 = Boas-vindas ao\nBalcão de Trocas!{BE01}\nGostaria de trocar seus BP\npor prêmios incríveis?
+9 = Junte mais BP\ne volte para nos visitar.

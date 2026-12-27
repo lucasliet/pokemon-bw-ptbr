@@ -1,0 +1,9 @@
+0 = Ei, jovem! Já capturou um {0101:0000}?{BE01}\nSe sim, gostaria de trocar seu\n{0101:0000} pelo meu {0101:0001}?
+1 = Certo! Vamos trocar nossos Pokémon!{BE01}
+2 = Ah! Ah! Que Pokémon fofo! Por favor,\ncuide de {0101:0001} com carinho também.
+3 = Ei! Vamos lá!\nQuero trocar por um {0101:0000}...
+4 = Entendi... Bem, volte a falar comigo se\nmudar de ideia!
+5 = Trocar Pokémon é um jeito de conhecer\noutros Treinadores!
+6 = Adoro os golpes de Pokémon Megadreno\ne Gigadreno!{BE01}\nOs PS do inimigo diminuem, e os PS\ndo usuário aumentam!
+7 = Fuuu-uuu-uuush...
+8 = Tralalala! ♪

@@ -1,0 +1,15 @@
+0 = Esta é uma Poké Ball que ganhei\nhá muito tempo. Vou dar para você.{BE01}
+1 = Você não pode capturar um Pokémon\nsem ter uma Poké Ball!{BE01}\nExistem vários tipos de Poké Balls,\nentão use a melhor para cada situação.
+2 = Crii, crii!
+3 = Oi, oi!\nVamos brincar de jokenpô Pokémon!
+4 = Ah, assim não tem graça!
+5 = Lá vou eu!\nJokenpô Pokémon...
+6 = Seu Pokémon é do tipo Fogo,\ne o meu é do tipo Planta...{BE01}\nO tipo Planta é fraco contra o tipo Fogo...\nentão eu perco.
+7 = Seu Pokémon é do tipo Fogo,\ne o meu é do tipo Água...{BE01}\nO tipo Fogo é fraco contra o tipo Água...\nentão eu ganho!
+8 = Seu Pokémon é do tipo Água,\ne o meu é do tipo Fogo...{BE01}\nO tipo Fogo é fraco contra o tipo Água...\nentão eu perco.
+9 = Seu Pokémon é do tipo Água,\ne o meu é do tipo Planta...{BE01}\nO tipo Água é fraco contra o tipo Planta...\nentão eu ganho!
+10 = Seu Pokémon é do tipo Planta,\ne o meu é do tipo Água...{BE01}\nO tipo Água é fraco contra o tipo Planta...\nentão eu perco.
+11 = Seu Pokémon é do tipo Planta,\ne o meu é do tipo Fogo...{BE01}\nO tipo Planta é fraco contra o tipo Fogo...\nentão eu ganho!
+12 = FOGO
+13 = PLANTA
+14 = ÁGUA

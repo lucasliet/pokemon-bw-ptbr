@@ -1,0 +1,14 @@
+0 = O Xtransceiver está tocando.
+1 = {0100:0000} atendeu o Xtransceiver.{BE01}
+2 = Aquela passarela elevada...{BE01}\nSe você parar, vai cair, então\nprecisa continuar andando.
+3 = Ora! Teve coragem de vir falar comigo,\nhein?{BE01}\nVocê é Treinador de verdade.\nGostei de você! Tome esta MT!{BE01}
+4 = Quando um Pokémon usa Carga de Raio,\nàs vezes seu Atq. Esp. aumenta.{BE01}\nSe você tiver sorte, o poder vai\ncontinuar aumentando!
+5 = Ora, ora...\nAquele Pokémon também apareceu de novo.{BE01}
+6 = Ora, meu bem, não entre na grama alta.{BE00}\nAquele Pokémon pode ser\nforte demais para você.{BE01}
+7 = Vamos pegar um resfriado se ficarmos\nde prosa nesse vento e nessa chuva.{BE01}\nNão é grande coisa, mas venha passar\num tempinho na minha casa.{BE01}
+8 = Krrrkrrrkrrak!
+9 = Whhhwhhhwhhh!!
+10 = Ufa, que temporal!{BE01}\nParece que é obra daquele Pokémon!{BE01}
+11 = Rota 7
+12 = Torre Celestial Um lugar de\ndescanso para espíritos inocentes
+13 = Dicas de Treinador!{BE01}\n\nA quantidade de Pontos de Exp. recebida\napós uma batalha depende dos níveis.{BE01}\nQuando seu Pokémon é mais fraco que\no inimigo, ele recebe mais.{BE01}\nMas, se seu Pokémon for mais forte,\nele recebe menos.

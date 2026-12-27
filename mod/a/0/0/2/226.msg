@@ -1,0 +1,17 @@
+0 = Nenhum
+1 = Lower Silesia
+2 = Kuyavia-Pomerania
+3 = Lublin
+4 = Lubusz
+5 = Lodz
+6 = Lesser Poland
+7 = Masovia
+8 = Opole
+9 = Subcarpathia
+10 = Podlachia
+11 = Pomerania
+12 = Silesia
+13 = Holy Cross
+14 = Warmia-Masuria
+15 = Greater Poland
+16 = West Pomerania

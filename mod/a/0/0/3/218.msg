@@ -1,0 +1,11 @@
+0 = Brycen: {0100:0000}!\nNós vamos contê-los aqui!{BE01}\nVocê segue na frente!{BE01}
+1 = Brycen: Estou bem, mas não há tempo!
+2 = Cheren: Isso não é nada! Mas são\nmesmo muitos deles...{BE01}\nAh, que baita chatice!{BE01}
+3 = Cheren: Por que você se esforça\ntanto assim?{BE01}\nDe onde vem essa força?
+5 = Equipe Plasma: Então esta é a\nverdadeira força de um Líder de Ginásio!
+6 = Equipe Plasma: Essa força...\nSerá que equivale à dos Sete Sábios?
+7 = Equipe Plasma: Ninguém!\nNão vou deixar ninguém nos deter!
+8 = Equipe Plasma: Por que você se mete\nno nosso caminho mesmo sem compreender{BE00}\nnosso objetivo sublime?!
+9 = Equipe Plasma: Tão jovem e tão forte!
+10 = Equipe Plasma: Tá bom, então. Se devo\nperder, que seja para o Líder de Ginásio.
+11 = Equipe Plasma: Neste momento,\nnosso rei está no andar de cima...{BE01}\nNão há nada que você possa fazer!

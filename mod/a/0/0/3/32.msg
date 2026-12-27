@@ -1,0 +1,15 @@
+0 = Olá, Treinador!\nAcho Potions essenciais em viagens!
+1 = Devia ter comprado mais Poké Balls!{BE01}\nUm Pokémon que eu queria capturar\napareceu e eu o perdi!
+2 = Oi! Tenho umas perguntas para você!{BE01}\nPara brincar, você prefere:\nfora de casa ou em casa?
+3 = Entendo, entendo!{BE01}\nEntão, o que te interessa mais:\no que todo mundo conhece{BE00}\nou o que ninguém conhece?
+4 = Ah, é mesmo?{BE01}
+5 = Ao meu ver, você é uma pessoa\ncom bom senso!
+6 = Eu diria que você gosta de ação!
+7 = Eu diria que você tem muita curiosidade!
+8 = Eu diria que você tem muita calma!
+9 = Eu diria que você leva tudo numa boa!
+10 = Fora de casa
+11 = Em casa
+12 = Nenhum dos dois
+13 = O que todo mundo conhece
+14 = O que ninguém conhece

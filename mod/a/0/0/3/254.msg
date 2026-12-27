@@ -1,0 +1,10 @@
+0 = GFWVKVCTIUKGHKN
+1 = GHKNIPKXKGEGT\nUKIPKVCG
+2 = NNCVPUK\nNKXGTQFQQI
+3 = EKTCDTCDGDVQPQF
+4 = GVUCYVQPVUWOGPQ
+5 = UWQKEGTRUKNNC
+6 = UTCGVGVCGTEUTCY
+7 = FGGTICHKGPKJU
+8 = Parece que dá para subir por aqui!{BE01}\nQuer seguir para o andar de cima?
+9 = Parece que dá para descer por aqui!{BE01}\nQuer voltar para o andar de baixo?

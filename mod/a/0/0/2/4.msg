@@ -1,0 +1,16 @@
+0 = Boas-vindas à Competição de Batalha!
+1 = Há dois tipos de Competição de Batalha.\nUma é a Competição Wi-Fi, feita{BE00}\npela Nintendo Wi-Fi Connection; a{BE00}\noutra é a Competição ao Vivo, em{BE00}\neventos específicos.{BE01}\nSó Pokémon registrados na sua\nCaixa de Batalha podem participar.{BE01}\nApós o registro, não dá para mover\nPokémon de ou para a{BE00}\nCaixa de Batalha.{BE01}\nAo competir, seu ID de Jogador\nDigital será atualizado.{BE00}\nConfira-o.{BE01}
+2 = Para a Competição Wi-Fi
+3 = Para a Competição ao Vivo
+4 = Ver ID de Jogador Digital
+5 = Informações
+6 = Voltar
+7 = Participar
+8 = Para participar da Competição Wi-Fi,\né preciso acessar a página{BE00}\ndo Pokémon Global Link para se inscrever.{BE00}\nhttp://www.pokemon-gl.com{BE01}\nConsulte a página do Pokémon Global Link\npara ver as regras da competição,{BE00}\nsua duração e outras informações.{BE01}
+9 = Quer participar da\nCompetição Wi-Fi?
+10 = 
+11 = 
+12 = 
+13 = Cancelar participação
+14 = Quer participar da\nCompetição ao Vivo?
+15 = Informações sobre a Competição ao Vivo\npodem ser vistas no site oficial{BE00}\nde Pokémon:{BE00}\nhttp://www.pokemon.com.{BE01}\nConsulte o site oficial de Pokémon\npara ver as regras da competição,{BE00}\nsua duração e outras informações.{BE01}

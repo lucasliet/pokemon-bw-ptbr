@@ -1,0 +1,12 @@
+0 = Boas-vindas!{BE01}\nSou a diretora do Museu de Nacrene\ne a Líder do Ginásio de Nacrene{BE00}\nEu, Lenora!{BE01}\nMuito bem, desafiante,\nquero pesquisar{BE00}\ncomo você batalha com os Pokémon{BE00}\nque criou com tanto carinho!{BE01}
+1 = Seu estilo de batalha é encantador.\nMuito cativante.{BE01}\nVocê é um Treinador Pokémon\ndigno de receber esta Insígnia Básica!{BE01}
+2 = {0100:0000} recebeu\na Insígnia Básica de Lenora!{BE01}
+3 = Com duas Insígnias, Pokémon trocados\naté o Nv. 30 vão obedecer.{BE01}\nTambém quero lhe dar esta MT.{BE01}
+4 = Retaliação causa muito mais dano se um\naliado desmaiou no turno anterior!{BE01}\nSe dominar o momento certo, você pode\nderrotar até inimigos fortes.{BE01}
+5 = Há problemas que nem uma vida inteira\nde reflexão consegue resolver.{BE01}\nAlguns têm respostas diferentes\npara cada pessoa.{BE01}\nMesmo assim, não consigo conter\nminha curiosidade porque:{BE00}\nquero descobrir a verdade, mas também{BE00}\nsinto vontade de viver aventuras!
+6 = Querido!{BE01}
+7 = Hawes: Querida! Venha depressa!{BE01}\nA Equipe Plasma está ameaçando roubar\nossos fósseis!{BE01}
+8 = Lenora: O quê? O que está acontecendo?!{BE01}\n{0100:0000}!\nVenha você também!{BE01}
+9 = Lenora: Ah, é você!{BE01}\nComo sempre, está criando seus Pokémon\ncom muito carinho!{BE01}\nA propósito, o velho Clay entrou\nem contato comigo há pouco.{BE01}\nEle disse que dá para encontrar fósseis\nde Pokémon em Twist Mountain!{BE01}\nVá dar uma olhada, se quiser!
+10 = Os materiais de pesquisa de Lenora\nestão organizados com cuidado.
+11 = Os ossos que Lenora usa em sua pesquisa\nestão em exposição.

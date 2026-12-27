@@ -1,0 +1,9 @@
+0 = Adoramos esportes. Ver os jogos\né ótimo, mas também gostamos de{BE00}\nassistir aos treinos!
+1 = Novas modalidades de basquete e tênis,\ncriadas por pessoas e Pokémon...{BE00}\nTalvez sejam formas avançadas de esporte.
+2 = Ei! Agora! Ali!\nAh! Não! Não, não!{BE01}\nIsso! Isso, isso!\nÉ isso aí! Haha!{BE01}\nPor que você não faz como eu falei?!
+3 = Fico assistindo ao treino em silêncio.\nÉ que confio nos atletas!
+4 = Hum-hum! Posso copiar essa jogada no\nmeu próximo jogo.
+5 = Você viu?\nQue jogada de força incrível!{BE01}\nForça e garra!
+6 = Nossa! Esse pode ser o jogo da vida!\nTalvez eu testemunhe a história!
+7 = Uauuu! Que legaaal!\nUm dia quero estar naquela quadra!
+8 = Acredito em ganhar muito dinheiro! ...Não,\nquero dizer que vou conquistar a glória!

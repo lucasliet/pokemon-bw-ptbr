@@ -1,0 +1,11 @@
+0 = Toque na Tela de Toque dez vezes\nno ritmo que você quiser.
+1 = Verificação concluída. Faça uma Conexão\nInfravermelha com o outro Treinador.
+2 = Verificando...\nMantenha a Conexão Infravermelha.
+3 = Conexão Infravermelha estabelecida!
+4 = A conexão caiu.\nRealinhe os Cartuchos infravermelhos.
+5 = 
+6 = 
+7 = TESTE DE RITMO
+8 = 
+9 = 
+10 = 

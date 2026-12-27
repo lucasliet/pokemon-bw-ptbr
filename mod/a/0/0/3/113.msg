@@ -1,0 +1,13 @@
+0 = Hihi!\nEstava esperando por você.{BE01}\nVocê gostou de voar com a ajuda dos\ncanhões do Ginásio de Mistralton?{BE01}\nEles são o meu orgulho e a minha alegria!{BE01}\nDesta vez, vamos tentar algo diferente!{BE01}
+1 = Você é um Treinador Pokémon incrível.{BE01}\nEu e meus Pokémon estamos felizes,\npois pela primeira vez em muito tempo{BE00}\npudemos lutar com toda a nossa força.{BE01}\nEsta é uma Insígnia oficial da Liga.\nAcho que vai ficar bem em você.{BE01}
+2 = {0100:0000} recebeu a\nInsígnia Jato de Skyla.{BE01}
+3 = Uau, você é demais!{BE01}\nCom tantas Insígnias de Ginásio, Pokémon\naté o Nv. 70 vão obedecer a você.{BE01}\nAlém disso, como agradecimento por uma\nbatalha Pokémon que me deixou muito feliz,{BE00}\nquero que você fique com esta MT.{BE01}
+4 = Meu presente para você é Acrobático.\nSe o Pokémon que usar o golpe{BE00}\nnão estiver segurando um item,{BE00}\nseu poder dobra.{BE01}\nÉ um golpe bem técnico.\nCompense a falta de um item segurado!{BE01}\nAliás, quando eu sobrevoei\no Twist Mountain no caminho{BE00}\npara Icirrus City...{BE01}\nEquipe Plasma, é esse o nome?\nDe qualquer forma, foram para a cidade.{BE01}\nQue tipo de gente eles são?
+5 = Icirrus City, onde fica o próximo Ginásio\ndepois da Rota 7, logo após você{BE00}\natravessar o Twist Mountain.{BE01}\nVoando é só um pulinho,\nmas a caminhada é bem desafiadora.{BE01}\nFique atento! Prepare-se para isso!
+6 = Skyla: Você e seu Pokémon estão bem?\nA nossa batalha foi muito divertida.{BE01}\nAgora, eu e meus Pokémon voltamos\na treinar.{BE01}\nNormalmente não deixo ninguém viajar no\nmeu avião de carga, mas lutar com você foi{BE00}\ntão divertido que vou abrir uma exceção.
+7 = Por favor, pegue esta Fresh Water!{BE01}
+8 = Só entre nós...{BE01}\nPedra, Elétrico, Gelo... Os do tipo Voador\ntêm mais fraquezas do que se imagina.{BE01}\nSe usar Pokémon e golpes desses tipos,\na vitória é quase sua!{BE01}\nPara avançar neste Ginásio,\nvocê entra nos canhões para seguir.{BE01}\nOs canhões vão para cima, baixo,\nesquerda e direita. Entre de onde quiser!
+9 = Uau! Não é qualquer um que fica tão bem\nsendo disparado de um canhão...{BE00}\nVocê faz parecer fácil!{BE01}\nE parabéns pela sua vitória\ncontra a Líder de Ginásio.
+10 = Ginásio Pokémon de Mistralton{BE01}\nLíder de Ginásio: Skyla\nTreinadores Certificados:
+11 = Ginásio Pokémon de Mistralton{BE01}\nLíder de Ginásio: Skyla\nTreinadores Certificados:{BE00}\n{0100:0000}
+12 = Ginásio Pokémon de Mistralton{BE01}\nLíder de Ginásio: Skyla\nTreinadores Certificados:{BE00}\n{0100:0000}{BE00}\nCheren{BE00}\nBianca

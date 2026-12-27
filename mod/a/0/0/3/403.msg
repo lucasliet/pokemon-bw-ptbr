@@ -1,0 +1,3 @@
+0 = Achei esta placa quando usei o golpe\nMergulhar no mar perto de Undella Town!{BE01}\nMas não sei como usar.\nPode ficar com ela, se quiser.{BE01}
+1 = Tenho outra.\nPegue esta também!{BE01}
+2 = Dizem que há um templo submerso no\nfundo do mar perto de Undella Town.{BE01}\nEssas placas estavam no templo.\nTalvez sejam um tesouro...

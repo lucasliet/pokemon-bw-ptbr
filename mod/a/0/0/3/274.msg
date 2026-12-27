@@ -1,0 +1,13 @@
+0 = Ah! Um Treinador!{BE01}\nDeixe-me me apresentar. Sou membro\ndo Clube Botas Altas. Como o nome sugere,{BE00}\né um clube de pesca!{BE01}\nPor que você não entra para o clube e\nse diverte pescando?
+1 = Ei, Treinador!{BE01}\nPor que você não entra para o Clube\nBotas Altas e se diverte pescando?
+2 = A maré não virou a meu favor, né?{BE01}\nMas não vou desistir. Se mudar de\nideia, venha falar comigo de novo!
+3 = Incrível! Agora você é o segundo membro\ndo Clube Botas Altas!{BE01}
+4 = Vamos lá! Vou anunciar a\nCaptura Oficial do Dia do Clube Botas Altas!{BE01}\nO Pokémon que vamos pescar\nhoje é {0101:0000}!{BE00}\nSe você pescar um, mostre para mim!
+5 = A Captura Oficial do Dia do Clube\nBotas Altas é {0101:0000}!{BE00}\nVocê já pescou um?
+6 = Que ótimo! Mostre para mim!{BE01}
+7 = Ah! Que {0101:0000} incrível!{BE01}\nNão é à toa que você é o segundo membro\ndo Clube Botas Altas!{BE01}\nLegal! Leve estes com você!{BE01}
+8 = Ah! Que {0101:0000} incrível!{BE01}\n...Mas, para a\nCaptura Oficial do Dia do Clube Botas Altas,{BE00}\num Pokémon pescado antes de hoje{BE00}\nnão vale. Desculpe!
+9 = Ah! Que {0101:0000} incrível!{BE01}\nMas não é a Captura Oficial do Dia\ndo Clube Botas Altas. Desculpe!
+10 = A Captura Oficial do Dia do Clube\nBotas Altas é {0101:0000}!{BE00}\nEstou contando com você, Membro Nº 2!
+11 = O encanto da pesca...{BE01}\nÉ algo que você precisa descobrir\nna prática, em vez de{BE00}\nficar me ouvindo explicar!{BE01}\nCerto, Membro Nº 2?
+12 = E aí! Membro Nº 2!\nOs tempos mudaram...{BE01}\nIsso mesmo! Como hoje é um novo dia,\ntemos uma nova Captura Oficial do Dia{BE00}\ndo Clube Botas Altas! Não é empolgante?{BE01}

@@ -1,0 +1,4 @@
+0 = Pai do Cheren: Ei, {0100:0000}!{BE01}\nA professora me contou!\nEntão você vai ganhar um Pokémon, é?{BE01}\nAh, você já está com ele!\nHm, que Pokémon mais fofo.{BE01}\nE vocês todos finalmente vão\ncomeçar suas jornadas como Treinadores?{BE01}\nBem, deixe-me ler uma passagem de\num livro chamado “Regras de Aventura.”{BE01}\n“O botão X é de importância vital para os\nTreinadores.” Nunca se esqueça disso.
+1 = Mãe do Cheren: Aquele Cheren.\nCom certeza ele está no laboratório.{BE01}\nEle é tão... Como posso dizer?\nDiligente ou, melhor, consciencioso.
+2 = Pai do Cheren: Viajar é ótimo!{BE01}\nVocê encontra tantas coisas que nunca\nviu e tantas coisas que ainda não{BE00}\nentende. Onde quer que você vá,{BE00}\naprende algo novo e cresce um pouquinho.
+3 = Mãe do Cheren: Ora, {0100:0000}.{BE01}\nSoube que a professora pediu que você\ncompletasse a Pokédex.{BE01}\nNão se preocupe!\nVocê sempre terá Pokémon ao seu lado.

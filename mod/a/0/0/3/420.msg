@@ -1,0 +1,9 @@
+0 = Treinador Pokémon.{BE01}\nO brilho nos seus olhos...\nSinto a sua bondade com os Pokémon!{BE01}\nJá decidi! Vou confiar a você o Ovo\nque encontrei no Relic Castle!{BE01}\nGostaria de receber este\nOvo Pokémon e cuidar dele?
+1 = Gostaria de receber este\nOvo Pokémon e cuidar dele?
+2 = Agradeço pela consideração, mas você\nnão pode levar o Ovo agora porque{BE00}\nsua equipe está cheia.
+3 = Bem, a decisão é sua.
+4 = Isso! Conto com você.{BE01}
+5 = Ovos Pokémon chocam quando você os leva\ncom você. Ficar perto de Pokémon saudáveis{BE00}\najuda no crescimento deles!
+6 = {0100:0000} recebeu o Ovo!
+8 = Espere! Espere!{BE01}\nSeus Pokémon estão cansados?\nVamos, deixe-os descansar!{BE01}
+9 = Seus Pokémon têm muita energia!

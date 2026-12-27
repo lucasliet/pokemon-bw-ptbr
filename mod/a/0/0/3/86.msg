@@ -1,0 +1,16 @@
+0 = Atletas que marcam pontos, e atletas\nque dão apoio a eles...{BE01}\nDefinir os papéis de cada um é a\nchave para formar um time!
+1 = O futebol americano é um esporte\ndivertido dividido em ataque e defesa.
+2 = Ele... Aqueles olhos...{BE01}\nParece que ele está vindo\nbem na minha direção!
+3 = O capacete e as ombreiras pesam\ncerca de 7 a 8 quilos!
+4 = Treinei e fortaleci meus músculos\nderrubando Pokémon!{BE01}\nNada me abala!
+5 = Beleza! Vou defender até o fim com golpes\ncomo Proteger e Detectar!
+6 = Meus golpes favoritos?{BE01}\n...Hmm.\nAcho que são Investida e Desmantelar.
+7 = Ler o ataque do inimigo e decidir\nseu próximo movimento...{BE01}\nTanto as batalhas Pokémon quanto\no futebol americano têm a mesma emoção!
+8 = O que tem de atraente no futebol\namericano? Deixa eu ver...{BE01}\nPrimeiro, só assista a um jogo\nsem pensar nas regras!
+9 = Vou proteger meu time com o corpo todo\ncontra a interferência dos adversários!
+10 = No futebol americano, o quarterback é o\natleta que decide uma estratégia e{BE00}\nela executa.{BE01}\nEle é meio que um Treinador Pokémon!
+11 = No futebol americano, você precisa decorar\ncada formação de cor!
+12 = A bola usada no futebol americano é oval\ne difícil de arremessar, né?{BE01}\nMas, quando você pega o jeito, consegue\narremessá-la perfeitamente!
+13 = Sou uma arma secreta muuuuuito boa!{BE01}\nO único problema é que sou tão secreto que\nnunca entrei em um jogo...
+14 = Ei, ei! Me passa a bola!
+16 = Corpos batendo em outros corpos!\nVai, vai, vai!{BE01}\nEu sou o proprietário. É isso que\ngosto de ver.

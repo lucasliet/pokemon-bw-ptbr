@@ -1,0 +1,14 @@
+0 = Boas-vindas à Sala de União.{BE01}\nSe precisar de ajuda com alguma\ncoisa, é só me chamar! {BE01}
+2 = Qual assunto você gostaria\nque eu explicasse?
+3 = Existem cinco formatos de batalha.{BE01}\nBatalha Individual é pra dois Treinadores\ncom um ou mais Pokémon cada.{BE01}\nCada Treinador pode ter um Pokémon\nem batalha por vez.{BE01}\nBatalha Dupla é pra dois Treinadores\ncom dois ou mais Pokémon cada.{BE01}\nCada Treinador envia dois\nPokémon à batalha por vez.{BE01}\nBatalha Tripla é pra dois Treinadores\ncom três ou mais Pokémon cada.{BE01}\nCada Treinador envia três\nPokémon à batalha por vez.{BE01}
+4 = Batalha Rotativa é pra dois Treinadores\ncom três ou mais Pokémon cada.{BE01}\nCada Treinador envia três Pokémon por\nvez: um à frente e dois atrás.{BE01}\nBatalha Múltipla é pra quatro Treinadores\ncom um ou mais Pokémon cada.{BE01}\nCada Treinador pode ter um Pokémon\nem batalha por vez.{BE01}
+5 = Você pode trocar seus Pokémon com\noutros jogadores.{BE01}\nConhecer novas pessoas pode ser um\natalho para achar Pokémon raros!{BE01}
+7 = Na Troca Giratória, cada participante\ntraz um Ovo pra trocar com os outros.{BE01}\nCom qual Ovo você vai ficar?\nQue tipo de Pokémon tem lá dentro?{BE00}\nÉ muito empolgante e divertido!{BE01}\nAté cinco jogadores podem participar,\nentão experimente com seus amigos!{BE01}
+8 = Você pode se reunir com outras pessoas\ne fazer um desenho.{BE01}\nTodo mundo desenha na mesma folha\nde papel ao mesmo tempo.{BE01}\nUm desenho feito entre amigos vai ser\numa obra-prima inesquecível!{BE01}\nAté cinco jogadores podem participar,\nentão experimente com seus amigos!{BE01}
+9 = Se tocar em um ícone na barra\nda Tela de Toque logo abaixo,{BE00}\nvocê pode escolher palavras pro chat{BE00}\nou avisar os outros do que quer fazer,{BE00}\ncomo batalhas ou trocas.{BE01}\nAlém disso, quem escolher o mesmo\nícone que você vai dar pulinhos{BE00}\npra ficar fácil de reconhecer.{BE01}\nToque em qualquer ícone pra achar alguém\ncom quem queira jogar.{BE01}
+36 = Batalha
+37 = Troca
+39 = Desenhar
+40 = Girar
+41 = Ícones
+42 = Cancelar

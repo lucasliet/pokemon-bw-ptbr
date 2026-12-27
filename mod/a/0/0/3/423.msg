@@ -1,0 +1,17 @@
+3 = Você não tem dinheiro suficiente.{BE01}
+4 = {0109:0000}? Claro.\nQuantos você quer?
+5 = {0109:0000}, e você quer {0201:0001}. \nVai dar ${0206:0002}. Tudo bem?
+6 = {0109:0000} custa {0203:0002} BP.\nTudo bem?
+7 = Não. {0201:0000}, {0107:0001}?\nVai dar ${0204:0002}. Tudo bem?
+8 = Não. {0201:0000}, {0107:0001}?\nVai dar {0203:0002} BP. Tudo bem?
+9 = Aqui está!\nObrigado!{BE05:0001}{BE01}\nVocê guardou {0109:0000}\nno Estojo de {0112:0001}.{BE01}
+10 = Você não pode levar mais desse item.{BE01}
+11 = Cancelar
+13 = {0201:0001} BP
+15 = Você também ganha uma Premier Ball\nde brinde.{BE01}
+16 = Você não tem BP suficiente.{BE01}
+20 = Dinheiro
+22 = {0203:0000} BP
+23 = Na Mochila: {0202:0000}
+24 = x {0201:0000}
+26 = {0205:0000} BP

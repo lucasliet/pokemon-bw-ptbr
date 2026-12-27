@@ -1,0 +1,16 @@
+0 = Se destruir este santuário,\nvai cair uma tempestade terrível!{BE01}
+1 = Isso não é verdade!{BE01}\nO Pokémon que traz tempestades de raios\né outro!{BE01}
+2 = Isso não é verdade!{BE01}\nO Pokémon que traz vendavais terríveis\né outro!{BE01}
+3 = Não, que bobagem! Você entendeu errado!{BE01}
+4 = Este santuário é do Grande Landorus.\nEle puniu um Pokémon que fez algo ruim!{BE01}\nSe você destruir o santuário, ele não vai\npunir o Pokémon da tempestade se ele vier!{BE01}
+5 = Mas isso não faz sentido nenhum!{BE01}\nSe um Pokémon faz uma coisa ruim,\no Grande Landorus vem nos ajudar,{BE00}\ncom santuário ou sem!{BE01}\nVocê que está falando bobagem!{BE01}
+6 = VOCÊ é que fala bobagem! Ei, espera!{BE01}
+7 = Este pequeno santuário é dedicado a um\nPokémon chamado Landorus.{BE01}\nDizem que, quando Tornadus e\nThundurus provocavam tempestades que{BE00}\ndestruíam casas e plantações por toda a{BE00}\nregião de Unova, Landorus os fez parar.{BE01}
+8 = Essa história é de muito, muito tempo\natrás, quando meu avô ainda era um menino.{BE01}
+9 = Se Tornadus e Thundurus aparecerem de\nnovo, o Grande Landorus pode voltar.{BE01}
+10 = Foi o que meu avô me contou!
+11 = É um pequeno santuário bem antigo.
+12 = É um pequeno santuário bem antigo.{BE01}
+13 = Tornadus e Thundurus estão se debatendo\ndentro de suas Poké Balls!{BE01}
+14 = Karamukukuk!
+15 = Landorus voou para longe, rumo ao céu...

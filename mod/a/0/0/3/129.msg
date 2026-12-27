@@ -1,0 +1,9 @@
+0 = Estou treinando a Iris.{BE01}\nMas, sinceramente, ela já é mais forte\ndo que eu desde que chegou aqui!
+1 = O golpe Meteoro do Dragão que o Drayden\nnos ensina é o mais forte{BE00}\ndos golpes do tipo Dragão.{BE01}\nPorém, ele reduz muito o\nAtq. Esp. após o uso.
+2 = O golpe Meteoro do Dragão que a Iris\nensina é o mais forte do tipo Dragão.{BE01}\nPorém, ele reduz muito o Atq.\nEsp. após o uso.
+3 = Preocupado com o peso do seu Pokémon?{BE01}\nVocê não precisa colocá-lo de dieta!\nÉ só deixá-lo segurar isto.{BE01}
+4 = O peso de um Pokémon segurando uma\nFloat Stone será reduzido pela metade!{BE01}\nAssim, você pode reduzir o dano\ncausado por golpes baseados em peso, como{BE00}\nRasteira e Nó de Grama.
+5 = Tenho um item que não sei como\nusar. Pode experimentar e ver se{BE00}\nconsegue fazê-lo funcionar?
+6 = Eu sei... Você também vai ter\ndificuldade para descobrir.
+7 = Talvez você consiga dominá-lo. Aqui está!{BE01}
+8 = Se um Pokémon segurar um Ring Target,\npode ser atingido até por golpe que{BE00}\nnormalmente não teria efeito.{BE01}\nPor exemplo, um golpe do tipo Normal\natingiria um Pokémon do tipo Fantasma.{BE01}\nDominar este item é meio difícil...\nNa verdade, é bem difícil, mas pense{BE00}\nem como ele pode ser útil!

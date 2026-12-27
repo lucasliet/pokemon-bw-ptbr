@@ -1,0 +1,16 @@
+0 = {0100:0000} entrou.
+1 = Quer parar de desenhar?
+2 = {0100:0000} saiu.
+3 = {0100:0000}, o líder, saiu.\nO grupo será dissolvido.{BE02:003C}
+4 = Se o líder sair, o grupo será\ndissolvido. Tudo bem?
+5 = Não há mais membros.\nO grupo será dissolvido.{BE02:003C}
+6 = A sessão de desenho foi encerrada.
+7 = 
+8 = {0100:0000}
+9 = 
+10 = 
+11 = 
+12 = 
+13 = Entrou em uma sessão de desenho!
+14 = SIM
+15 = NÃO

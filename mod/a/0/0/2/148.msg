@@ -1,0 +1,10 @@
+0 = 絵_BOM DIA!
+1 = 絵_OLÁ!
+2 = 絵_ADORO!
+3 = 絵_BOA SORTE!
+4 = 絵_É DIVERTIDO!
+5 = 絵_FELIZ!
+6 = 絵_OBRIGADO!
+7 = 絵_SUPER! ♪
+8 = 絵_DESCULPA...
+9 = 絵_TCHAU!

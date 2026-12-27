@@ -1,0 +1,12 @@
+0 = O seu favorito é {0101:0000}, não é?
+1 = O seu favorito é aquele Ovo, não é?
+2 = Isso! Acertei! Eu sabia!
+3 = O quê? O seu favorito não é {0101:0000}?!
+4 = ...Ah? Então o seu favorito\né mesmo aquele Ovo, não é?
+5 = Quero saber\no Pokémon favorito de todo mundo!
+6 = Quando bater o cansaço, descanse!\nIsso vale para pessoas e Pokémon.
+7 = Quer curar seus Pokémon?\nAh, foi maaaal!{BE01}
+8 = Você conhece o Geonet?
+9 = Você! Você aí, usando o Geonet! Ótimo!\nVou te contar um segredo.{BE01}\nCom a tecnologia mais recente, podemos\ntrocar Pokémon com gente de muito longe!{BE01}\n...Sei que parece loucura,\nmas experimente. Você vai se surpreender!
+10 = Ah! Você conhece o Geonet!\nÓtimo, ótimo!{BE01}\nE tem algo ainda melhor, viu?{BE01}\nSe você usar o Geonet, pode registrar\no lugar onde mora!
+11 = Você vê o globo no segundo andar\ndeste Centro Pokémon?{BE01}\nAquele é o Geonet.{BE01}\nSe consultar o Geonet, você pode\nregistrar o lugar onde mora!

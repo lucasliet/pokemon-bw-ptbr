@@ -1,0 +1,10 @@
+name = Pokémon Black PT-BR
+description = Pokémon Black in Brazilian Portuguese: story, battles, menus, Pokédex and eidos's own interface. Unofficial fan translation.
+author = lucasliet
+version = 1.0.0
+game = black
+order = 100
+ui_text = ui_text.txt
+tags = translation, portuguese, unofficial
+icon = species 643
+link = Source and tools | https://github.com/lucasliet/eidos/tree/feature/switch-port/tools/ptbr

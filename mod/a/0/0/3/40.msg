@@ -1,0 +1,13 @@
+0 = Onde eu coloquei aquele óculos de sol?{BE01}
+1 = Ah, achei.{BE01}\nE você precisa de mais luz pra\nenxergar o caminho.{BE01}\nPega isso... ajuda a ver em\nlugares escuros.{BE01}
+2 = Miau!\nComo você me achou?!{BE01}\nVocê é demais!\nEntão, vou te dar uma coisa. Isto!{BE01}
+3 = Se usar o golpe Clarão, a precisão\ndos golpes do oponente cai.{BE01}\nUsando duas vezes, a chance de ser\nacertado por um golpe cai pela metade.{BE01}\nPorque significa mais luz!{BE01}
+4 = Se usar o golpe Clarão, a precisão\ndos golpes do oponente cai.{BE01}\nUsando duas vezes, a chance de ser\nacertado por um golpe cai pela metade.{BE01}\nPorque significa mais luz!
+5 = Sorrisinho maroto!
+6 = Ehehehe...
+7 = Sozinho, não dá pra fazer muita coisa.\nDuas pessoas conseguem fazer mais coisas.{BE01}\nE três pessoas conseguem fazer\nainda mais!{BE01}\nÉ isso... acho que o que falta\nna minha dança é companhia.
+8 = Precisa de alguma coisa?{BE01}\nO quê...? Está procurando\nDançarinos pra uma equipe?{BE01}\nParece muito interessante, mas não quero\nfazer um favor pra alguém que não seja{BE00}\nmais forte que eu.{BE01}\nEi!\nVamos batalhar!
+9 = OK!\nVamos começar!{BE01}
+10 = Hmmmm...
+11 = Você vai montar uma equipe de dança,\nnão vai?{BE01}\nParece muito interessante.\nEu quero entrar!{BE01}
+12 = Café Sonata

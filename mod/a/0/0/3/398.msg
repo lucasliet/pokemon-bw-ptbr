@@ -1,0 +1,2 @@
+0 = Como o nome sugere, Village Bridge\né uma vila que parece uma ponte...{BE00}\nNão, uma ponte que parece uma vila...{BE00}\nNão, uma ponte que parece uma ponte...{BE00}\nNão, uma vila que parece uma vila...{BE00}\nAi, que confusão!
+1 = Pokémon também adoram Sanduíche da Vila.\nA cobertura de baga é crucial no sabor.

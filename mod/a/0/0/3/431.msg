@@ -1,0 +1,9 @@
+0 = Não, não, mil vezes não!{BE01}
+1 = Bianca: Mas eu...{BE01}\nSou uma boa Treinadora, ganhei\num Pokémon e tudo mais!{BE00}\nPosso muito bem sair numa aventura!{BE01}
+2 = Bianca: Ah...\nTudo bem.{BE01}\n...Está tudo bem!{BE01}\nVou esperar por você na frente\ndo laboratório, combinado?{BE01}
+3 = Pai da Bianca: Que absurdo é esse?{BE01}\nComo é que a minha filha, que não sabe\nnada sobre o mundo,{BE00}\npode sair numa jornada com Pokémon?
+4 = Mãe da Bianca: Não ligue para o meu marido,\nquerida. Ele só está sendo superprotetor.{BE01}\nTodas as crianças saem em aventuras\ncom Pokémon.{BE00}\nIsso faz parte de crescer.
+5 = Pai da Bianca: Bem, então. Mal vejo a hora\nde ouvir as histórias que Bianca{BE00}\nterá na próxima vez que vier em casa.
+6 = Pai da Bianca: Mesmo que haja muitas\ncoisas que você queira fazer,{BE00}\nvocê é uma pessoa só.{BE01}\nÉ frustrante, não é?
+7 = Mãe da Bianca: Escolher uma coisa significa\nter que abrir mão de outra.{BE01}\nEntão, claro que é muito difícil decidir.
+8 = Bianca: Eu estava dando outra olhada\nna minha Pokédex e pensando...{BE01}\nEu conheci mesmo muitos\nPokémon diferentes.

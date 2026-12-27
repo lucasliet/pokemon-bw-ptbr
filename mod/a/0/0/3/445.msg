@@ -1,0 +1,13 @@
+0 = Lacunosa Town\nMetódica e organizada
+1 = Boas-vindas à Cidade de Lacunosa.{BE01}\nNesta cidade, as pessoas vivem com tanta\norganização quanto um relógio, o dia todo.{BE01}\nSe você aproveitar bem a luz do sol,\nconseguirá dormir muito bem à noite.
+2 = Ora, olá, jovem viajante!{BE01}\nQuer ouvir uma velha história\nde Lacunosa Town?{BE01}\nTenha paciência, sou uma senhora que\ngosta de contar histórias à moda antiga!
+3 = Há um buraco enorme\natrás desta cidade.{BE01}\nHá muito tempo, um meteoro gigantesco\ncaiu do céu e abriu esse buraco.{BE01}\nUm monstro muito assustador estava\nescondido dentro do meteoro!{BE01}\nDizem que o monstro vinha à aldeia\nà noite, trazendo um vento gelado, e{BE00}\nlevava pessoas e Pokémon embora...{BE01}\nEntão os moradores ergueram muralhas\ncontra o monstro e criaram uma regra:{BE00}\nninguém podia sair depois de escurecer.{BE01}
+4 = ...É claro que hoje em dia ninguém acredita\nnessas coisas.{BE01}\nMas sabe...{BE01}\nMesmo agora, os moradores desta cidade\nficam em casa depois de escurecer.{BE00}\nNão é estranho?{BE01}\nAcho que histórias e tradições antigas\ninfluenciam um pouco nossa vida atual.
+5 = Ah, que pena. Converse comigo\nquando quiser ouvir uma história!
+6 = À noite, um monstro assustador sai\ndo enorme buraco, então você tem{BE00}\nque ir para casa e se comportar!
+7 = Mais adiante, há um litoral que os\namantes da pesca adoram.{BE01}\nVruuu... tchibum!{BE01}\nEsse é o som da minha vara de pescar.\nGosto de ouvi-lo todos os dias!
+8 = Minha avó adora contar histórias antigas.{BE01}\nEla me faz ouvir histórias compridas\no tempo todo!
+9 = O mundo tem muita gente,\ne há tantas características e ideias{BE00}\ndiferentes quanto pessoas.
+10 = Não tenho nada para fazer desde que\nassumi este posto.{BE01}\nComo ninguém sai à noite,\naqui é muito tranquilo.
+11 = Gáu! Gáu!
+12 = Meu Pokémon sempre sai\npara se divertir sem mim.

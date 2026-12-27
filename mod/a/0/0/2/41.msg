@@ -1,0 +1,13 @@
+0 = Aguarde...
+1 = {0102:0000}
+2 = {0100:0001} recebeu\nO Ovo de {0100:0002}!
+3 = Caiu numa Área Bônus!\nRecebeu um {0109:0000} de graça!
+4 = Ah, não. A Mochila está cheia...\nFoi preciso recusar a baga.
+5 = Comunicando. Aguarde...
+6 = Um participante saiu.\nA Troca Giratória será cancelada.
+7 = O líder precisou sair.\nA Troca Giratória será cancelada.
+8 = Erro de comunicação...\nA Troca Giratória será cancelada.
+9 = O tempo acabou.\nA Troca Giratória será cancelada.
+10 = Comunicando.\nAguarde...
+11 = Salvando...\nNão desligue o console.
+12 = Há um Ovo que não pode ser trocado.\nA Troca Giratória será cancelada.

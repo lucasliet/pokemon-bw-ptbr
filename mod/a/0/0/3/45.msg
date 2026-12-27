@@ -1,0 +1,15 @@
+0 = Pansage, Pansear e Panpour são\nPokémon que evoluem com pedras especiais!{BE01}\nQual Pokémon você quer evoluir?
+1 = Pansage...\nEntão, você precisa de uma Leaf Stone.{BE01}
+2 = Pansear...\nEntão, você precisa de uma Fire Stone.{BE01}
+3 = Panpour...\nEntão, você precisa de uma Water Stone.{BE01}
+4 = Talvez você já saiba, mas vou te\ndar um conselho!{BE01}\nQuando um Pokémon evolui, ele fica mais\nforte, mas demora mais para aprender{BE00}\num golpe novo.{BE01}\nIsso vale principalmente para Pokémon que\nevoluem com pedras.{BE01}\nEntão, você decide: pode ensinar a ele\num bom golpe e depois evoluí-lo com{BE00}\numa pedra, ou evoluí-lo logo com uma pedra{BE00}\ne depois ensinar um golpe com uma MT!
+5 = Pansage
+6 = Pansear
+7 = Panpour
+8 = Cancelar
+9 = Certo, então é Pansage?
+10 = Certo, então é Pansear?
+11 = Certo, então é Panpour?
+12 = Então, qual Pokémon você quer\nevoluir...{BE01}\nPansage, Pansear ou Panpour?
+13 = Sim, é verdade.{BE01}\nÉ difícil escolher um.\nQuando decidir, me avise!
+14 = Estique os polegares e dobre\nos outros dedos.{BE01}\nEssa é a pose de joinha. Significa OK! Em\nalguns lugares, também significa dinheiro!
