@@ -1,8 +1,7 @@
-name = Pokémon Black PT-BR
-description = Pokémon Black in Brazilian Portuguese: story, battles, menus, Pokédex and eidos's own interface. Unofficial fan translation.
+name = Pokémon Black and White PT-BR
+description = Pokémon Black and White in Brazilian Portuguese: story, battles, menus, Pokédex and eidos's own interface. Unofficial fan translation.
 author = lucasliet
 version = 1.0.0
-game = black
 order = 100
 ui_text = ui_text.txt
 tags = translation, portuguese, unofficial

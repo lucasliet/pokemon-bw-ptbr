@@ -1,9 +1,9 @@
-# Pokémon Black PT-BR
+# Pokémon Black and White PT-BR
 
-**Unofficial.** Pokémon Black in Brazilian Portuguese, as a mod for
+**Unofficial.** Pokémon Black and Pokémon White in Brazilian Portuguese, as a mod for
 [eidos](https://github.com/Project-Holon/eidos).
 
-*Português: tradução não oficial do Pokémon Black para o português do Brasil. Instale pelo menu **MODS** da tela inicial
+*Português: tradução não oficial do Pokémon Black e do White para o português do Brasil. Instale pelo menu **MODS** da tela inicial
 do eidos, ou pelo launcher.*
 
 ## What the mod changes
@@ -17,8 +17,9 @@ Species, people, places, Abilities and items keep their English names. Pictures 
 
 ## Needs
 
-- eidos and Pokémon Black. The translation was made from the English version of the game, and tested only with it.
-- Tested with eidos 0.3.0.
+- eidos and Pokémon Black or Pokémon White. The translation was made from the English version, and tested only with it.
+  The two English games hold the same text files, so one mod serves both.
+- Tested with eidos 0.3.0. White was run only through the opening.
 
 ## Known limits
 
