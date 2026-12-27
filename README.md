@@ -25,8 +25,8 @@ mod uses it as its base:
   [PokeMiners/pogo_assets](https://github.com/PokeMiners/pogo_assets/tree/master/Texts).
 - The other 311 moves have no name there. Their names were written for this mod with the same vocabulary (Punch = Soco,
   Beam = Raio, Fang = Presa).
-- Other terms are the same as in Pokémon GO, such as PS (HP), Ataque, Defesa, Ginásio, Insígnia, Supereficaz, and 15 of
-  the 17 type names. Poison and Ground differ: Veneno and Terra here, Venenoso and Terrestre there.
+- All 17 type names are the ones in Pokémon GO, and so are terms such as PS (HP), Ataque, Defesa, Ginásio, Insígnia and
+  Supereficaz.
 
 Everything else, the story and dialogue included, is this mod's own translation.
 

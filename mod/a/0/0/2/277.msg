@@ -36,9 +36,9 @@
 35 = Planta
 36 = Gelo
 37 = Fantasma
-38 = Terra
+38 = Terrestre
 39 = Elétrico
-40 = Veneno
+40 = Venenoso
 41 = Dragão
 42 = Normal
 43 = Aço

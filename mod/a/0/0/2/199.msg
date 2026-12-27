@@ -1,8 +1,8 @@
 0 = Normal
 1 = Lutador
 2 = Voador
-3 = Veneno
-4 = Terra
+3 = Venenoso
+4 = Terrestre
 5 = Pedra
 6 = Inseto
 7 = Fantasma

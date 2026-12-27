@@ -16,7 +16,7 @@
 15 = Se mantiver a calma e não se confundir\ncom os mecanismos deste Ginásio, vai{BE00}\nconseguir derrotar a senhorita Elesa...{BE00}\ne qualquer outro Treinador também!
 16 = {0100:0000} apertou o interruptor.{BE01}\nO trajeto da montanha-russa\nfoi alterado!
 17 = E então? Vejo que ficou surpreso!{BE01}\nVocê imaginaria que este Ginásio\né uma montanha-russa?{BE01}\nCerto, vou explicar...\nE leve isto também!{BE01}
-18 = Neste Ginásio de montanha-russa, primeiro\nvocê precisa entrar no carrinho.{BE01}\nDepois, vem a plataforma!\nLá, você muda{BE00}\no rumo da montanha-russa!{BE01}\nÀs vezes, você continua andando\nnos carrinhos dos adversários derrotados.{BE00}\nÉ assim que chega à Líder de Ginásio!{BE01}\nAliás, Pokémon do tipo Elétrico não\nse dão bem contra golpes do tipo Terra...
+18 = Neste Ginásio de montanha-russa, primeiro\nvocê precisa entrar no carrinho.{BE01}\nDepois, vem a plataforma!\nLá, você muda{BE00}\no rumo da montanha-russa!{BE01}\nÀs vezes, você continua andando\nnos carrinhos dos adversários derrotados.{BE00}\nÉ assim que chega à Líder de Ginásio!{BE01}\nAliás, Pokémon do tipo Elétrico vão\nmal contra golpes do tipo Terrestre...
 19 = Elesa usa ataques do tipo Elétrico\nbrilhantes e reluzentes!{BE01}\nMas a combinação de você e seus\nPokémon foi ainda mais impressionante!{BE01}\nFoi... Foi...\numa montanha-russa de emoções!
 20 = Ginásio Pokémon de Nimbasa{BE01}\nLíder de Ginásio: Elesa\nTreinadores certificados:
 21 = Ginásio Pokémon de Nimbasa{BE01}\nLíder de Ginásio: Elesa\nTreinadores certificados:{BE00}\n{0100:0000}
