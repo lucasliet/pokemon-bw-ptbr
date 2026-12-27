@@ -10,10 +10,28 @@ do eidos, ou pelo launcher.*
 
 - The story and every field dialogue, battle messages, menus, the Pokédex, descriptions, the credits and the Musical's
   titles.
-- Move names: 248 are the official Brazilian names from Pokémon GO; the other 311 were written for this mod.
+- Move names (see [Official sources](#official-sources)).
 - eidos's own menus and settings.
 
 Species, people, places, Abilities and items keep their English names. Pictures that contain text are not changed.
+
+## Official sources
+
+Pokémon Black and White never had an official Brazilian Portuguese version. Where an official Brazilian text exists, the
+mod uses it as its base:
+
+- **Pokémon GO** (Niantic, The Pokémon Company): 248 of the 559 move names are the official Brazilian names, unchanged.
+  They were read from the game's own Brazilian Portuguese texts, as archived by
+  [PokeMiners/pogo_assets](https://github.com/PokeMiners/pogo_assets/tree/master/Texts).
+- The other 311 moves have no name there. Their names were written for this mod with the same vocabulary (Punch = Soco,
+  Beam = Raio, Fang = Presa).
+- Other terms are the same as in Pokémon GO, such as PS (HP), Ataque, Defesa, Ginásio, Insígnia, Supereficaz, and 15 of
+  the 17 type names. Poison and Ground differ: Veneno and Terra here, Venenoso and Terrestre there.
+
+Everything else, the story and dialogue included, is this mod's own translation.
+
+*Português: 248 nomes de golpes são os oficiais do Pokémon GO em português do Brasil; os outros 311 foram criados para
+este mod seguindo o mesmo vocabulário.*
 
 ## Needs
 
