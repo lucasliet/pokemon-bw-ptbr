@@ -123,8 +123,8 @@
 122 = Planta
 123 = Gelo
 124 = Lutador
-125 = Veneno
-126 = Terra
+125 = Venenoso
+126 = Terrestre
 127 = Voador
 128 = Psíquico
 129 = Inseto

@@ -1,7 +1,7 @@
 0 = Ei! Treinador!{BE01}\nTem um probleminha ali na frente.\nDesculpe, mas não dá para passar agora.{BE01}\nVocê devia matar o tempo\ndesafiando o Ginásio de Castelia City!
 1 = Ei! Treinador!{BE01}\nTem um probleminha ali na frente.\nDesculpe, mas não dá para passar agora.{BE01}\nVocê devia matar o tempo\ndesafiando o Ginásio de Castelia City!{BE01}
 2 = Lá no fundo do deserto à frente,\nno Desert Resort,{BE00}\nexistem umas ruínas que viraram{BE00}\num pequeno ponto turístico!
-3 = Cheren: Acho que seria sábio capturar\nalguns Pokémon do tipo Terra.{BE01}\nOu talvez eu devesse fortalecer os meus\nPokémon. Qual é o melhor caminho?
+3 = Cheren: Acho que seria sábio capturar\nalguns Pokémon do tipo Terrestre.{BE01}\nOu talvez eu devesse fortalecer os meus\nPokémon. Qual é o melhor caminho?
 4 = Cheren: Ei, {0100:0000}.{BE01}\nEu estava esperando você conseguir\na Insígnia Inseto.{BE01}\nAgora é hora de ver quem de nós\né o Treinador mais forte!{BE01}
 5 = Cheren: Agora ficou claro para mim.{BE01}\nO motivo de você ser tão forte é a\nconfiança entre você e seus Pokémon.{BE01}\nMas... isso não deve ser um problema.{BE01}\nTambém posso extrair mais de {0101:0000}\ne dos meus outros Pokémon.{BE01}
 6 = O Xtransceiver está tocando.
