@@ -1,0 +1,14 @@
+0 = IÁÁÁ
+1 = IAUU
+2 = YAMASK
+3 = YANMA
+4 = YANMEGA
+5 = BOCEJO
+6 = EBAA
+7 = ISSO
+8 = TÁ BOM
+9 = SIM
+10 = SIM
+11 = ONTEM
+12 = FALA
+13 = VOCÊ

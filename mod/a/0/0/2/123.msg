@@ -1,0 +1,2 @@
+0 = XATU
+1 = TESOURA X
