@@ -6,7 +6,7 @@
 5 = Bianca: Anda!\n{0100:0000}, espera!{BE01}
 6 = Mom: Ah, aí está você! E...?\nO que a professora disse?{BE01}\nEla pediu para você completar a Pokédex?!\nNão acredito!{BE01}
 7 = Bem, na verdade, eu consigo.\nEu já sabia que ela ia pedir.{BE01}
-8 = É por isso que trouxe três\ndestes Town Maps. Levem com vocês!{BE01}
+8 = É por isso que trouxe três\ndestes Mapas da Região. Levem com vocês!{BE01}
 9 = Mom: Aqui está, Cheren.{BE01}
 10 = Cheren: Vou cuidar bem dele.{BE01}
 11 = Mom: E um para você também, Bianca.{BE01}

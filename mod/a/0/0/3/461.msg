@@ -31,7 +31,7 @@
 30 = Desafio
 31 = Informações
 32 = Cancelar
-33 = Simples
+33 = Individual
 34 = Dupla
 35 = Baixar
 36 = Normal

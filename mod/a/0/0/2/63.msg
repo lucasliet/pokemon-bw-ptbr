@@ -144,7 +144,7 @@
 143 = Alguns itens só podem ser usados\nem batalha para aumentar atributos\nou o poder dos golpes.\n\nO efeito de alguns dura pouco;\noutros, até o Pokémon sair da batalha.
 144 = As Poké Bolas ficam no bolso de ITENS,\nassim como itens ligados à evolução\ndos Pokémon.\n\nVocê pode combinar frases e palavras\npara criar uma Carta. Seu Pokémon pode\nsegurá-la e entregá-la aos amigos\nquando você o trocar com eles.
 145 = -REMÉDIOS\nAqui ficam itens que restauram PS e PP\ndos Pokémon e curam problemas de status.\n\n-MTs e MOs\nAqui ficam suas MTs e MOs.\nVocê pode reutilizá-las à vontade.\n
-146 = -FRUTAS\nAqui ficam as frutas que geram efeitos\nespeciais quando seu Pokémon as segura\nou as usa.\n\n-ITENS-CHAVE\nAqui ficam os Itens-Chave. Alguns podem\nser atribuídos ao botão Ready para uso\ninstantâneo.
+146 = -FRUTAS\nAqui ficam as frutas que geram efeitos\nespeciais quando seu Pokémon as segura\nou as usa.\n\n-ITENS-CHAVE\nAqui ficam os Itens-Chave. Alguns podem\nser atribuídos ao botão Pronto para uso\ninstantâneo.
 147 = Abra o menu com o Botão X e selecione\nseu nome para ver quantas\nInsígnias de Ginásio você tem.\n\nToque no símbolo no canto inferior\nesquerdo da Tela de Toque para ver\nseu Cartão de Treinador.
 148 = O Cartão de Treinador mostra seu tempo\ntotal de jogo, dinheiro ganho e mais.\nToque no título e na característica\npara trocar e escolha outra de que goste.\n\nToque na moldura branca abaixo\npara editar a mensagem. Preencha os campos\npara completá-la.
 149 = Você pode assinar o verso do seu cartão\nusando a caneta stylus.\n\nToque nos ícones de caneta e borracha para\nalternar entre escrever e apagar.\n\nToque no ícone de mais para ampliar a tela.\nToque no ícone de triângulo para dividir\na área da assinatura em duas para animá-la.
@@ -179,10 +179,10 @@
 178 = Com o Nintendo DSi e o Nintendo DSi XL,\nvocê verá o rosto do outro jogador na tela\nde cima. Você pode cobri-lo com rabiscos\nusando o botão no canto superior direito.\nVocê também pode congelar a imagem usando\no botão no canto inferior direito.\n\n“SOUND ONLY” será exibido\nse o sistema DS não tiver uma câmera.
 179 = Unova tem oito Ginásios, cada um\ncom seu Líder. Vença os Líderes\npara ganhar Insígnias.\n\nAperte o Botão X para abrir o menu e\nselecione seu nome para ver quantas\nInsígnias já conquistou.
 180 = Conforme você coleta Insígnias, os Pokémon\nobtidos por troca começam a obedecer a você\nsem questionar, mesmo em níveis altos.
-181 = O botão Ready facilita o acesso\na funções e itens usados com frequência.\n\nRegistre algo no botão Ready e aperte\no Botão Y para usar o item ou função\nna hora.
-182 = Você pode ver caixas na Tela de Toque\nao abrir o menu pressionando o Botão X.\n\nToque na caixa e uma marca aparecerá nela.\n\nFunções e itens com marcas de seleção\nao lado são os que estão\nregistrados no botão Ready.
-183 = Também há caixas ao lado dos itens\nno estojo de Itens-chave.\n\nToque nelas para marcá-las e registrá-las\nno botão Ready.
-184 = Você pode registrar até 25 funções e itens\nno botão Ready.\n\nPara cancelar o registro, toque numa caixa\nmarcada para remover a marca de seleção.\n\nPressione SELECT para mudar a\nordem das funções e itens da lista.
+181 = O botão Pronto facilita o acesso\na funções e itens usados com frequência.\n\nRegistre algo no botão Pronto e aperte\no Botão Y para usar o item ou função\nna hora.
+182 = Você pode ver caixas na Tela de Toque\nao abrir o menu pressionando o Botão X.\n\nToque na caixa e uma marca aparecerá nela.\n\nFunções e itens com marcas de seleção\nao lado são os que estão\nregistrados no botão Pronto.
+183 = Também há caixas ao lado dos itens\nno estojo de Itens-chave.\n\nToque nelas para marcá-las e registrá-las\nno botão Pronto.
+184 = Você pode registrar até 25 funções e itens\nno botão Pronto.\n\nPara cancelar o registro, toque numa caixa\nmarcada para remover a marca de seleção.\n\nPressione SELECT para mudar a\nordem das funções e itens da lista.
 185 = Insira um dos jogos a seguir em outro\nsistema DS e ligue o console.\n- Pokémon Diamond Version\n- Pokémon Pearl Version\n- Pokémon Platinum Version\n- Pokémon HeartGold Version\n- Pokémon SoulSilver Version\nNo Menu do DS, toque em DS Download Play\ne selecione Poké Transfer.
 186 = Quando os Pokémon forem recebidos,\nselecione os seis Pokémon que você quer\ntransferir para Pokémon Black Version ou\nPokémon White Version e deslize-os\npara dentro do quadro à sua direita.\n\nOs Pokémon enviados pelo Poké Transfer NÃO\nPODEM voltar para os jogos de origem.
 187 = Toque na Tela de Toque para puxar\na Poké Bola para trás, mirar no Pokémon\ne soltá-la.\n\nAlguns Pokémon podem estar escondidos\nna grama ou atrás de árvores.

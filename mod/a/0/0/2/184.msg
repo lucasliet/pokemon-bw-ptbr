@@ -441,7 +441,7 @@
 440 = Como perdi pra um golpe tão fraco?\nAh, isso me tira do sério!
 441 = Meu pai e minha mãe são Veteranos,\nmas eu sou um fracasso...
 442 = Será que meus pais ficarão tristes\nao verem que virei um Brigão?
-443 = Não posso ser como meu pai e minha mãe.\nEntão vou viver como um Roughneck.
+443 = Não posso ser como meu pai e minha mãe.\nEntão vou viver como um Brigão.
 444 = Meu parceiro virou poeira,\nmas o Pokémon dele agora é meu Pokémon.
 445 = Está me vendo, parceiro que me faz falta?\nSeu Pokémon e eu nos damos bem...
 446 = Ele era lixo, mas agora é eterno,\ncomo as estrelas no céu... Ah, meu parceiro!

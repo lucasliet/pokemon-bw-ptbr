@@ -4,7 +4,7 @@
 3 = {FF00:0002}Caderno de Amigos{FF00:0000}
 4 = {FF00:0002}Supervara{FF00:0000}
 5 = {FF00:0002}Detector de Itens{FF00:0000}
-6 = {FF00:0002}Gracidea{FF00:0000}
+6 = {FF00:0002}Gracídea{FF00:0000}
 7 = Info do Pokémon{FF00:0001}>{FF00:0000}Status
 8 = Info do Pokémon{FF00:0001}>{FF00:0000}Golpes
 9 = Info do Pokémon{FF00:0001}>{FF00:0000}Fitas

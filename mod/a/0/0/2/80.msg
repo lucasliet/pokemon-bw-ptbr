@@ -139,7 +139,7 @@
 138 = Você já recebeu este presente.\nNão poderá receber outro.{BE01}
 139 = Nenhum presente foi encontrado...{BE01}
 140 = 
-141 = Não há mais espaço para Wonder Cards.{BE01}\nVocê não pode aceitar outro presente\naté descartar um ou mais Wonder Cards.
+141 = Não há mais espaço para Cartões Maravilha.{BE01}\nVocê não pode aceitar outro presente\naté descartar um ou mais Cartões Maravilha.
 142 = Sim
 143 = Não
 144 = Ocorreu um problema\nao receber o presente.{BE01}
@@ -150,7 +150,7 @@
 149 = VOLTAR
 150 = {0201:0000}/{0201:0001}
 151 = {BD03:0000}{0201:0002}/{0201:0001}/{0203:0000}
-152 = Carta Wonder
+152 = Cartão Maravilha
 153 = Data de recebimento
 154 = {0201:0002}/{0201:0001}/{0203:0000}
 155 = A: Concluir
@@ -249,8 +249,8 @@
 248 = A União Ranger pede que você\nproteja um Ovo.\nRetire-o com o\nentregador em qualquer Centro Pokémon.
 249 = Obrigado por jogar no\nMundo dos Sonhos Pokémon!\nRetire seu presente com o\nentregador em qualquer Centro Pokémon.
 250 = Este é um presente do\nMundo dos Sonhos Pokémon!\nRetire seu presente com o\nentregador em qualquer Centro Pokémon.
-251 = Obrigado por jogar no Pokémon DW!\nRetire seu presente com o\nentregador em qualquer Centro Pokémon.
-252 = Este é um presente do Pokémon DW!\nRetire seu presente com o\nentregador em qualquer Centro Pokémon.
+251 = Obrigado por jogar no Mundo dos Sonhos!\nRetire seu presente com o\nentregador em qualquer Centro Pokémon.
+252 = Este é um presente do Mundo dos Sonhos!\nRetire seu presente com o\nentregador em qualquer Centro Pokémon.
 253 = Obrigado por vir a um\nevento Pokémon de 2010!\nRetire seu presente com o\nentregador em qualquer Centro Pokémon.
 254 = Obrigado por vir a um\nevento Pokémon de 2011!\nRetire seu presente com o\nentregador em qualquer Centro Pokémon.
 255 = Obrigado por vir a um\nevento Pokémon de 2012!\nRetire seu presente com o\nentregador em qualquer Centro Pokémon.
@@ -505,8 +505,8 @@
 504 = A Ranger Union pediu que você\nproteja um Ovo.\nVocê já o pegou\ncom o entregador.
 505 = Agradecemos por jogar no\nMundo dos Sonhos Pokémon!\nVocê já retirou seu presente\ncom o entregador.
 506 = Este é um presente do\nMundo dos Sonhos Pokémon!\nVocê já retirou seu presente\ncom o entregador.
-507 = Agradecemos por jogar no Pokémon DW!\nVocê já retirou seu presente\ncom o entregador.
-508 = Este é um presente do Pokémon DW!\nVocê já retirou seu presente\ncom o entregador.
+507 = Agradecemos por jogar no Mundo dos Sonhos!\nVocê já retirou seu presente\ncom o entregador.
+508 = Este é um presente do Mundo dos Sonhos!\nVocê já retirou seu presente\ncom o entregador.
 509 = Agradecemos por vir a um\nevento Pokémon de 2010!\nVocê já retirou seu presente\ncom o entregador.
 510 = Agradecemos por vir a um\nevento Pokémon de 2011!\nVocê já retirou seu presente\ncom o entregador.
 511 = Agradecemos por vir a um\nevento Pokémon de 2012!\nVocê já retirou seu presente\ncom o entregador.

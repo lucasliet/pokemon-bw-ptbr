@@ -139,7 +139,7 @@
 138 = Lançador Wonder{BD05:0078}: {FF00:0002}Desligado{FF00:0000}
 139 = 
 140 = Parece que você não pode falar agora.
-141 = Simples
+141 = Individual
 142 = Dupla
 143 = Tripla
 144 = Rotação
