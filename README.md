@@ -1,9 +1,5 @@
 # Pokémon Black and White PT-BR
 
-> **Superseded.** For Pokémon Black, use [lucasliet/versao-preta](https://github.com/lucasliet/versao-preta): the
-> translation by Elite dos Quatro Traduções, with this mod's translation of eidos's own interface. This repository is kept
-> as the source of those interface words and is no longer updated.
-
 **Unofficial.** Pokémon Black and Pokémon White in Brazilian Portuguese, as a mod for
 [eidos](https://github.com/Project-Holon/eidos).
 
@@ -16,8 +12,9 @@ do eidos, ou pelo launcher.*
   titles.
 - Move names (see [Official sources](#official-sources)).
 - eidos's own menus and settings.
+- Pictures with translated text, from Elite dos Quatro Traduções' fan translation.
 
-Species, people, places, Abilities and items keep their English names. Pictures that contain text are not changed.
+Species, people, places, Abilities and items keep their English names.
 
 ## Official sources
 
@@ -43,7 +40,10 @@ etiqueta de tipo do eidos; Veneno acompanha por consistência.*
 ## Needs
 
 - eidos and Pokémon Black or Pokémon White. The translation was made from the English version, and tested only with it.
-  The two English games hold the same text files, so one mod serves both.
+  The two games share the text paths this mod overrides, so one mod serves both.
+- eidos cannot choose a different mod file by game version. The translated pictures use Black's files at the three
+  paths where the Black and White conversions differ, and include White-only files at paths Black does not use. This
+  keeps one mod available for both games; a White screen that uses one of those shared paths may show the Black variant.
 - Tested with eidos 0.3.0. White was run only through the opening.
 
 ## Known limits
@@ -60,6 +60,14 @@ Remove the old `ptbr` folder from the profile's `mods` folder, so the translatio
 
 The translation tables and the tools that build these files are in
 [lucasliet/eidos](https://github.com/lucasliet/eidos/tree/feature/switch-port/tools/ptbr). `mod/` holds their output.
+
+## Asset credits
+
+The translated pictures are by **Elite dos Quatro Traduções**, from
+[Pokémon Versão Preta](https://e4t.com.br/downloads/arquivo/19-pokemon-versao-preta/) and the
+[project information page](https://e4t.com.br/projetos/projeto-preto-branco/informacoes-projeto-pokemon-preto-branco/).
+They are used under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt_BR). The E4T team-credit
+section appears in the separate staff-roll text bank, not in these picture assets.
 
 ## License
 
