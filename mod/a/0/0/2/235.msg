@@ -210,14 +210,14 @@
 210 = É tímido apesar da aparência.\nMas, se fica furioso, ataca com\nas enormes presas.
 211 = Dispara os espinhos venenosos\ndo corpo em todas as direções.\nSeu formato redondo dificulta nadar.
 212 = Ergue as pinças com marcas que\nparecem olhos para intimidar.\nTambém as abaixa com violência.
-213 = Guarda bagas na concha.\nCom o tempo, elas fermentam\ne viram sucos deliciosos.
+213 = Guarda frutas na concha.\nCom o tempo, elas fermentam\ne viram sucos deliciosos.
 214 = Adora mel doce. Para ficar com\ntodo o mel, afasta rivais usando\nseu chifre favorito.
 215 = Um Pokémon esperto e ardiloso.\nDois podem roubar ovos: um deles\ndistraí os pais enquanto o outro age.
 216 = Deixa o mel penetrar nas patas\npara poder lambê-las o tempo todo.\nCada pata tem um sabor único.
-217 = Em seu território, deixa arranhões\nem árvores que dão bagas\nou frutas deliciosas.
+217 = Em seu território, deixa arranhões\nem árvores que dão\nfrutas deliciosas.
 218 = Seu corpo é feito de magma.\nSe não continuar se mexendo,\nesfria e endurece.
 219 = Sua temperatura corporal chega\na cerca de 10.000 graus Celsius.\nChamas saem de fendas na carapaça.
-220 = Tem um olfato muito apurado.\nLocaliza cogumelos, bagas e até\nfontes termais sob o gelo.
+220 = Tem um olfato muito apurado.\nLocaliza cogumelos, frutas e até\nfontes termais sob o gelo.
 221 = Sua pelagem desgrenhada o protege\ndo frio. Suas presas de gelo\naumentam quando neva.
 222 = Muitos vivem nos mares limpos\ndo sul. Ao que parece, não vivem\nem águas poluídas.
 223 = Dispara água com força. O jato\nsempre acerta a presa, mesmo que\nRemoraid esteja no fundo do mar.
@@ -407,7 +407,7 @@
 407 = Cada mão contém toxinas\ndiferentes, mas as duas perfuram\ncom potência quase fatal.
 408 = Viveu na selva há 100 milhões\nde anos e derrubava árvores\ncom cabeçadas.
 409 = Se dois batessem as cabeças,\nseus crânios de quase 30 cm\nos impediriam de desmaiar.
-410 = É excepcionalmente blindado.\nAssim, pode comer grama e bagas\nsem precisar lutar.
+410 = É excepcionalmente blindado.\nAssim, pode comer grama e frutas\nsem precisar lutar.
 411 = Alinhados lado a lado, nenhum\ninimigo conseguia romper. Assim\nprotegiam seus filhotes.
 412 = Mesmo sem materiais para casulo\npor perto, ele sempre acaba com\num manto, de algum jeito.
 413 = Ao evoluir, seu corpo absorve\nmateriais do ambiente. Por isso,\nhá muitas variações de corpo.

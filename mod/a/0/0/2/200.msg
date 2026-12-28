@@ -181,7 +181,7 @@
 180 = Meu Ovo é incrível!
 181 = Lá se foi o Ovo que eu queria...
 182 = Isso!\nConsegui o Ovo que eu queria!
-183 = Se tivesse parado ali,\neu teria ganhado uma baga.
+183 = Se tivesse parado ali,\neu teria ganhado uma fruta.
 184 = Boas-vindas à Sala de União.{BE01}\nSe precisar de ajuda com alguma coisa,\né só me chamar!{BE01}
 185 = 
 186 = Qual assunto você gostaria\nque eu explicasse?

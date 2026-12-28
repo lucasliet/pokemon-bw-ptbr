@@ -80,7 +80,7 @@
 79 = Causa mais dano a Pokémon\ndo mesmo sexo.
 80 = Aumenta a Velocidade\nsempre que ele recua.
 81 = Aumenta a evasão durante\numa nevasca de granizo.
-82 = Incentiva o uso precoce\nde uma baga equipada.
+82 = Incentiva o uso precoce\nde uma fruta equipada.
 83 = Leva o Ataque ao máximo ao\nreceber acerto crítico.
 84 = Aumenta a Velocidade ao\nusar o item segurado.
 85 = Enfraquece golpes do\ntipo Fogo.
@@ -125,7 +125,7 @@
 124 = Rouba o item se atingido\npor outro Pokémon.
 125 = Remove efeitos extras\npara aumentar o dano.
 126 = Inverte o efeito das\nmudanças de atributo.
-127 = Deixa o inimigo nervoso,\nincapaz de comer bagas.
+127 = Deixa o inimigo nervoso,\nincapaz de comer frutas.
 128 = Aumenta o Ataque quando\nseus atributos caem.
 129 = Reduz atributos com os PS\nna metade ou menos.
 130 = Pode desativar um golpe\nusado contra o Pokémon.
@@ -137,7 +137,7 @@
 136 = Reduz o dano quando os\nPS estão cheios.
 137 = Fortalece ataques físicos\nquando envenenado.
 138 = Fortalece ataques\nespeciais quando queimado.
-139 = Pode gerar outra baga\napós uma ser usada.
+139 = Pode gerar outra fruta\napós uma ser usada.
 140 = Prevê o ataque de um\naliado e desvia dele.
 141 = Aumenta um atributo e\nreduz outro.
 142 = Protege o Pokémon de\ndano causado pelo clima.

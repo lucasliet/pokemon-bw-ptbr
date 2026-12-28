@@ -47,7 +47,7 @@
 60 = Nham, nham... Delicioso!\nEste é o melhor momento do meu dia!
 61 = Nham, nham... Delicioso! Mas acho\nque não foi isso que eu pedi...
 62 = Meu Pokémon tem um paladar refinado. Quero\num sanduíche de {0109:0000}, por favor.
-63 = Um prato de bagas para todos! A chef\npode mostrar toda a sua habilidade nele.
+63 = Um prato de frutas para todos! A chef\npode mostrar toda a sua habilidade nele.
 64 = Nhoc, nhoc...\nAh, os sabores são simplesmente divinos!
 65 = Nhoc, nhoc...{BE01}\nAh, não. Está uma delícia, mas este não é\no meu pedido.
 66 = Meu Pokémon e eu estamos loucos por\num sanduíche de {0109:0000}! Por favor!

@@ -184,7 +184,7 @@
 183 = Também há caixas ao lado dos itens\nno estojo de Itens-chave.\n\nToque nelas para marcá-las e registrá-las\nno botão Pronto.
 184 = Você pode registrar até 25 funções e itens\nno botão Pronto.\n\nPara cancelar o registro, toque numa caixa\nmarcada para remover a marca de seleção.\n\nPressione SELECT para mudar a\nordem das funções e itens da lista.
 185 = Insira um dos jogos a seguir em outro\nsistema DS e ligue o console.\n- Pokémon Diamond Version\n- Pokémon Pearl Version\n- Pokémon Platinum Version\n- Pokémon HeartGold Version\n- Pokémon SoulSilver Version\nNo Menu do DS, toque em DS Download Play\ne selecione Poké Transfer.
-186 = Quando os Pokémon forem recebidos,\nselecione os seis Pokémon que você quer\ntransferir para Pokémon Black Version ou\nPokémon White Version e deslize-os\npara dentro do quadro à sua direita.\n\nOs Pokémon enviados pelo Poké Transfer NÃO\nPODEM voltar para os jogos de origem.
+186 = Quando os Pokémon forem recebidos,\nselecione os seis Pokémon que você quer\ntransferir para Pokémon Preto ou\nPokémon Branco e deslize-os\npara dentro do quadro à sua direita.\n\nOs Pokémon enviados pelo Poké Transfer NÃO\nPODEM voltar para os jogos de origem.
 187 = Toque na Tela de Toque para puxar\na Poké Bola para trás, mirar no Pokémon\ne soltá-la.\n\nAlguns Pokémon podem estar escondidos\nna grama ou atrás de árvores.
 188 = Quando uma Poké Bola acertar um Pokémon,\nele sairá de onde estava escondido.\nJogue outra Poké Bola para capturá-lo.\n\nTente capturar os seis Pokémon\nno limite de tempo.
 189 = Às vezes, surge uma névoa rosa.\nAcerte-a com sua Poké Bola\npara fazer o Pokémon dormir.\n\nPokémon dormindo não se movem,\no que facilita capturá-los.

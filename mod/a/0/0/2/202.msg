@@ -361,9 +361,9 @@
 360 = O usuário atinge o alvo com um giro\nem alta velocidade. Quanto mais lento\no usuário, maior o dano.
 361 = O usuário desmaia. Em troca, o Pokémon\nque entrar em seu lugar recupera os PS\ne tem seus problemas de status curados.
 362 = Se os PS do alvo estiverem em cerca de\nmetade, este ataque causará\no dobro do dano.
-363 = O usuário usa a baga que está segurando\npara obter energia e atacar.\nA baga define o tipo e a força do golpe.
+363 = O usuário usa a fruta que está segurando\npara obter energia e atacar.\nA fruta define o tipo e a força do golpe.
 364 = Um ataque que acerta um alvo usando\nProteger ou Detectar. Também anula\no efeito desses golpes.
-365 = O usuário bica o alvo. Se ele estiver\nsegurando uma baga, o usuário a come\ne obtém seu efeito.
+365 = O usuário bica o alvo. Se ele estiver\nsegurando uma fruta, o usuário a come\ne obtém seu efeito.
 366 = O usuário cria um vendaval turbulento\nque aumenta a Velocidade de todos os\nPokémon da equipe por quatro turnos.
 367 = O usuário pressiona pontos de tensão,\naumentando bastante um de\nseus atributos.
 368 = O usuário revida com muito mais força\ncontra o alvo que lhe causou dano\npor último.
@@ -448,7 +448,7 @@
 447 = O usuário enrola o alvo numa planta\ne o faz tropeçar. Quanto mais pesado\no alvo, maior o dano.
 448 = O usuário ataca com uma onda sonora\nbaseada nas palavras que aprendeu.\nPode também confundir o alvo.
 449 = O usuário dispara incontáveis tiros de\nluz no alvo. Seu tipo varia conforme\no Plate que o usuário estiver segurando.
-450 = O usuário morde o alvo. Se ele estiver\nsegurando uma baga, o usuário a come\ne ganha seu efeito.
+450 = O usuário morde o alvo. Se ele estiver\nsegurando uma fruta, o usuário a come\ne ganha seu efeito.
 451 = O usuário ataca com uma carga elétrica.\nPode usar a eletricidade restante\npara aumentar seu Atq. Esp.
 452 = O usuário choca seu corpo rústico\ncontra o alvo para atacar.\nO usuário também sofre danos sérios.
 453 = O usuário investe contra o alvo numa\nvelocidade que o torna quase invisível.\nCom certeza ataca primeiro.
@@ -508,7 +508,7 @@
 507 = O usuário leva o alvo ao céu,\ne o derruba no próximo turno.\nO alvo não pode atacar no céu.
 508 = O usuário gira suas engrenagens,\naumentando Ataque e muito a Velocidade.
 509 = O usuário joga o alvo e troca por outro\nPokémon da equipe dele. Na natureza,\na batalha termina.
-510 = O usuário ataca o alvo com fogo.\nSe o alvo estiver segurando uma baga,\nela queima e fica inutilizável.
+510 = O usuário ataca o alvo com fogo.\nSe o alvo estiver segurando uma fruta,\nela queima e fica inutilizável.
 511 = O usuário suprime o alvo e o faz\nagir por último.
 512 = O usuário atinge o alvo com agilidade.\nSe não estiver segurando um item,\neste ataque causa dano enorme.
 513 = O usuário copia o tipo do alvo,\ntornando-se do mesmo tipo que ele.

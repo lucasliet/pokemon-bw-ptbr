@@ -8,8 +8,8 @@
 7 = Se vir {0101:0000} nesta floresta,\npor favor me avise.{BE01}\nIsso será prova de que Pokémon\nestão vivendo nesta floresta.
 8 = Mas--esse {0101:0000} não foi capturado\nhoje, foi? Hoo!{BE01}\nO que quero saber é se\n{0101:0000} ainda vive na floresta.{BE01}\nA própria floresta quer saber também!
 9 = Notou a beleza do céu hoje?\nAmanhã também estará bonito!
-10 = Vamos colher bagas juntos!
-11 = Preciso de bagas para o jantar de amanhã,\nentão vá colher algumas, tá bom?
+10 = Vamos colher frutas juntos!
+11 = Preciso de frutas para o jantar de amanhã,\nentão vá colher algumas, tá bom?
 12 = Vamos fazer uma Batalha Tripla com os\nPokémon que me esforcei tanto para criar!
 13 = A Batalha Tripla é um novo estilo\nde batalha: use três Pokémon!{BE01}\nJunte três Pokémon\npara usar na batalha!
 14 = Ah... Eu queria ver\nos Pokémon que você criou.

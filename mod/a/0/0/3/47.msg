@@ -46,7 +46,7 @@
 49 = Líder de Ginásio mais popular?
 50 = Parte mais divertida de Pokémon?
 51 = Cancelar
-52 = Esta pesquisa é...\num pedido meu.{BE01}\nVocê precisa descobrir qual é\nmais popular, Pokémon Black Version{BE00}\nou Pokémon White Version.{BE01}\nA pesquisa deve ser feita\npor duas horas ou mais.{BE01}\nTambém penso em jogar Pokémon.\nQuero saber qual é o mais popular.{BE01}
+52 = Esta pesquisa é...\num pedido meu.{BE01}\nVocê precisa descobrir qual é\nmais popular, Pokémon Preto{BE00}\nou Pokémon Branco.{BE01}\nA pesquisa deve ser feita\npor duas horas ou mais.{BE01}\nTambém penso em jogar Pokémon.\nQuero saber qual é o mais popular.{BE01}
 53 = Esta pesquisa é...\num pedido de um Professor Pokémon.{BE01}\nVocê precisa descobrir qual é o\nPokémon inicial mais popular.{BE01}\nA pesquisa deve ser feita por\nduas horas ou mais.{BE01}\nEle quer usar os resultados\npara a pesquisa dele.{BE01}
 54 = Esta pesquisa é...\num pedido de uma mãe.{BE01}\nVocê precisa descobrir há quanto tempo\nas pessoas jogam o jogo.{BE01}\nA pesquisa deve ser feita por\nquatro horas ou mais.{BE01}\nEla quer comparar o tempo de jogo da\ncriança com o resultado da pesquisa.{BE01}
 55 = Esta pesquisa é...\num pedido de uma empresa de jornal.{BE01}\nVocê precisa descobrir quais são a\nmaioria, homens ou mulheres.{BE01}\nA pesquisa deve ser feita por\nquatro horas ou mais.{BE01}\nEles querem publicar o resultado\nna edição de amanhã cedo.{BE01}
@@ -70,7 +70,7 @@
 73 = Esta pesquisa é...\num pedido de um Líder de Ginásio.{BE01}\nVocê precisa descobrir quem é o\nLíder de Ginásio mais popular.{BE01}\nA pesquisa deve ser feita por\n24 horas ou mais.{BE01}\nEle quer usar o resultado\npara a administração do Ginásio dele.{BE01}
 74 = Esta pesquisa é...\num pedido meu.{BE01}\nVocê precisa descobrir a parte\nmais divertida de Pokémon.{BE01}\nA pesquisa deve ser feita\npor 24 horas ou mais.{BE01}\n...Os adultos têm muito com que lidar.{BE01}\nA partir de agora, vou viver\numa vida dedicada a Pokémon.{BE01}\nVou pesquisar o encanto de Pokémon!{BE01}
 75 = ...Ah?{BE01}\nVocê já passou por tantas pessoas!\nSabia que conseguiria, {0100:0001}.{BE01}\nOs dados atuais já bastam.\nEntregue-me os resultados da pesquisa!{BE01}
-76 = Esta pesquisa é...\num pedido meu.{BE01}\nEsta pesquisa exige que você passe por\ncinco ou mais pessoas para saber qual é{BE00}\nmais popular, Pokémon Black Version{BE00}\nou Pokémon White Version.{BE01}\nTambém penso em jogar Pokémon.\nQuero saber qual é o mais popular.{BE01}
+76 = Esta pesquisa é...\num pedido meu.{BE01}\nEsta pesquisa exige que você passe por\ncinco ou mais pessoas para saber qual é{BE00}\nmais popular, Pokémon Preto{BE00}\nou Pokémon Branco.{BE01}\nTambém penso em jogar Pokémon.\nQuero saber qual é o mais popular.{BE01}
 77 = Esta pesquisa é...\num pedido de um Professor Pokémon.{BE01}\nEsta pesquisa exige que você passe por\ncinco ou mais pessoas para descobrir{BE00}\no Pokémon inicial mais escolhido.{BE01}\nEle quer usar o resultado da pesquisa\npara o trabalho dele.{BE01}
 78 = Esta pesquisa é...\num pedido de uma mãe.{BE01}\nEsta pesquisa exige que você passe por\ndez ou mais pessoas para descobrir{BE00}\nhá quanto tempo as pessoas{BE00}\npassam jogando o jogo.{BE01}\nEla quer comparar o tempo de jogo da\ncriança com o resultado da pesquisa.{BE01}
 79 = Esta pesquisa é...\num pedido de uma empresa de jornal.{BE01}\nEsta pesquisa exige que você passe por\ndez ou mais pessoas para descobrir{BE00}\nquais são a maioria,{BE00}\nhomens ou mulheres.{BE01}\nEles querem publicar o resultado\nna edição de amanhã cedo.{BE01}
@@ -215,7 +215,7 @@
 218 = Resultado da pesquisa\n“O que você mais quer ser?”{BE00}\nrelatado ao líder!{BE01}
 219 = Resultado da pesquisa\n“Líder de Ginásio mais popular?”{BE00}\nrelatado ao líder!{BE01}
 220 = Resultado da pesquisa\n“Qual versão é mais popular?”{BE00}\nrelatado ao líder!{BE01}
-221 = Hmm... Entendi...{BE01}\nSobre Pokémon Black Version e\nPokémon White Version, mais pessoas{BE00}\nescolheram Pokémon {0113:0000} Version.{BE01}\nIsso ajuda bastante.{BE01}\nParece divertido jogar qualquer versão.\nAgora ficou mais difícil escolher!{BE01}
+221 = Hmm... Entendi...{BE01}\nSobre Pokémon Preto e\nPokémon Branco, mais pessoas{BE00}\nescolheram Pokémon {0113:0000} Version.{BE01}\nIsso ajuda bastante.{BE01}\nParece divertido jogar qualquer versão.\nAgora ficou mais difícil escolher!{BE01}
 222 = Hmm... Entendi...{BE01}\n“{0113:0000}” parece ser o\nPokémon inicial mais escolhido.{BE01}\nIsso me surpreendeu.\nÉ por isso que a pesquisa é interessante!{BE01}
 223 = Hmm... Entendi...{BE01}\n“{0113:0000}” parece ser\no horário mais comum para jogar.{BE01}\nFico feliz que as pessoas curtam o jogo\npor tantas horas!{BE01}
 224 = Hmm... Entendi...{BE01}\nEntre mulheres e homens,\na maioria de quem joga Pokémon{BE00}\né “{0113:0000}.”{BE01}\nQualquer pessoa pode curtir Pokémon!\nQuero que todos aproveitem.{BE01}

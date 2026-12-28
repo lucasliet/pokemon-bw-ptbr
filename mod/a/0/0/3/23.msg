@@ -16,9 +16,9 @@
 15 = Uau! Muito bem! Está certo!{BE01}\nO livro que estou lendo diz:{BE01}\n“Ele solta chamas pelas narinas.\nQuando não está bem, solta{BE00}\nsó fumaça.”{BE01}\nÉ um pouco diferente de “sai fumaça da\ncabeça enquanto corre”.{BE01}\n...Talvez a resposta deste bilhete\nnão seja um ser vivo. Hehe!{BE01}
 16 = “Uma chama arde em seu corpo e sai\nfumaça da cabeça enquanto{BE00}\nele corre.”{BE01}\nJá descobriu?{BE01}\n...Talvez a resposta deste bilhete\nnão seja um ser vivo! Hehe!{BE01}
 17 = Já encontrou o terceiro bilhete?\nMuito bem!{BE01}\n...Então, o que diz o bilhete?{BE01}\n“Se aquecer numa panela,\nfica delicioso. O que é?”{BE01}\nO livro que estou lendo é sobre Tepig...{BE01}\nMas você não acha que este livro\nsobre Tepig é a resposta, acha?!
-18 = Ah, sei que está brincando!{BE01}\n...Isso me lembra: já vi doces feitos\naquecendo bagas.{BE01}\nComo será que se chamavam?{BE01}
-19 = Claro que não!{BE01}\n...Isso me lembra: já vi doces feitos\naquecendo bagas.{BE01}\nComo será que se chamavam?{BE01}
-20 = Já vi doces feitos\naquecendo bagas.{BE01}\nComo será que se chamavam?{BE01}
+18 = Ah, sei que está brincando!{BE01}\n...Isso me lembra: já vi doces feitos\naquecendo frutas.{BE01}\nComo será que se chamavam?{BE01}
+19 = Claro que não!{BE01}\n...Isso me lembra: já vi doces feitos\naquecendo frutas.{BE01}\nComo será que se chamavam?{BE01}
+20 = Já vi doces feitos\naquecendo frutas.{BE01}\nComo será que se chamavam?{BE01}
 21 = ...Você viu o último bilhete e veio\nfalar comigo?{BE01}\nCerto. Vou fazer a última pergunta!{BE01}\n“Você pode desafiar a Líder de Ginásio\nse vencer de mim?”
 22 = Hehe! Isso mesmo!\nVamos lá, Treinador!{BE01}
 23 = Hummm...\nQue pena!{BE01}\nVou contar a resposta\nse você vencer de mim!{BE01}
@@ -57,7 +57,7 @@
 56 = É um livro de ligar os pontos\ncom muitos desenhos de Pokémon.
 57 = É um conto de fadas sobre um menino\nque encontrou um Pokémon{BE00}\npela primeira vez na vida.{BE01}\nEle está com um pequeno Pokémon marrom.{BE01}
 58 = É a história de um menino que parte\numa grande aventura com Pokémon.{BE01}\nDois meninos e uma menina vivem\naventuras juntos.
-59 = Fala de doces deliciosos feitos\naquecendo bagas numa panela.{BE01}\nNa distante região de Sinnoh, há doces\nchamados “Poffins”, feitos de bagas,{BE00}\ne os Pokémon adoram!{BE01}
+59 = Fala de doces deliciosos feitos\naquecendo frutas numa panela.{BE01}\nNa distante região de Sinnoh, há doces\nchamados “Poffins”, feitos de frutas,{BE00}\ne os Pokémon adoram!{BE01}
 60 = Há um bilhete na contracapa...{BE01}\n“Impressionante você chegar até aqui!{BE01}\nEra de esperar isso de um desafiante\ncomo você!{BE01}\nAgora, vamos à terceira pergunta!{BE01}\n{FF00:0001}P: Se aquecer numa panela, fica\ndelicioso. O que é?{BE01}\n{FF00:0000}A pista está numa estante mais perto\nda entrada do que esta!”
 61 = Há um bilhete na contracapa...{BE01}\n“Como eu imaginava, essa pergunta foi\nfácil. Agora, vamos à segunda pergunta!{BE01}\n{FF00:0001}P: Uma chama arde em seu corpo e sai\nfumaça da cabeça enquanto{BE00}\nele corre...{BE00}\nQue livro é esse?{FF00:0000}{BE01}\nA pista...\nTalvez alguém esteja lendo o livro.”
 62 = Há um bilhete entre as páginas!{BE01}\n“Você chegou até aqui. Muito bem!{BE01}\nVocê tem sabedoria e força!\nEstou ansiosa pela nossa batalha!{BE01}\nLíder de Ginásio Lenora”

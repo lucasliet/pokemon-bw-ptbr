@@ -474,7 +474,7 @@
 473 = Quando estamos cercados de verde,\nganhamos mais energia. Não acha?{BE00}\nObrigado, Mãe Natureza!
 474 = Estamos totalmente em sintonia!{BE01}\nUsando nossa conexão incrível,\nvou te ensinar tudo sobre os Rangers!{BE01}
 475 = Na verdade, a gente aprendeu\ntudo sobre você!
-476 = Você conhece muito\nsobre esta baga?{BE01}
+476 = Você conhece muito\nsobre esta fruta?{BE01}
 477 = Preste bem atenção...{BE01}\nVocê pode ouvir o som\nda respiração dos Pokémon e das plantas.
 478 = A Mãe Natureza muda de visual\nconforme as estações...{BE00}\nIsso é algo que eu valorizo muito!{BE01}
 479 = Certo!\nVocê parece valorizar a natureza!
@@ -1289,7 +1289,7 @@
 1288 = Ah...\nNão consegui vencer...
 1289 = Oi, oi! Treinador!{BE01}\nVou mostrar\nque tipo de Pokémon eu tenho!{BE01}
 1290 = Viu meus Pokémon?\nSão resistentes e ótimos, né?
-1291 = Pokémon com a habilidade Sturdy\nnão podem ser derrotados com um só golpe!
+1291 = Pokémon com a habilidade Robustez\nnão podem ser derrotados com um só golpe!
 1292 = Oi, oi! Treinador!{BE01}\nMe mostra que tipos de Pokémon\nvocê está treinando!{BE01}
 1293 = Que legal! Eu não sabia\ndesse jeito de criar Pokémon!
 1294 = Deixa um Pokémon evoluir e ele fica\nmais forte, mas se não deixar evoluir,{BE00}\nele aprende golpes mais rápido.
@@ -1327,7 +1327,7 @@
 1326 = Há tantas coisas para pensar,\nmas isso faz parte da graça das{BE00}\nBatalhas Triplas!
 1327 = Eu escolho um golpe, e\nmeu Pokémon o executa.{BE01}\nEm instantes, esse golpe vai\nalcançar seu Pokémon!{BE01}
 1328 = Perdi, mas durante a batalha,\nestávamos conectados. Não é?
-1329 = Esta baga pode conectar\nvocê e seus Pokémon.{BE01}
+1329 = Esta fruta pode conectar\nvocê e seus Pokémon.{BE01}
 1330 = De hoje para amanhã...\npessoas, Pokémon e o mundo...{BE01}\nAmo essa sensação de conexão...
 1331 = Não estou correndo agora,\nmas costumo disparar em frente{BE00}\no mais rápido que posso!{BE01}
 1332 = Ainda não cruzei\na linha de chegada da vitória!
@@ -1428,15 +1428,15 @@
 1427 = Talvez eu deva treinar corpo e mente\nficando debaixo de uma cachoeira!
 1428 = Eu e meu Pokémon passamos tanto tempo\njuntos que não precisamos de palavras{BE00}\npara nos entendermos.{BE01}\nAcha que consegue nos vencer?{BE01}
 1429 = Vocês também se entendem\nmuito bem!
-1430 = Quando vir esta baga,\nlembre-se da gente!{BE01}
+1430 = Quando vir esta fruta,\nlembre-se da gente!{BE01}
 1431 = Gosto do meu trabalho de Ranger, mas adoro\npassar meu tempo com Pokémon!{BE01}\nNão importa o que aconteça, não vou\nabandonar meu Pokémon!
 1432 = Você cria esses Pokémon sozinho?\nOu conta com a Creche Pokémon?{BE01}
 1433 = Eu só estava pensando em Ovos...
-1434 = Compartilhe esta baga com\nseu precioso Pokémon!{BE01}
+1434 = Compartilhe esta fruta com\nseu precioso Pokémon!{BE01}
 1435 = A Creche Pokémon na Rota 3!{BE01}\nSe deixar dois Pokémon lá,\npode encontrar um Ovo!
 1436 = Meus Pokémon estão correndo por\neste belo campo...{BE00}\nDê uma olhada!{BE01}
 1437 = Eles estavam pulando\npor aqui há poucos minutos!
-1438 = Compartilhe a baga com seu Pokémon!{BE01}
+1438 = Compartilhe a fruta com seu Pokémon!{BE01}
 1439 = Eles devem estar cansados\nde tanto correr.{BE00}\nAh! Que fofos!
 1440 = Tudo bem ter uma batalha\ndurante um piquenique, não é?{BE01}
 1441 = Fey: Seus Pokémon são\nótimos amigos, não são?{BE01}\nSue: Acabou enquanto eu estava\npensando no que meu parceiro faria.

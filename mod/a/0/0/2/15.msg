@@ -174,8 +174,8 @@
 173 = Um pântano envolveu\no time adversário!
 174 = O pântano ao redor do seu time\ndesapareceu!
 175 = O pântano ao redor do time inimigo\ndesapareceu!
-176 = O seu time está nervoso demais\npara comer bagas!
-177 = O time inimigo está nervoso demais\npara comer bagas!
+176 = O seu time está nervoso demais\npara comer frutas!
+177 = O time inimigo está nervoso demais\npara comer frutas!
 178 = Criou uma área estranha em que\na Defesa e a Def. Esp. são trocadas!
 179 = A Sala Maravilhosa acabou, e a Defesa\ne a Def. Esp. voltaram ao normal!
 180 = Criou uma área estranha em que\nos itens segurados perdem os efeitos!

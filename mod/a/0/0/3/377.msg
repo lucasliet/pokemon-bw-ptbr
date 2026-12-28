@@ -11,9 +11,9 @@
 10 = Fachada! Fachada! Quando o usuário\nestiver envenenado, paralisado,{BE00}\nou queimado, o ataque dele dobra!
 11 = Isso mesmo.{BE01}\nEu encontro pedras, e aí\neu dou para as pessoas...{BE00}\nEssa é a minha vida simples.{BE00}\nVocê arrasa...{BE01}
 12 = Toma, vou te dar a Rocha Úmida\nque encontrei hoje de manhã.{BE01}
-13 = Toma, vou te dar a Heat Rock\nque encontrei esta tarde.{BE01}
-14 = Toma, vou te dar a Smooth Rock\nque encontrei hoje à noite.{BE01}
-15 = Toma, vou te dar a Icy Rock\nque encontrei esta noite.{BE01}
+13 = Toma, vou te dar a Rocha Ígnea\nque encontrei esta tarde.{BE01}
+14 = Toma, vou te dar a Rocha Suave\nque encontrei hoje à noite.{BE01}
+15 = Toma, vou te dar a Rocha Gelada\nque encontrei esta noite.{BE01}
 16 = Tá, tá...{BE01}\nSe você gosta de pedras, volte amanhã...\nApareça em outro horário, se der.{BE00}\nPode contar comigo, eu sou pedra-pomes.
 17 = Rota 8
 19 = Dica de Treinador!{BE01}\n\nAperte SELECT para mudar a posição\ndos itens na Mochila!{BE01}\nPoink!

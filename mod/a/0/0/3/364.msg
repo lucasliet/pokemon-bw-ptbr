@@ -17,7 +17,7 @@
 16 = Dreen! Droooon!
 17 = Droon...
 18 = A temperatura e a umidade\ndentro da vitrine ao meu lado{BE00}\nsão controladas por uma máquina.
-19 = O vidro está levemente frio ao toque.{BE01}\nAs plantas dentro da vitrine\nproduziram bagas bonitas.
+19 = O vidro está levemente frio ao toque.{BE01}\nAs plantas dentro da vitrine\nproduziram frutas bonitas.
 20 = O vidro está muito frio ao toque.{BE01}\nAs plantas dentro da vitrine\nperderam todas as folhas.
 21 = O vidro está levemente morno ao toque.{BE01}\nAs plantas dentro da vitrine\nderam pequenos botões.
 22 = O vidro está muito quente ao toque.{BE01}\nAs plantas dentro da vitrine\ntêm folhas grandes e viçosas.

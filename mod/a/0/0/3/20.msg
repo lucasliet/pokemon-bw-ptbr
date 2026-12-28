@@ -6,8 +6,8 @@
 5 = Cheren: {0100:0000}, que tal batalhar\ncomigo?{BE01}\nQuero testar a importância dos itens\nnas batalhas.
 6 = Sério? Quero muito testar meus\nitens, então vou esperar aqui até você{BE00}\nresolver começar.
 7 = Cheren: Bem, vamos ver qual é\na eficácia dos meus itens...{BE01}\nOu talvez eu deva testar como me\nsaio numa batalha sem itens...?{BE01}\nEnfim, estamos em ambiente fechado,\nentão vamos batalhar sem exagerar!{BE01}
-8 = Cheren: Então saber usar bem os itens\né realmente importante.{BE01}\nAh, toma. {0100:0000}, vou te dar\nestas bagas.{BE01}
-9 = Cheren: Se der uma baga deste tipo\npara um Pokémon segurar, ele a come{BE00}\npara se curar se os PS caírem em batalha.{BE01}\nMas se der itens artificiais como Poções\npara os Pokémon segurarem, eles não{BE00}\nconseguem usá-los.{BE01}\nBem, boa sorte, então.{BE01}
+8 = Cheren: Então saber usar bem os itens\né realmente importante.{BE01}\nAh, toma. {0100:0000}, vou te dar\nestas frutas.{BE01}
+9 = Cheren: Se der uma fruta deste tipo\npara um Pokémon segurar, ele a come{BE00}\npara se curar se os PS caírem em batalha.{BE01}\nMas se der itens artificiais como Poções\npara os Pokémon segurarem, eles não{BE00}\nconseguem usá-los.{BE01}\nBem, boa sorte, então.{BE01}
 10 = Esta Escola de Treinadores existe para\natender aos pedidos de Treinadores que{BE00}\nquerem saber mais sobre Pokémon porque{BE00}\nos amam!
 11 = Pokémon têm poderes misteriosos\nchamados Habilidades.{BE01}\nAs Habilidades têm vários efeitos, e\nmuitos deles são ativados quando{BE00}\nos Pokémon estão em batalha!
 12 = Existe uma técnica que permite\ncancelar a evolução!{BE01}\nVou ler o livro sobre isso para você.\nPosso começar?{BE01}\n“Pode surpreender um Pokémon\ne interromper sua evolução apertando o{BE00}\nbotão B enquanto ele estiver evoluindo.”
