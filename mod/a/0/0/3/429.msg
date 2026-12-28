@@ -8,7 +8,7 @@
 7 = Mom: Nossa, nossa, {0100:0000}.{BE01}\nBatalhas Pokémon são tão animadas,\nnão são?{BE01}\nEu conseguia ouvir os gritos dos Pokémon\ndaqui de baixo!{BE01}
 8 = Hm. Isso com certeza me lembrou da\nminha primeira batalha Pokémon!{BE01}
 9 = Ah, e sabia? Depois de uma batalha,\nvocê precisa descansar seus Pokémon!{BE01}
-10 = Seu Pokémon está ótimo!{BE01}\nAgora, se for sair,\nnão esqueça o seu “Xtransceiver”!{BE01}
+10 = Seu Pokémon está ótimo!{BE01}\nAgora, se for sair,\nnão esqueça o seu “Comunicador X”!{BE01}
 11 = Você também vai agradecer à\nprofessora, certo?{BE00}\nMelhor ir logo, meu bem!
 12 = Mom: Ufa! Vou dar uma pausa na\narrumação.{BE01}\nVocê e seu Pokémon também devem\ndar uma pausa.{BE01}\nBons Treinadores não forçam seus\nPokémon além do limite.{BE01}
 13 = Mom: Você e seu Pokémon já devem estar\ncheios de energia de novo!{BE00}\nAgora você pode ir a qualquer lugar!

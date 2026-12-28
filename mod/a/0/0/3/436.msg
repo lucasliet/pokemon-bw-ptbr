@@ -27,10 +27,10 @@
 27 = N: {BE09:0001}A Pokédex, hein?{BE01}\nOu seja, vocês vão prender muitos e muitos\nPokémon em Poké Balls para isso.{BE01}\nEu também sou Treinador,\nmas não consigo deixar de me perguntar...{BE01}\nOs Pokémon são realmente felizes assim?{BE09:0000}{BE01}
 28 = {BE09:0001}Bem, {0100:0000}, será que é? Deixe eu\nouvir a voz do seu Pokémon de novo!{BE09:0000}{BE01}
 29 = N: {BE09:0001}Enquanto os Pokémon estiverem presos\nem Poké Balls...{BE01}\nNunca serão\nseres perfeitos.{BE01}\nPreciso mudar o mundo para\nos Pokémon, porque eles são meus amigos.{BE09:0000}{BE01}
-30 = Cheren: Hum... Que cara estranho.{BE01}\nMas não vou me preocupar com isso.{BE01}\nTreinadores e Pokémon se ajudam\nmutuamente!{BE01}\nEscute, vou seguir em frente.{BE01}\nQuero batalhar com o Líder de Ginásio\nna próxima cidade, Striaton City.{BE01}\nBusque enfrentar um Líder de Ginásio\ndepois do outro. A melhor forma de um{BE00}\nTreinador se tornar mais forte é desafiar{BE00}\nos Líderes de Ginásio de cada região.{BE01}
+30 = Cheren: Hum... Que cara estranho.{BE01}\nMas não vou me preocupar com isso.{BE01}\nTreinadores e Pokémon se ajudam\nmutuamente!{BE01}\nEscute, vou seguir em frente.{BE01}\nQuero batalhar com o Líder de Ginásio\nna próxima cidade, a Cidade de Striaton.{BE01}\nBusque enfrentar um Líder de Ginásio\ndepois do outro. A melhor forma de um{BE00}\nTreinador se tornar mais forte é desafiar{BE00}\nos Líderes de Ginásio de cada região.{BE01}
 31 = O que é isso?{BE01}\nVocê e seus Pokémon\nde alguma forma se parecem!
 32 = Deixe-me compartilhar\na minha experiência.{BE01}\nEstá me ouvindo? O número de Pokémon\nque você pode levar consigo é seis!
 33 = Os Pokémon fazem tudo o que\nestá ao seu alcance pelas pessoas.{BE01}\nAs pessoas tratam esses Pokémon\ncom amor e carinho.{BE01}\nÉ isso que eu acho que é a nossa\nrelação mútua.
 34 = Paisagens lindas e sons relaxantes...{BE01}\nNossa, eu aaadoro este lugar.\nMe deixa muito feliz.
 35 = Alguns Pokémon selvagens saltam da\ngrama alta e atacam...{BE01}\nMas você pode fazer amizade com esses\nPokémon se estender a mão para eles!
-36 = Accumula Town\nA Cidade de Crescimento Rápido!
+36 = Cidade de Accumula\nA Cidade de Crescimento Rápido!

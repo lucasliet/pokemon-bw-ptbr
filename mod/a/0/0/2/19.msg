@@ -13,7 +13,7 @@
 12 = Aguardando a decisão do seu amigo...\nAguarde um momento.
 13 = Não é possível gravar vídeos\ncom este Treinador... Aguarde.
 14 = Não é possível gravar vídeos\ncom este Treinador.
-15 = Não é possível gravar a última batalha.
+15 = Não dá para salvar a última batalha.
 16 = Limite de tempo:
 17 = 
 18 = {0201:0001}

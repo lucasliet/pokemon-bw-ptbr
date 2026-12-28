@@ -3,7 +3,7 @@
 2 = {0100:0000} recebeu a\nInsígnia Raio de Elesa!{BE01}
 3 = Com quatro Insígnias, incluindo\nesta Insígnia Raio, Pokémon até Nv. 50,{BE00}\ninclusive os trocados, obedecem.{BE01}\nE aqui está este golpe favorito.\nUse se quiser, claro.{BE01}
 4 = Troca Elétrica permite que o Pokémon\ntroque de lugar depois de atacar.{BE01}\nÉ claro que, se não tiver outro\nPokémon na equipe, não poderá trocar.{BE01}
-5 = Vai para Driftveil City agora?{BE01}\nClaro, afinal há um Ginásio Pokémon lá.\nAh...{BE01}\nAposto que não vai conseguir chegar.\nSabe de uma coisa?{BE01}\nVou resolver isso para você passar.\nEspere por mim na Rota 5.
+5 = Vai para a Cidade de Driftveil agora?{BE01}\nClaro, afinal há um Ginásio Pokémon lá.\nAh...{BE01}\nAposto que não vai conseguir chegar.\nSabe de uma coisa?{BE01}\nVou resolver isso para você passar.\nEspere por mim na Rota 5.
 6 = O que você quer fazer...\nO que seu Pokémon quer fazer...{BE01}\nNão seria incrível se os desejos\nde vocês combinassem?
 7 = Elesa: Acho que meu verdadeiro eu é\naquele que batalha como Líder de Ginásio.{BE01}\nO trabalho de modelo é fazer a visão\nde outra pessoa parecer realidade.{BE00}\nÉ interessante, mas não é fácil...
 8 = Você encara andar numa montanha-russa?{BE01}

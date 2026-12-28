@@ -59,7 +59,7 @@
 58 = Dinamarca
 59 = Djibuti
 60 = Dominica
-61 = República Dominicana
+61 = Rep. Dominicana
 62 = Equador
 63 = Egito
 64 = El Salvador
@@ -120,7 +120,7 @@
 119 = Liechtenstein
 120 = Lituânia
 121 = Luxemburgo
-122 = Macedônia (Ex-Rep. Iugoslava)
+122 = Macedônia (ARJM)
 123 = Madagascar
 124 = Malaui
 125 = Malásia
@@ -219,11 +219,11 @@
 218 = Reino Unido
 219 = Tanzânia
 220 = Estados Unidos da América
-221 = Ilhas Virgens dos Estados Unidos
+221 = Ilhas Virgens dos EUA
 222 = Uruguai
 223 = Uzbequistão
 224 = Vanuatu
-225 = Santa Sé (Estado da Cidade do Vaticano)
+225 = Santa Sé (Vaticano)
 226 = Venezuela
 227 = Vietnã
 228 = Wallis e Futuna

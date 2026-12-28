@@ -5,4 +5,4 @@
 4 = Não é incrível que essa casa fique na\nponte?
 5 = Hmmm...{BE01}\nEstou um pouco preocupado com o cara\ncantando lá fora...
 6 = A gente pode se mudar pra cá já?!
-7 = Este lugar não é ruim, mas eu preferiria\numa bela e grande mansão em Undella Town!
+7 = Este lugar não é ruim, mas eu preferiria\numa bela e grande mansão na Cidade de{BE00}\nUndella!

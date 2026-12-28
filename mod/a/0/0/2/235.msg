@@ -97,7 +97,7 @@
 97 = Ver o pêndulo balançando induz\nsono em três segundos, até em\nquem acabou de acordar.
 98 = Vive em tocas na areia da praia.\nAs pinças crescem de novo se\nquebrarem em batalha.
 99 = A pinça maior tem força de 10.000\ncavalos. Porém, é tão pesada que\né difícil de mirar.
-100 = Parece exatamente uma Poké Ball.\nÉ perigoso, pois pode dar choques\nou explodir ao toque.
+100 = Parece exatamente uma Poké Bola.\nÉ perigoso, pois pode dar choques\nou explodir ao toque.
 101 = Sabe-se que flutua ao vento\nquando inchado de eletricidade\narmazenada até estourar.
 102 = Seus seis ovos se comunicam por\ntelepatia. Reúnem-se rapidamente\nse forem separados.
 103 = É chamado de “A Selva Ambulante.”\nSe uma cabeça cresce demais, cai e\nvira um Exeggcute.
@@ -588,7 +588,7 @@
 588 = Quando ameaçados, cosprem\num líquido ácido para afastar\natacantes. Seu alvo é Shelmet.
 589 = Estes Pokémon evoluem ao vestir\na concha de um Shelmet. Sua armadura\nde aço protege o corpo inteiro.
 590 = Por algum motivo, parece uma\nPoké Ball. Libera esporos venenosos\npara afastar quem quer capturá-lo.
-591 = Exibem seus chapéus de Poké Ball\npara atrair presas, mas pouquíssimos\nPokémon caem nesse truque.
+591 = Exibem seus chapéus de Poké Bola\npara atrair presas, mas pouquíssimos\nPokémon caem nesse truque.
 592 = Paralisam presas com veneno\ne as arrastam para suas tocas,\na 8 km sob a superfície.
 593 = Impulsionam-se expelindo a água\ndo mar absorvida pelo corpo.\nSua comida favorita é energia vital.
 594 = Vivem flutuando em mar aberto.\nAo encontrar um Pokémon ferido,\neles o abraçam e o levam à costa.

@@ -17,7 +17,7 @@
 16 = 
 17 = 
 18 = 
-19 = REGISTRO DE BATALHA
+19 = REG. DE BATALHA
 20 = VITÓRIAS
 21 = DERROTAS
 22 = {BD03:0000}{0203:0000}
@@ -25,7 +25,7 @@
 24 = {BD03:0000}{0203:0000}
 25 = 
 26 = 
-27 = DATA DA ÚLTIMA PARTIDA
+27 = ÚLTIMA PARTIDA
 28 = {0201:0001}/{0201:0002}/{0203:0000}
 29 = 
 30 = 
@@ -59,7 +59,7 @@
 58 = Sua Lista de Amigos está cheia!
 59 = Esse Código de Amigo já foi\nregistrado.
 60 = Código de Amigo de {0100:0000}:\n{0203:0001} {0203:0002} {0203:0003}
-61 = CONFIRMAR CÓDIGO DE AMIGO
+61 = CÓDIGO DE AMIGO
 62 = 
 63 = 
 64 = 

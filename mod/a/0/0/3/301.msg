@@ -10,12 +10,12 @@
 11 = {BE09:0001}Você tem duas opções.{BE01}\nDesafie-me para uma batalha que não pode\nvencer, ou vá embora e assista ao{BE00}\nnascimento de um novo mundo em que{BE00}\nPokémon estejam livres das pessoas!{BE09:0000}{BE01}
 12 = N: {BE09:0001}Reshiram! Venha a mim!{BE09:0000}{BE01}
 13 = N: {BE09:0001}Zekrom! Venha a mim!{BE09:0000}{BE01}
-14 = A Dark Stone...\nEstá tremendo dentro da Mochila!
-15 = A Light Stone...\nEstá tremendo dentro da Mochila!
-16 = N: {BE09:0001}Sua Dark Stone está...{BE01}\nQuero dizer, Zekrom está...{BE09:0000}{BE01}
-17 = N: {BE09:0001}Sua Light Stone está...{BE01}\nQuero dizer, Reshiram está...{BE09:0000}{BE01}
-18 = A Dark Stone atrai a aura dos\narredores e a converte em{BE00}\numa força poderosa, que está... agora...{BE01}\nSendo liberada!
-19 = A Light Stone atrai a aura dos\narredores e a converte em{BE00}\numa força poderosa, que está... agora...{BE01}\nSendo liberada!
+14 = A Pedra da Escuridão...\nEstá tremendo dentro da Mochila!
+15 = A Pedra da Luz...\nEstá tremendo dentro da Mochila!
+16 = N: {BE09:0001}Sua Pedra da Escuridão está...{BE01}\nQuero dizer, Zekrom está...{BE09:0000}{BE01}
+17 = N: {BE09:0001}Sua Pedra da Luz está...{BE01}\nQuero dizer, Reshiram está...{BE09:0000}{BE01}
+18 = A Pedra da Escuridão atrai a aura dos\narredores e a converte em{BE00}\numa força poderosa, que está... agora...{BE01}\nSendo liberada!
+19 = A Pedra da Luz atrai a aura dos\narredores e a converte em{BE00}\numa força poderosa, que está... agora...{BE01}\nSendo liberada!
 20 = N: {BE09:0001}Reshiram e Zekrom...{BE01}\nEles já foram uma única vida.\nUm único Pokémon.{BE01}\nOpostos completos, ainda assim iguais.{BE01}\nReshiram e Zekrom são Pokémon que\naparecem diante do herói que reconhecem.{BE01}\nAh... Entendo.\nVocê realmente é um herói também.{BE09:0000}{BE01}
 21 = N: {BE09:0001}Zekrom e Reshiram...{BE01}\nEles já foram uma única vida.\nUm único Pokémon.{BE01}\nOpostos completos, ainda assim iguais.{BE01}\nZekrom e Reshiram são Pokémon que\naparecem diante do herói que reconhecem.{BE01}\nAh... Entendo.\nVocê realmente é um herói também.{BE09:0000}{BE01}
 22 = {BE09:0001}Vou dizer o que esse\nPokémon está dizendo para você.{BE01}\n“Quero batalhar com você.\nTente fazer de mim seu amigo e aliado.”{BE01}\nEle pretende testar você para ver se está\nmesmo em busca de ideais.{BE01}\nEu também estou curioso para ver\no quão forte você é.{BE01}\nCapture Zekrom e faça dele seu aliado!{BE09:0000}{BE01}
@@ -49,7 +49,7 @@
 50 = N: {BE09:0001}{0100:0000}!{BE09:0000}{BE01}
 51 = Ghetsis: Não vou permitir que ninguém\nme impeça! Não importa quem faça o quê!{BE01}
 52 = Cheren: Eu nunca vou perdoar você.{BE01}\nUsar o poder para fins egoístas...\nFins egoístas e malignos!
-53 = Alder: Você se aproveitou de N de forma\nvergonhosa e de suas crenças sinceras.
+53 = Alder: Você se aproveitou vergonhosamente\nde N e de suas crenças sinceras.
 54 = N: {BE09:0001}A minha fórmula estava errada?{BE09:0000}
 55 = Bzaaah...
 56 = Pweesh...
@@ -65,7 +65,7 @@
 66 = N: {BE09:0001}Falando como se entendesse...{BE01}\nAté agora, batalhamos um contra o outro\npor nossas convicções!{BE01}\nE, apesar disso... Por quê?!{BE09:0000}{BE01}
 67 = Alder: N, mesmo que não entendamos\num ao outro, isso não é motivo{BE00}\npara nos rejeitarmos.{BE01}\nToda discussão tem dois lados.{BE01}\nVocê acha que um único ponto de vista\ntem todas as respostas? Pense nisso.{BE01}
 68 = N: {BE09:0001}Quero falar com você sobre algo.{BE09:0000}{BE01}
-69 = {BE09:0001}É sobre quando encontrei você\npela primeira vez em Accumula Town.{BE01}\nFiquei chocado ao ouvir o que\nseu Pokémon estava dizendo.{BE09:0000}{BE01}
+69 = {BE09:0001}É sobre quando encontrei você\npela primeira vez na Cidade de Accumula.{BE01}\nFiquei chocado ao ouvir o que\nseu Pokémon estava dizendo.{BE09:0000}{BE01}
 70 = {BE09:0001}Fiquei chocado porque aquele\nPokémon disse que gostava de você.{BE01}\nEle disse que queria ficar com você.{BE09:0000}{BE01}
 71 = {BE09:0001}Eu não conseguia entender.{BE01}\nEu não conseguia acreditar que existissem\nPokémon que gostassem de pessoas.{BE01}\nPorque, até aquele momento,\neu nunca tinha conhecido um Pokémon assim.{BE09:0000}{BE01}
 72 = {BE09:0001}Conforme minha jornada avançava,\nmais inseguro eu ficava.{BE01}\nEu só encontrava Pokémon e pessoas\nque se comunicavam uns com os outros{BE00}\ne se ajudavam mutuamente.{BE01}\nEra por isso que eu precisava confirmar\nminhas convicções batalhando com você.{BE01}\nEu queria confrontar você de herói para\nherói. Eu precisava disso mais do que tudo.{BE09:0000}{BE01}

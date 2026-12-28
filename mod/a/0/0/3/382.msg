@@ -6,9 +6,9 @@
 14 = Seria legal brincar de esconde-esconde!
 15 = Bem-vindo ao Shopping Mall Nine!\nEle se chama Nine porque fica na Rota 9.{BE01}\nDá para lembrar pensando nisso:\n“Terminou as compras? Nein!”
 16 = Você já ouviu falar? Tem uma caverna\nao longo da Rota 9.{BE01}\nNão sei exatamente onde ela fica ou\no que tem dentro, porém.
-17 = Ei! Treinador Pokémon!{BE01}\nVocê conhece um item chamado\na Thunderstone?
+17 = Ei! Treinador Pokémon!{BE01}\nVocê conhece um item chamado\nPedra do Trovão?
 18 = Então você sabe que as Thunderstones\nfazem certos Pokémon evoluir, né? Massa!{BE01}
-19 = Então deixa eu te contar!{BE01}\nSe você usar a Thunderstone, certos\nPokémon evoluem!{BE01}
+19 = Então deixa eu te contar!{BE01}\nSe você usar a Pedra do Trovão, certos\nPokémon evoluem!{BE01}
 20 = Nosso encontro aqui deve ser destino!\nIsto é para você!{BE01}
-21 = Ouvi dizer que o Pokémon Eelektrik\nevolui com a Thunderstone.
+21 = Ouvi dizer que o Pokémon Eelektrik\nevolui com a Pedra do Trovão.
 22 = Shopping Mall Nine\nColorido e maravilhoso!

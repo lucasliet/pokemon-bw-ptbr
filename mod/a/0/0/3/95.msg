@@ -3,10 +3,10 @@
 2 = Professora Juniper: Elesa me ligou e\nperguntou tudo sobre Pokémon do tipo{BE00}\nElétrico, e lembrei de vocês.{BE01}\nPor isso quis ver vocês.\nTcharã! Brindes para vocês!{BE01}
 3 = Aqui, Cheren!{BE01}
 4 = Para você também, {0100:0000}.{BE01}
-5 = Se vir um Pokémon que queira\nque se junte a você,{BE00}\nuse um bom tipo de Poké Ball.{BE01}\nAfinal, pode ser a primeira e última\nvez que você vê esse Pokémon!{BE01}
+5 = Se vir um Pokémon que queira\nque se junte a você,{BE00}\nuse um bom tipo de Poké Bola.{BE01}\nAfinal, pode ser a primeira e última\nvez que você vê esse Pokémon!{BE01}
 6 = Sei que pode parecer estranho eu\ndizer isso, já que fui eu quem pediu{BE00}\npara completarem a Pokédex, mas,{BE00}\npor favor, aproveitem a jornada!{BE01}
 7 = Claro, não estou dizendo para deixarem\na Pokédex de lado. Mas vocês sabem!{BE01}\nAgora, se me dão licença,\ntenho que ir encontrar a Bianca.{BE01}
 8 = Cheren: Parece que a Professora\nnos deu a Pokédex como pretexto{BE00}\npara nos mandar em uma jornada.{BE01}\nPelo menos foi o que minha mãe disse.{BE01}\nElas queriam que conhecêssemos o\nmundo, então minha mãe, a da Bianca{BE00}\ne a sua pediram à Professora Juniper.{BE01}
 9 = {0100:0000}, o que fazemos agora?{BE01}\nQuero agradecer à professora indo\naté a Rota 4 capturar alguns{BE00}\nPokémon que ainda não peguei.{BE01}
-10 = Se você veio da Rota 4,\nNimbasa City fica logo à frente.{BE01}\nPróximo! Se veio de Nimbasa City,\na Rota 4 fica logo à frente!
-11 = Olhe o painel eletrônico para ver\no que está havendo em Nimbasa City!
+10 = Se você veio da Rota 4,\na Cidade de Nimbasa fica logo à frente.{BE01}\nPróximo! Se veio da Cidade de Nimbasa,\na Rota 4 fica logo à frente!
+11 = Olhe o painel eletrônico para ver\no que está havendo na Cidade de Nimbasa!

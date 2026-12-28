@@ -1,5 +1,5 @@
 0 = {0102:0000} parece querer sair da\nPoké Ball!{BE01}\nQuer deixá-lo sair?
-1 = A Poké Ball parou de se mexer...
+1 = A Poké Bola parou de se mexer...
 2 = {0102:0000} saiu pulando!{BE01}
 3 = Uau! Esse Pokémon! Não pode ser...{BE01}\nUma juba vermelha brilhante... e uma cauda\nexuberante... e um chifre único e nobre!{BE01}\nÉ exatamente igual à antiga lenda!{BE01}
 4 = Há muito tempo, uma guerra entre pessoas\ncomeçou um incêndio intenso nesta{BE00}\nfloresta, um jovem Pokémon ficou separado{BE00}\ndos pais.{BE01}\nCobalion, Terrakion e Virizion\nse uniram para cuidar deste Pokémon.{BE01}

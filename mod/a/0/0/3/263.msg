@@ -5,9 +5,9 @@
 4 = Nem uma mordida...{BE01}
 5 = Recolheu a linha rápido demais!{BE01}
 6 = Recolheu a linha tarde demais!{BE01}
-7 = {0100:0000} foi levado para o Entralink!{BE01}
-8 = Você não pode ir para o Entralink daqui!
-9 = Você não pode se teletransportar porque\nhá uma missão em andamento no Entralink.
-10 = Você não pode ir para o Entralink porque\nestá conectado com alguém.
-11 = Participando de uma missão em andamento\nno Entralink!{BE00}\nVocê retornará aqui após a missão.{BE01}\nVocê será enviado ao Entralink de outra\npessoa para participar da missão!{BE01}
+7 = {0100:0000} foi levado para o Conectamundos!{BE01}
+8 = Você não pode ir para o Conectamundos\ndaqui!
+9 = Você não pode se teletransportar porque\nhá uma missão em andamento no{BE00}\nConectamundos.
+10 = Você não pode ir para o Conectamundos\nporque está conectado com alguém.
+11 = Participando de uma missão em andamento\nno Conectamundos! Você retornará aqui{BE00}\napós a missão.{BE01}\nVocê será enviado ao Conectamundos de\noutra pessoa para participar da missão!{BE01}
 12 = A conexão foi perdida.

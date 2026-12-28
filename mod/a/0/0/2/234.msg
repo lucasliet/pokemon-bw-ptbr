@@ -126,7 +126,7 @@
 125 = 
 126 = 
 127 = 
-128 = Local desconhecido
+128 = Desconhecido
 129 = 
 130 = 
 131 = 
@@ -183,7 +183,7 @@
 182 = COMPARAR
 183 = 
 184 = FORMAS VISTAS
-185 = BRILHANTES VISTOS
+185 = BRILHANTES
 186 = {0201:0000}
 187 = {0201:0000}
 188 = (Brilhante)

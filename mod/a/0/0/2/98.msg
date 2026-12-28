@@ -1,7 +1,7 @@
 0 = E aí!\nSou {011C:0000}.
 1 = Prazer em conhecer você!\nAdoro {011C:0000}!
 2 = Você gosta de {011C:0000}?
-3 = Vamos desenhar! Quero desenhar\n{011C:0000}!
+3 = Vamos desenhar!\nQuero desenhar {011C:0000}!
 4 = Vamos batalhar!\nEu escolho {011C:0000}!
 5 = Sou Treinador de {011C:0000}!\nBatalhe comigo, por favor!
 6 = Vamos bater papo!\nQue tal {011C:0000}?
@@ -16,5 +16,5 @@
 15 = {011C:0000}?\nEntendi!
 16 = {011C:0000}?\nEspera aí!
 17 = Não quero\n{011C:0000}...
-18 = Foi divertido! Espero que a gente possa\n{011C:0000} de novo qualquer hora.
+18 = Foi divertido! Espero repetir\n{011C:0000} qualquer hora.
 19 = Até mais!\n{011C:0000}!

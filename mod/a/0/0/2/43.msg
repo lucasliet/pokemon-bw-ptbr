@@ -1,4 +1,4 @@
-0 = Um pouco de tudo
+0 = Diversos
 1 = Exercícios
 2 = Leitura
 3 = Música

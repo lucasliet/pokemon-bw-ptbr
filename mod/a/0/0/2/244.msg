@@ -7,10 +7,10 @@
 422 = Mar Oeste
 423 = Mar Oeste
 479 = Rotom
-487 = Forma Alternativa
+487 = Forma Alterada
 492 = Forma Terrestre
 493 = Arceus
-550 = Forma Listrada Vermelha
+550 = Listra Vermelha
 555 = Modo Padrão
 585 = Forma Primavera
 586 = Forma Primavera
@@ -57,7 +57,7 @@
 690 = Mar Leste
 691 = Rotom Calor
 692 = Rotom Lavagem
-693 = Rotom Congelamento
+693 = Rotom Gelado
 694 = Rotom Ventilador
 695 = Rotom Corte
 696 = Forma Origem
@@ -78,7 +78,7 @@
 711 = Arceus
 712 = Arceus
 713 = Arceus
-714 = Forma Listrada Azul
+714 = Listra Azul
 715 = Modo Zen
 716 = Forma Verão
 717 = Forma Outono

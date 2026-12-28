@@ -53,13 +53,13 @@
 52 = 
 53 = Quantas unidades de\n{0109:0000} descartar?
 54 = Descartou {0202:0001} {0109:0000}.
-55 = Pode descartar\n{0202:0001} {0109:0000}?
+55 = Descartar\n{0202:0001} {0109:0000}?
 56 = As palavras da Juniper ecoaram...\n{0100:0000}! Há hora e lugar{BE00}\npara tudo! Mas não agora.
 57 = Você não pode descer da Bike aqui.
 58 = As palavras da Juniper ecoaram...\n{0100:0000}! Há hora e lugar{BE00}\npara tudo! Mas não agora.
 59 = 
-60 = Inicializou uma MT.
-61 = Inicializou uma MO.
+60 = Usou uma MT.
+61 = Usou uma MO.
 62 = Continha\n{0107:0000}.{BE01}\nEnsinar {0107:0000}\na um Pokémon?
 63 = {0100:0000} usou\n{0109:0001}.
 64 = Como o efeito do Repel ainda dura,\nnão pode usar isso agora.

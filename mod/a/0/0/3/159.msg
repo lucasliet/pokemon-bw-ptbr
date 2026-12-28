@@ -15,7 +15,7 @@
 14 = Você já teve uma batalha Pokémon\ncom o Líder de Ginásio Burgh?{BE01}\nEle é meio estranho, mas gosta muito\nde Pokémon.
 15 = Faz muito tempo que não viajo com meus\nPokémon. Estou com vontade de viajar...
 16 = Vou à região de Kanto\na negócios.
-17 = Pessoas de vários países\nse reúnem aqui em Castelia City.
+17 = Pessoas de vários países\nse reúnem aqui na Cidade de Castelia.
 18 = Todos aqui são pedestres profissionais!
 19 = Mesmo no meio da multidão,\nnão deixe de ser você mesmo!
 20 = Todos os dias, cada um segue seu caminho.

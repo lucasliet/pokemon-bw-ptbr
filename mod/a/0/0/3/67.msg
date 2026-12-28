@@ -9,7 +9,7 @@
 8 = Homem da Creche: Tenho uma Creche Pokémon\nna Rota 3!{BE01}\nSe tiver algum Pokémon que queira\nque eu cuide, pode deixá-lo comigo!{BE01}\nVim só passear, mas\nacabei me metendo numa confusão!{BE01}
 9 = Bianca: Ei, {0100:0000}! Oi!{BE01}
 10 = Bianca: {0100:0000}! Sabe de uma coisa?{BE01}
-11 = A professora me contou que Nimbasa City\ntem muita coisa para ver e fazer:{BE01}\no parque de diversões, o Big Stadium,\no Small Court e o Metrô de Batalha!{BE01}
+11 = A professora me contou que a Cidade de\nNimbasa tem muita coisa para ver e fazer:{BE01}\no parque de diversões, o Grande Estádio,\na Pequena Quadra e o Metrô de Batalha!{BE01}
 12 = Vou assistir ao Musical Pokémon!\nAté mais!{BE01}
 13 = Bianca: Oi, {0100:0000}!{BE01}
 14 = Bianca: {0100:0000}! Sabe de uma coisa?{BE01}
@@ -38,9 +38,9 @@
 37 = Desculpe, {0100:0000}.\nVou esperar na Rota 5.{BE01}
 38 = Bianca: Ela é tão incrível! Haha!\nQuero ser uma mulher superincrível{BE00}\ncomo a Elesa!{BE01}\nHmm. Como será que consigo?{BE01}\nBem, antes disso, acho que preciso\ndescobrir o que realmente quero fazer!{BE00}\nAté mais, {0100:0000}!{BE01}
 39 = Nós, atletas, e nossos Pokémon\ntrabalhamos muito bem em equipe!{BE01}\nDá para ver isso no Big Stadium e no\nSmall Court, então apareça por lá!
-40 = Por acaso, Nimbasa City é um grande\ndestino para batalhas Pokémon.{BE01}\nHá Treinadores Pokémon\nem muitos desses prédios.
+40 = Por acaso, a Cidade de Nimbasa é um grande\ndestino para batalhas Pokémon.{BE01}\nHá Treinadores Pokémon\nem muitos desses prédios.
 41 = Viagens tranquilas de trem...{BE01}\nIr da Gear Station até\nAnville Town parece um sonho.
-42 = Vir à agitada Nimbasa City me deixa\nleve e feliz, como se estivesse{BE00}\nsegurando um Air Balloon.
+42 = Vir à agitada Cidade de Nimbasa me deixa\nleve e feliz, como se estivesse{BE00}\nsegurando um Balão de Ar.
 43 = Tem um monte de artistas\nna Rota 5.{BE01}\nVer os Pokémon e Treinadores se divertindo\nme enche de energia!
 44 = Como fui uma boa menina, pude\nir ao parque de diversões!
 45 = Roda-gigante! Roda-gigante!\nAdoro rodas-gigantes!
@@ -49,7 +49,7 @@
 48 = Na Gear Station há trens onde você pode\nbatalhar contra outros Treinadores.{BE00}\nO Metrô de Batalha!{BE01}
 49 = Você é Treinador, não é?\nPor favor, aceite isto sem dizer nada!{BE01}
 50 = Se tiver um Vs. Recorder, pode gravar\nbatalhas com amigos ou no{BE00}\nMetrô de Batalha!{BE01}\nEnfim, esta mulher misteriosa vai\na algum lugar... Isso mesmo!{BE00}\nEla vai ao Instituto de Batalha!{BE01}
-51 = Nimbasa City\nIluminada por relâmpagos!
+51 = Cidade de Nimbasa\nIluminada por relâmpagos!
 52 = Big Stadium\nBeisebol, futebol americano e futebol
 53 = Small Court\nTênis e basquete
 54 = Metrô de Batalha\nBatalhe e viaje!

@@ -39,7 +39,7 @@
 47 = Bianca: Ei, Cheren!\nQue tal você batalhar também?{BE01}\nCom tudo o que você sabe, tenho certeza\nde que consegue batalhar sem transformar{BE00}\no quarto em um desastre como eu fiz!{BE01}
 48 = Cheren: Acho que você tem razão!{BE01}\nNão vai ser nenhum problema para mim evitar\nque o quarto fique ainda mais bagunçado.{BE01}\nAlém disso, não é justo que só vocês dois\npossam se divertir batalhando!{BE01}
 53 = Está decidido. Você vai me enfrentar...\nna nossa primeira batalha Pokémon!{BE01}\nMostre do que é capaz, {0101:0001}!{BE01}
-55 = Cheren: Cometi um erro estranho\nna minha primeira batalha, mas{BE00}\nessa sensação...{BE00}\n...Finalmente sou um Treinador.{BE01}\nMas antes, é melhor a gente pedir\ndesculpas à sua mãe pela bagunça.{BE01}
+55 = Cheren: Cometi um erro tolo\nna minha primeira batalha, mas{BE00}\nessa sensação...{BE00}\n...Finalmente sou um Treinador.{BE01}\nMas antes, é melhor a gente pedir\ndesculpas à sua mãe pela bagunça.{BE01}
 56 = Cheren: Essa sensação...\nFinalmente sou um Treinador.{BE01}\nE é melhor a gente ir logo se desculpar\ncom a sua mãe por causa deste quarto.{BE01}
 57 = Bianca: Ah!\nÉ melhor eu ir também!{BE01}
 58 = É um console Wii!\nE tem um Wii Remote!
@@ -49,7 +49,7 @@
 62 = A cama está toda bagunçada!
 63 = {0100:0000} verificou o PC.{BE01}\nNoções básicas de Pokémon...{BE01}\nNeste mundo, as pessoas vivem\nlado a lado com os Pokémon.{BE01}\nAs pessoas que batalham com Pokémon\nsão chamadas de Treinadores Pokémon.
 64 = É um prêmio por completar\na Pokédex de Unova!{BE01}
-65 = É um prêmio por completar\na Pokédex no Modo Nacional!{BE01}
+65 = É um prêmio por completar\na Pokédex Nacional!{BE01}
 66 = Troféu de quem venceu o Mestre Individual\nno Metrô de Batalha!
 67 = É um troféu de quem venceu o Mestre Duplo\nno Metrô de Batalha!
 68 = Troféu de quem venceu o Mestre Múltiplo\nno Metrô de Batalha!

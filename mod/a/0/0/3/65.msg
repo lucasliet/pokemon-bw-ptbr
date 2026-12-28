@@ -6,4 +6,4 @@
 5 = ...Certo. Então tudo bem.{BE01}
 6 = Fui convidado para uma festa, mas a pessoa\nem frente ao elevador quer{BE00}\nme revistar.{BE01}\nOu será coisa da minha cabeça?
 7 = Conversei com um monte de gente lá em cima.\nFoi divertido!
-8 = De onde você é?{BE01}\nSério? Você é de Nuvema Town?\nÉ um lugar ótimo!
+8 = De onde você é?{BE01}\nSério? Você é da Cidade de Nuvema?\nÉ um lugar ótimo!

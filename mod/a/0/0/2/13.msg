@@ -715,9 +715,9 @@
 714 = {0101:0000} usou\nGolpe Cruzado!
 715 = O {0101:0000} selvagem usou\nGolpe Cruzado!
 716 = O {0101:0000} inimigo usou\nGolpe Cruzado!
-717 = {0101:0000} usou\nTwister!
-718 = O {0101:0000} selvagem usou\nTwister!
-719 = O {0101:0000} inimigo usou\nTwister!
+717 = {0101:0000} usou\nTornado!
+718 = O {0101:0000} selvagem usou\nTornado!
+719 = O {0101:0000} inimigo usou\nTornado!
 720 = {0101:0000} usou\nDança da Chuva!
 721 = O {0101:0000} selvagem usou\nDança da Chuva!
 722 = O {0101:0000} inimigo usou\nDança da Chuva!

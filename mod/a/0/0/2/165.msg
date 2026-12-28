@@ -1,5 +1,5 @@
 0 = Núm. de Pokémon
-1 = Nível dos Pokémon
+1 = Nv. dos Pokémon
 2 = Pokémon especiais
 3 = Pokémon iguais
 4 = Itens iguais

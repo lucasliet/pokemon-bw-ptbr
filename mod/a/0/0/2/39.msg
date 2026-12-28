@@ -1,4 +1,4 @@
-0 = GAME SYNC
+0 = SINCRONIA DE JOGO
 1 = 
 2 = 
 3 = Quer salvar o jogo?
@@ -14,7 +14,7 @@
 13 = Aguarde um momento...
 14 = {0102:0000} adormeceu.\nEstá dormindo profundamente!
 15 = 
-16 = O Game Sync ficou sem energia.\nLevará um dia para recarregá-lo.
+16 = A Sincronia de Jogo ficou sem energia.\nLevará um dia para recarregá-la.
 17 = Este Pokémon ainda não está sonhando.
 18 = 
 19 = Não há Pokémon no seu PC que possam\nser enviados ao Pokémon Dream World.
@@ -41,10 +41,10 @@
 40 = O servidor está com alto\nvolume de acessos.\nNão foi possível conectar.\nAguarde um pouco e tente novamente.\n\nCódigo de erro: 13211
 41 = O servidor está em manutenção.\nVocê pode consultar os detalhes\nno site do Pokémon Global Link.\nhttp://www.pokemon-gl.com\n\nCódigo de erro: 13212
 42 = Você pode deixar seu Pokémon brincar\nno Pokémon Dream World pela Internet.
-43 = Você precisa configurar\nas configurações do Game Sync\npara jogar no Pokémon Dream World.
-44 = Leia o Manual de Instruções\npara saber das opções do Game Sync.
+43 = Você precisa ajustar\nas opções da Sincronia de Jogo\npara jogar no Mundo dos Sonhos Pokémon.
+44 = Leia o Manual de Instruções\npara ver as opções da Sincronia de Jogo.
 45 = {0102:0000} acordou!
 46 = Já existe um arquivo de jogo salvo.\nNão é possível salvar.{BE01}\nConsulte o Manual de Instruções\npara mais detalhes.{BE01}\nPressione PARA CIMA + SELECT + BOTÃO B\nna tela de título para apagar{BE00}\no arquivo de jogo salvo.
-47 = Seu ID do Game Sync foi emitido.\n\nConfira seu ID do Game Sync\nem Configurações do Game Sync, no menu.
-48 = Acesse o site do Pokémon Global Link\nem http://www.pokemon-gl.com/\ne conclua a configuração\npara usar todos os recursos do Game Sync.\n\nLeia o Manual de Instruções\npara mais detalhes.
+47 = Seu ID da Sincronia de Jogo foi emitido.\n\nConfira seu ID nas opções da\nSincronia de Jogo, no menu principal.
+48 = Acesse o site do Pokémon Global Link\nem http://www.pokemon-gl.com/\ne conclua o cadastro para usar todos\nos recursos da Sincronia de Jogo.\n\nLeia o Manual de Instruções\npara mais detalhes.
 49 = Seu PC está cheio!{BE01}\nÉ preciso ter um espaço vazio\ndisponível para acordar o Pokémon.

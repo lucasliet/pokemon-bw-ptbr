@@ -1,12 +1,12 @@
 0 = 
 1 = 
 2 = Conexão Infravermelha estabelecida!
-3 = Crie uma conexão por infravermelho para\niniciar o Teste de Sentimentos com alguém.
+3 = Use a conexão infravermelha para\niniciar o Teste de Sentimentos.
 4 = Verificando...\nMantenha a Conexão Infravermelha.
 5 = Toque no menu da Tela de Toque\npara começar!
 6 = INICIAR TESTE
-7 = CLASSIFICAÇÃO
+7 = RANKING
 8 = CANCELAR
 9 = VOLTAR
-10 = TESTE DE SENTIMENTOS
+10 = SENTIMENTOS
 11 = 

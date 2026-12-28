@@ -7,7 +7,7 @@
 6 = Não
 7 = O que foi?
 8 = Tanto Pokémon quanto pessoas encontrarão\nseu parceiro destinado algum dia!{BE01}\nAcredito nisso porque minha irmã,\nque se casou, me disse!
-9 = Vim a Castelia City para ter\numa aula de dança!
+9 = Vim à Cidade de Castelia para ter\numa aula de dança!
 10 = O que você quer?{BE01}\nAh! O grupo de dança! Você vai\nme apresentar ao grupo!{BE01}\nAh! Então, antes disso, vamos fazer\numa batalha Pokémon!
 11 = Eu era ótima nas aulas de Pokémon!{BE01}
 12 = Se quiser que eu entre no seu grupo\nde dança, você precisa ser forte!

@@ -9,11 +9,11 @@
 8 = Não sou um artista tão bom quanto Burgh,\nmas gosto muito de pinturas.{BE01}\nDeixe-me ver. Hoje, quero pintar\nPokémon do tipo {0103:0000}!{BE01}\nQuer me mostrar que tipos de Pokémon\nvocê tem?
 9 = Por favor, me mostre um Pokémon\ndo tipo {0103:0000}!{BE01}
 10 = Ah! Você tem esse tipo!\nQue inspiração!{BE01}\nObrigado! Como agradecimento,\nqual deles você quer?
-11 = Cheri Berry
-12 = Chesto Berry
-13 = Pecha Berry
-14 = Rawst Berry
-15 = Aspear Berry
+11 = Fruta Cheri
+12 = Fruta Chesto
+13 = Fruta Pecha
+14 = Fruta Rawst
+15 = Fruta Aspear
 16 = Um {0109:0000}!\nAgora é todo seu!{BE01}
 17 = Aaaai, você é demais!\nVolte amanhã também, por favor!
 18 = Enquanto o artista gosta de criar\numa obra, não importa se o{BE00}\nresultado for julgado bom ou ruim.

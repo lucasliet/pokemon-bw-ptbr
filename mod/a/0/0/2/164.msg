@@ -8,7 +8,7 @@
 7 = Pesquisa “Vida Escolar”
 8 = Pesquisa “Esportes e Passatempos”
 9 = Pesquisa “Mais sobre Pokémon”
-10 = Pesquisa sobre como as pessoas jogam\nPokémon Black Version e Pokémon White Version.
+10 = Pesquisa sobre como as pessoas jogam\nPokémon Preto e Pokémon Branco.
 11 = Esta pesquisa busca descobrir detalhes\nsobre as pessoas.
 12 = Pesquisa para saber as preferências\ndas pessoas sobre Pokémon.
 13 = Esta pesquisa busca descobrir os ideais\ne valores das pessoas.
@@ -61,7 +61,7 @@
 60 = Pesquisa sobre “Dias de aula”
 61 = Pesquisa sobre “Pessoas importantes”
 62 = Pesquisa sobre “Estações do ano”
-63 = Pesquisa sobre “Comida”
+63 = Pesquisa: “Comida”
 64 = Pesquisa sobre “Pessoas populares”
 65 = Pesquisa sobre “O melhor dos Pokémon”
 66 = Pesquisa sobre “Matéria favorita”
@@ -74,7 +74,7 @@
 73 = Pesquisa "Esportes"
 74 = Pesquisa "Cores"
 75 = Pesquisa "Hobbies"
-76 = Pesquisa "Profissões"
+76 = Pesquisa: “Profissões”
 77 = Pesquisa "Líderes de Ginásio"
 78 = Pesquisa "Tipos de Pokémon"
 79 = Pesquisa "Tempo de Jogo"

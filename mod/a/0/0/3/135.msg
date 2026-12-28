@@ -1,5 +1,5 @@
 0 = Quero conhecer o futuro!\nEstou muito preocupado...{BE01}\nComo será que meu filho,\nThyme, vai viver no futuro?{BE01}\nEstou criando uma máquina que conecta\no futuro e o presente, mas estou{BE00}\nprecisando muito de eletricidade.{BE01}
-1 = Ouvi dizer que, em outro mundo,\nexiste outra Opelucid City com um visual{BE00}\nbem futurista.{BE01}\nSe houver um Pokémon daquele mundo\nque conheça o golpe Carregar, a máquina{BE00}\npode funcionar.{BE01}\nSe puder, você me emprestaria\num Pokémon assim?
+1 = Ouvi dizer que, em outro mundo, existe\noutra Cidade de Opelucid com um visual bem{BE00}\nfuturista.{BE01}\nSe houver um Pokémon daquele mundo que\nconheça o golpe Carga, a máquina pode{BE00}\nfuncionar.{BE01}\nSe puder, você me emprestaria um Pokémon\nassim?
 2 = Entendo... Que pena.\nSe mudar de ideia, volte aqui.
 3 = M-muito obrigado!\nAgora minha máquina vai funcionar!{BE01}
 4 = Agradeço a intenção, mas... você\nnão tem um Pokémon com as{BE00}\ncaracterísticas de que preciso.
@@ -12,7 +12,7 @@
 11 = Em vez de se preocupar com o futuro,\no importante é viver o presente,{BE00}\nque se conecta ao futuro, da melhor forma{BE00}\nque puder.{BE01}\nCerto, Thyme! Vamos sair mais tarde!\nHoje vamos brincar até não poder mais!
 12 = Thyme: Eu, eu...\nO que eu vou ser quando crescer?
 13 = Quero voltar ao passado!\nQuero refazer muitas coisas!{BE01}\nMeu pai, Bach, criou uma máquina para\nver o futuro.{BE01}\nEstou criando uma máquina para\nme conectar com o passado.{BE01}\n...Mas não tenho eletricidade suficiente.{BE01}
-14 = Ouvi dizer que, em outro mundo,\nexiste outra Opelucid City com um visual{BE00}\nbem antigo.{BE01}\nSe houver um Pokémon daquele mundo\nque conheça o golpe Carregar, a máquina{BE00}\npode funcionar.{BE01}\nSe puder, você me emprestaria\num Pokémon assim?
+14 = Ouvi dizer que, em outro mundo, existe\noutra Cidade de Opelucid com um visual bem{BE00}\nantigo.{BE01}\nSe houver um Pokémon daquele mundo que\nconheça o golpe Carga, a máquina pode{BE00}\nfuncionar.{BE01}\nSe puder, você me emprestaria um Pokémon\nassim?
 15 = Ah... Que pena.\nNão há outro jeito...
 16 = Isso!\nAgora a máquina vai funcionar.{BE01}
 17 = Foi gentil da sua parte, mas você\nnão tem um Pokémon com as{BE00}\ncaracterísticas de que preciso.

@@ -1,3 +1,3 @@
-0 = Visite lugares que lhe interessam!\nPode achar itens escondidos por lá.{BE01}\nSe usar o item Town Map, talvez\nencontre um novo lugar para explorar!{BE01}\nConverse com alguém interessante!\nPode ser um encontro maravilhoso.
+0 = Visite lugares que lhe interessam!\nPode achar itens escondidos por lá.{BE01}\nSe usar o item Mapa da Região, talvez\nencontre um novo lugar para explorar!{BE01}\nConverse com alguém interessante!\nPode ser um encontro maravilhoso.
 1 = Pessoas do passado diziam coisas sábias.\n“Criança que dorme bem cresce bem.”{BE01}\nSim, se um Pokémon usar Descansar,\no Pokémon vai dormir e se recuperar!{BE01}\nJá ensinei o golpe ao meu Pokémon,\npor isso vou te dar isto!{BE01}
 2 = Mesmo que um Pokémon adormeça, dizem que\nexiste uma baga que o acorda na hora.{BE01}\nSe um Pokémon segurar essa baga e usar\nDescansar, ele vai dormir{BE00}\ne se recuperar, e depois acordar na hora!{BE01}\nQue combinação incrível!

@@ -13,5 +13,5 @@
 12 = Cancelar
 13 = VER
 14 = Sua localização registrada:\n{0124:0000}\n{0125:0001}
-15 = Para exibir as localizações registradas,\nalinhe o cursor e aperte o Botão X.
+15 = Para ver as localizações registradas,\nalinhe o cursor e aperte o Botão X.
 16 = SAIR

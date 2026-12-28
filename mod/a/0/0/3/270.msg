@@ -1,7 +1,7 @@
 0 = ...{BE01}\n...Venha.{BE01}
 1 = ...{BE01}\nGhetsis. Trouxemos quem o senhor queria.{BE01}
-2 = Ghetsis: Excelente. Parece que\nvocê obteve a Dark Stone.{BE01}\nParabéns pelo excelente trabalho.{BE01}
-3 = Ghetsis: Excelente. Parece que\nvocê obteve a Light Stone.{BE01}\nParabéns pelo excelente trabalho.{BE01}
+2 = Ghetsis: Excelente. Parece que\nvocê obteve a Pedra da Escuridão.{BE01}\nParabéns pelo excelente trabalho.{BE01}
+3 = Ghetsis: Excelente. Parece que\nvocê obteve a Pedra da Luz.{BE01}\nParabéns pelo excelente trabalho.{BE01}
 4 = É desejo do meu senhor N que os dois\nportadores dos Pokémon lendários{BE00}\ncoloquem suas convicções em jogo{BE00}\ne lutem para ver quem é o herói verdadeiro.{BE01}
 5 = Mas isso não será necessário.{BE01}\nDesde a infância, dei a ele a educação\nnecessária para se tornar o herói das{BE00}\nlendas. De fato, ele foi reconhecido{BE00}\ncomo tal pelo Pokémon lendário.{BE01}\n...Tal é a pureza de seus ideais.{BE01}
 6 = A libertação dos Pokémon de que eu... De\nque a Equipe Plasma fala é a{BE00}\nseparação dos Pokémon das{BE00}\npessoas tolas!{BE01}\nEssa é a verdade! Nenhum Treinador será\ncapaz de resistir a nós!{BE01}\nSó nós poderemos usar Pokémon!{BE01}

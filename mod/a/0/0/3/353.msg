@@ -32,7 +32,7 @@
 32 = Bianca: Uau! São Heal Balls!{BE01}\nElas recuperam completamente o Pokémon\ncapturado na hora! Que gentileza!{BE01}\nVou acompanhar a menina até em casa.\nAté mais, {0100:0000}. Tchau!{BE01}
 33 = Cheren: {0100:0000}, pare!{BE01}
 34 = Aquela grama escura ali...{BE01}\nDe vez em quando, dois Pokémon\naparecem ao mesmo tempo.{BE01}
-35 = Ou seja, é bom tomar cuidado\nna grama mais escura.{BE01}\nVou seguir para Nacrene City.{BE01}
+35 = Ou seja, é bom tomar cuidado\nna grama mais escura.{BE01}\nVou seguir para a Cidade de Nacrene.{BE01}
 36 = Eiii, {0100:0000}!\nVenha aqui!{BE01}
 37 = Eiii, {0100:0000}!\nVenha aqui!{BE01}
 38 = Batalhas Pokémon são muito populares\n nesta Creche Pokémon.{BE01}\nSe entrar no parquinho, vão insistir\npara batalhar com você.

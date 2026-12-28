@@ -7,14 +7,14 @@
 6 = Entendo. Bem, é lotado mesmo.{BE01}\nMas só entre nós,\nna verdade está bem vazio hoje.{BE01}\nEm geral, já teria esgotado a essa hora.{BE01}
 7 = Hã? Ah, aqui você compra a sobremesa\nque todo mundo na Cidade Castelia{BE00}\nestá comentando!{BE01}\nMas parece que eu peguei a última.\nEsgotou por hoje!{BE01}
 8 = Hã? Ah, aqui você compra a sobremesa\nque todo mundo na Cidade Castelia{BE00}\nestá comentando!{BE01}\nMas parece que eu peguei a última.\nEsgotou por hoje!{BE01}\nTente outro dia!{BE01}
-9 = Que tal o famoso Casteliacone\nda Cidade Castelia!{BE01}\nCusta $100.\nGostaria de comprar um?
+9 = Que tal o famoso Cone de Castelia\nda Cidade de Castelia!{BE01}\nCusta $100.\nGostaria de comprar um?
 10 = Ah, vai mesmo não comprar?\nVai esgotar logo!
 11 = Muito obrigado!{BE01}\nEsperamos que goste da aparência fofa\ne do sabor singelo!{BE01}
 12 = Muito obrigado!{BE01}\n...Hã? Ah, não!\nParece que você não tem dinheiro{BE00}\nsuficiente. Volte outra hora, por favor.{BE01}
 13 = Muito obrigado!{BE01}\n...Hã? Ah, não!\nParece que sua Mochila está cheia.{BE01}\nVolte outra hora, por favor.{BE01}
 14 = Mesmo você tendo feito fila...\nBem, volte outro dia, está?{BE01}
-15 = Aqui vendemos o famoso Casteliacone\nda Cidade Castelia!{BE01}\nMas o dono fecha a loja\ndurante o inverno!{BE01}\nVolte quando esquentar, por favor!
+15 = Aqui vendemos o famoso Cone de Castelia\nda Cidade de Castelia!{BE01}\nMas o dono fecha a loja\ndurante o inverno!{BE01}\nVolte quando esquentar, por favor!
 16 = Comprar
 17 = Cancelar
 18 = Studio Castelia
-19 = O Famoso Casteliacone de Castelia\nFechado durante o inverno
+19 = O Famoso Cone de Castelia\nFechado durante o inverno

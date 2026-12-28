@@ -3,7 +3,7 @@
 3 = Aqui, vou continuar lendo!{BE01}\n...\nZorua, que ficou sozinho, vagava{BE00}\npelo mundo procurando a mãe...{BE01}
 4 = Você viu o Zorua? Olha, é\no Pokémon que parece com isto!{BE01}
 5 = Dizem que o Zorua tem o poder\nde enfeitiçar pessoas!{BE01}\nSeria assustador se eu fosse enfeitiçado,\nmas eu gosto do Zorua!{BE00}\nPorque ele é fofo!{BE01}\n...Hã?\nPor que você está corado?
-6 = Castelia City é tão grande\nque me dá tontura.{BE00}\nAté eu posso me perder!
+6 = Cidade de Castelia é tão grande\nque me dá tontura.{BE00}\nAté eu posso me perder!
 7 = Esse menino se perdeu!\nEle parece triste, então{BE00}\nvá conversar com ele!
 8 = Esse menino se perdeu!\nEle parece triste, então {BE00}\nvá conversar com ele!
 9 = Yip yap!
@@ -19,8 +19,8 @@
 21 = Então você não vai levar o Zorua...\nCoitado. Ele parece tão triste...{BE01}
 22 = Então você não vai levar o Zorua...\nCoitado. Ele parece tão triste...
 23 = O Zorua está esperando por você!
-24 = Treinador, você tem uma Poké Ball?{BE01}
-25 = Treinador, você tem uma Poké Ball?{BE01}
+24 = Treinador, você tem uma Poké Bola?{BE01}
+25 = Treinador, você tem uma Poké Bola?{BE01}
 26 = ...Não pode levar o Zorua com você?{BE01}
 28 = Parece que o Zorua e o Celebi são\nbons amigos de verdade!{BE01}\nTenho certeza de que o Zorua quer ir\ncom você e com o Celebi!{BE01}\n...Mas há espaço para o Zorua\nno seu grupo?{BE01}\nVocê não pode levar mais de seis Pokémon\ncom você. Não é?{BE01}
 29 = Parece que o Zorua e o Celebi são\nbons amigos de verdade!{BE01}\nTenho certeza de que o Zorua quer ir\ncom você e com o Celebi!{BE01}\n...Mas há espaço para o Zorua\nno seu grupo?{BE01}\nVocê não pode levar mais de seis Pokémon\ncom você. Não é?{BE01}

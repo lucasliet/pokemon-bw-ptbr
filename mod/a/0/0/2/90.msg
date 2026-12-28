@@ -68,7 +68,7 @@
 67 = Concerto
 68 = Presente Wi-Fi
 70 = União Ranger
-71 = Pokémon Battle Revolution
+71 = PBR
 72 = Mundo dos Sonhos Pokémon
 73 = Evento Pokémon 10
 74 = Evento Pokémon 11

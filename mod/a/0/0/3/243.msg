@@ -1,6 +1,6 @@
-0 = Quer voltar para Castelia City?
+0 = Quer voltar para a Cidade de Castelia?
 1 = Estamos prestes a partir, então\nentre a bordo e espere um instante.{BE01}
-2 = É só falar comigo quando quiser\nvoltar para Castelia City!
+2 = É só falar comigo quando quiser\nvoltar para a Cidade de Castelia!
 3 = Aquela Equipe Plasma...{BE01}\nEles fazem coisas horríveis!
 4 = O cheiro do oceano é tão relaxante!
 5 = Ahhh! Estou com medo!
@@ -28,6 +28,6 @@
 27 = Professora Juniper: Graças a você,\n{0100:0000}, capturamos esse grupo{BE00}\nque estava aprontando!{BE01}
 28 = Victini é um Pokémon mítico que, dizem,\nemana energia do próprio corpo...{BE01}\nQuando Pokémon ou pessoas têm contato\ncom essa energia, ela preenche seus{BE00}\ncorpos, e eles ficam mais fortes.{BE01}\nPor isso, não faltavam pessoas que\nqueriam usar Victini para{BE00}\nseus próprios fins malignos...{BE01}\nTenho certeza de que a pessoa rica que\nconstruiu este cômodo subterrâneo{BE00}\npara Victini queria ajudá-lo de coração.{BE01}\nMas acho que foi um erro prender\no coitadinho neste lugar.{BE01}\nGraças a você, Victini tem um novo destino,\nsem ser usado nos planos da{BE00}\nEquipe Plasma.{BE01}\nAgora é seu dever garantir que ninguém\nuse os poderes de Victini para o mal!{BE01}
 29 = E também...{BE01}\nNa Pokédex de Unova, deram\na Victini um número especial: zero.{BE01}\nOuvi que esse número foi dado na esperança\nde que o poder de Victini de dar vitória{BE00}\nseja dividido com o Treinador que{BE00}\nviaja com esta Pokédex...{BE01}
-30 = Professora Juniper!{BE01}\nCercamos os bandidos com nosso\nbarco policial de alta velocidade!{BE01}\nVamos voltar para Castelia City!\nVenha a bordo também, por favor!{BE01}
+30 = Professora Juniper!{BE01}\nCercamos os bandidos com nosso\nbarco policial de alta velocidade!{BE01}\nVamos voltar para a Cidade de Castelia!\nVenha a bordo também, por favor!{BE01}
 31 = Professora Juniper: Obrigada!\nJá estou indo!{BE01}
 32 = Não creio que pessoas se deixem enganar\npor habilidades incríveis de Pokémon{BE00}\ne tentem usá-las para o mal...{BE01}\nMas só quando acolhemos Pokémon com bom\ncoração podemos construir um{BE00}\nfuturo mais brilhante!{BE01}

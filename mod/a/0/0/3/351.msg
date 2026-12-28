@@ -1,7 +1,7 @@
-0 = O Xtransceiver está tocando.
-1 = {0100:0000} atendeu o Xtransceiver.{BE01}
+0 = O Comunicador X está tocando.
+1 = {0100:0000} atendeu o Comunicador X.{BE01}
 2 = Mãe: {0100:0000}?{BE01}
-3 = Finalmente consegui alcançar você...\nE olha só até onde já chegou!{BE01}\nA Professora Juniper disse que você\njá devia estar indo a Striaton City.{BE01}\nTenho outro presente para você.\n{0100:0000}! Experimente!{BE01}
+3 = Finalmente consegui alcançar você... E\nolha só até onde já chegou!{BE01}\nA Professora Juniper disse que você já\ndevia estar indo para a Cidade de{BE00}\nStriaton.{BE01}\nTenho outro presente para você. {0100:0000}!\nExperimente!{BE01}
 4 = {0100:0000} recebeu um par de\n{FF00:0002}Tênis de Corrida{FF00:0000}!
 5 = Com os Tênis de Corrida,\nvocê chega a qualquer lugar num instante!{BE01}\nDeixe-me ler as instruções...{BE01}\n“Segure o botão B para correr mais rápido\ndo que o normal. Calce os Tênis de{BE00}\nCorrida e corra à vontade por aí!”{BE01}\nÉ isso que diz.{BE01}\nComprei estes há muito tempo\ne os guardei em algum lugar.{BE01}\nAchei quando estava arrumando a casa.\nFaz bem arrumar de vez em quando!{BE01}
 6 = {0100:0000}, você sabe que\n nunca está realmente só, não é?{BE01}\nVocê tem Pokémon, tem amigos\ne está sempre nos meus pensamentos.{BE01}\nMuito bem. Aproveite a viagem!{BE01}

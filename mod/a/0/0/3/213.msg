@@ -15,7 +15,7 @@
 16 = Cedric: Mesmo assim...\nO que será que a Equipe Plasma procura?
 17 = Bianca: {0100:0000}...\nPor favor, não faça nenhuma loucura.
 29 = Cedric: Impressionante...{BE01}\nNunca imaginei que o Pokémon lendário\ndo tipo Dragão voltaria agora...{BE01}
-30 = Cheren: Aquele tal de N...{BE01}\nParece que o líder da Equipe Plasma\ndespertou novamente o Pokémon lendário.{BE01}\nEle mandou {0100:0000} procurar o outro Pokémon\nlendário e depois voou para longe...{BE01}
+30 = Cheren: Aquele tal de N...{BE01}\nO líder da Equipe Plasma\ndespertou novamente o Pokémon lendário.{BE01}\nEle mandou {0100:0000} buscar o outro\nPokémon lendário e voou para longe...{BE01}
 31 = Bianca: Hã?{BE01}\nExistem dois Pokémon lendários\ndo tipo Dragão?{BE01}
 32 = ???: Sim! Sim, existem!{BE01}
 33 = Cedric: Ora, se não é o Alder!\nFaz tempo! Como você tem passado?{BE01}

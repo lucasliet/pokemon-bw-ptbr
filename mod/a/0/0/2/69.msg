@@ -1,4 +1,4 @@
-0 = ENTREE DE {0100:0000}
+0 = CONECTÁRVORE DE {0100:0000}
 1 = ACEITAR UMA MISSÃO
 2 = RECEBER PODER DE PASSE
 3 = VER STATUS
@@ -9,7 +9,7 @@
 8 = ◆Nv. White: {0203:0000}
 9 = ◇Nv. Black: {0203:0000}
 10 = Poderes de Passe disponíveis: {0203:0000}
-11 = Tempo gasto no Entralink: {0201:0000}:{0201:0001}
+11 = Tempo gasto no Conectamundos: {0201:0000}:{0201:0001}
 12 = Missões concluídas: {0204:0000}
 13 = STATUS DA ENTREE
 14 = INICIAR UMA MISSÃO
@@ -19,7 +19,7 @@
 18 = Por favor, selecione uma das\nseis missões.
 19 = Por favor, selecione uma missão.
 20 = Você não pode aceitar esta missão\nquando três mundos estão conectados.
-21 = Você não pode aceitar uma missão quando\nhá um visitante no seu Entralink.
+21 = Você não pode aceitar uma missão quando\nhá um visitante no seu Conectamundos.
 22 = Ao selecionar missões,\nvocê pode ajudar outras pessoas.{BE01}\nPor favor, selecione “MISSÃO DE APOIO”\ne inicie uma missão.
 23 = A missão errada foi selecionada...{BE01}\nPor favor, selecione “MISSÃO DE APOIO”\npara começar.
 24 = 
@@ -30,14 +30,14 @@
 29 = 
 30 = SIM
 31 = NÃO
-32 = Quer receber este Pass Power\nda Entree?
+32 = Quer receber este Poder de Passe\nda Conectárvore?
 33 = 
 34 = PASS POWER DISPONÍVEL
-35 = Recebeu “{011C:0000}”\nda Entree!{BE01}\nO “{011C:0000}” foi\nregistrado no C-Gear!
+35 = Recebeu “{011C:0000}”\nda Conectárvore!{BE01}\nO “{011C:0000}” foi\nregistrado no C-Gear!
 36 = RECEBER PODER
-37 = Selecione o Pass Power que deseja\nreceber da Entree.
-38 = PASS POWER ATUAL
-39 = Nenhum Pass Power foi recebido.
+37 = Selecione o Poder de Passe que deseja\nreceber da Conectárvore.
+38 = PODER DE PASSE ATUAL
+39 = Nenhum Poder de Passe foi recebido.
 40 = Orbes necessários: {0203:0000}
 41 = {BD02}◆Nível White para receber: {0202:0000}◆\n\nNíveis atuais\n◇Nv. Black: {0202:0002}   ◆Nv. White: {0202:0001}
 42 = {BD02}◆Nível Black para receber: {0202:0000}◆\n\nNíveis atuais\n◇Nv. Black: {0202:0002}   ◆Nv. White: {0202:0001}

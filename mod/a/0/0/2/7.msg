@@ -15,7 +15,7 @@
 14 = Hora do registro: {0201:0000}:{0201:0001}
 15 = Lutando contra {0101:0000} selvagem
 16 = Lutando contra um Pokémon especial
-17 = Lutando contra {010E:0000} {0100:0001}
+17 = Em batalha com {010E:0000} {0100:0001}
 18 = Lutando contra Líder de Ginásio
 19 = Lutando contra um treinador especial
 20 = Passando por {0105:0000}

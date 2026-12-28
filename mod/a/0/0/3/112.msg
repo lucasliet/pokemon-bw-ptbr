@@ -21,9 +21,9 @@
 20 = Skyla terminou seu voo de carga.\nDeve ter ido a algum lugar depois.{BE01}\nTalvez para a Celestial Tower, na Rota 7?
 21 = N: {BE09:0001}Dizem que é para nos entendermos\nmelhor, mas o que os Treinadores{BE00}\nquerem com as batalhas é competir...{BE00}\nE machucam os Pokémon uns dos outros!{BE01}\nSou o único que acha isso\nterrivelmente doloroso?{BE01}\nEnfim...\nVou conversar com o seu Pokémon.{BE01}\nEu vivo com Pokémon desde que nasci,\nentão é mais fácil para{BE00}\nmim falar com eles do que com pessoas.{BE01}\n...Porque Pokémon nunca mentem.{BE09:0000}{BE01}
 22 = {BE09:0001}Ei, {0101:0000}.{BE01}\nPode me dizer que tipo de Treinador\n{0100:0001} é?{BE09:0000}{BE01}
-23 = {BE09:0001}Tá bom, tá bom, entendi.{BE01}\nEntão {0100:0001} nasceu em Nuvema Town,\nmora com a mamãe e recebeu o Pokédex para{BE00}\ncomeçar uma jornada e conhecer o mundo.{BE09:0000}{BE01}
+23 = {BE09:0001}Tá bom, tá bom, entendi.{BE01}\nEntão {0100:0001} nasceu na Cidade de Nuvema,\nmora com a mamãe e recebeu a Pokédex para{BE00}\ncomeçar uma jornada e conhecer o mundo.{BE09:0000}{BE01}
 24 = {BE09:0001}Mesmo assim, {0101:0001} confia em você\npor algum motivo. Isso é bom!{BE01}\nSe todas as pessoas e Pokémon se\nimportassem uns com os outros como vocês{BE00}\ndois, eu poderia cuidar do futuro de{BE00}\npessoas e Pokémon sem precisar libertar{BE00}\nos Pokémon de quem só os usa.{BE09:0000}{BE01}
-25 = {BE09:0001}Ghetsis está usando a Equipe Plasma\npara procurar algumas pedras especiais:{BE01}\na Light Stone e a Dark Stone...{BE09:0000}{BE01}
+25 = {BE09:0001}Ghetsis está usando a Equipe Plasma\npara procurar algumas pedras especiais:{BE01}\na Pedra da Luz e a Pedra da Escuridão...{BE09:0000}{BE01}
 26 = {BE09:0001}Essas pedras guardam a essência de dois\nPokémon lendários. Dizem que, quando{BE00}\nperderam sua forma física, caíram{BE00}\nem um sono profundo e se transformaram.{BE01}\nAgora, esperam pela chegada do herói...{BE01}\nEu vou ressuscitar um Pokémon lendário\ndo tipo Dragão de uma destas{BE00}\npedras e me tornar seu amigo.{BE01}\nIsso vai mostrar ao mundo que\neu sou o novo herói.{BE00}\nTodos vão seguir o que eu digo!{BE09:0000}{BE01}
 27 = {BE09:0001}Minha visão é mudar o mundo\nsem usar a força.{BE01}\nTentar mudar o mundo à força\nsó fará os outros resistirem.{BE01}\nSe as pessoas resistirem, os Pokémon\ninocentes serão os que mais sofrerão{BE00}\nnas mãos de Treinadores imprudentes.{BE01}\nVocê entende.{BE01}\nPokémon não são apenas ferramentas\npara as pessoas usarem!{BE09:0000}{BE01}
 28 = {BE09:0001}Como resultado...{BE01}\nPokémon e Treinadores que se importam uns\ncom os outros, como você e seu Pokémon,{BE00}\nserão separados.{BE00}\nE isso me parte o coração um pouco. {BE09:0000}{BE01}
@@ -41,6 +41,6 @@
 40 = Brincadeira.{BE01}\nNão temos um Pokémon, então planejamos\nesconder esta MT até conseguirmos um.{BE01}\nMas isso seria um desperdício,\nentão... aqui! Pode usar!{BE01}\nA gente vai pegar outra com a Skyla.{BE01}
 41 = Vooo-cê pode uuu-uuusar isso!{BE01}
 42 = Até mais! Tchau-tchau!{BE01}
-43 = Mistralton City\nCoberta por Folhas Levadas pelo Vento
+43 = Cidade de Mistralton\nCoberta por Folhas Levadas pelo Vento
 44 = Serviço de Carga Mistralton\nNosso slogan é “Rápido e Seguro!”
-45 = Ginásio Pokémon de Mistralton City\nLíder: Skyla{BE00}\nA Garota que Voa Alto
+45 = Ginásio Pokémon da Cidade de Mistralton\nLíder: Skyla{BE00}\nA Garota que Voa Alto

@@ -5,8 +5,8 @@
 4 = Alder: Eu imploro!{BE01}\nSeparar as pessoas dos Pokémon...\nFaça qualquer coisa, menos isso!{BE01}
 5 = N: {BE09:0001}Nós dois arriscamos nossas crenças\ne lutamos com toda a nossa força.{BE01}\nE eu venci.{BE01}\nNão diga mais nada.{BE09:0000}{BE01}
 6 = {BE09:0001}...Estive esperando.{BE09:0000}{BE01}
-7 = {BE09:0001}No futuro que imaginei, você encontraria\numa pedra. E foi o que aconteceu.{BE01}\nAquela Dark Stone...\nReshiram está reagindo a ela.{BE09:0000}{BE01}
-8 = {BE09:0001}No futuro que imaginei, você encontraria\numa pedra. E foi o que aconteceu.{BE01}\nAquela Light Stone...\nZekrom está reagindo a ela.{BE09:0000}{BE01}
+7 = {BE09:0001}No futuro que imaginei, você encontraria\numa pedra. E foi o que aconteceu.{BE01}\nAquela Pedra da Escuridão...\nReshiram está reagindo a ela.{BE09:0000}{BE01}
+8 = {BE09:0001}No futuro que imaginei, você encontraria\numa pedra. E foi o que aconteceu.{BE01}\nAquela Pedra da Luz...\nZekrom está reagindo a ela.{BE09:0000}{BE01}
 9 = {BE09:0001}Parem.{BE01}\nEste não é um lugar adequado\npara os dragões lendários!{BE09:0000}{BE01}
 10 = {BE09:0001}Ergam-se do chão!\nCastelo da Equipe Plasma!{BE00}\nCerquem a Liga Pokémon!{BE09:0000}{BE01}
 11 = N: {BE09:0001}O que acabou de surgir é\no castelo da Equipe Plasma.{BE01}\nAs palavras do rei ecoarão\ndo alto até todos lá embaixo.{BE09:0000}{BE01}

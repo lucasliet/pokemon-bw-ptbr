@@ -42,7 +42,7 @@
 55 = Você pode comer aqui com seu Pokémon.\nÉ uma lanchonete muito boa!
 56 = Nhoc, nhoc... Que gostoso!\nMeu Pokémon também está feliz.
 57 = Nhoc, nhoc...? Hmmm. Está com um gosto\num pouco diferente desta vez...
-58 = Estamos com muita fome hoje. Então, um\nsanduíche grande de {0109:0000}, por favor!
+58 = Estamos famintos hoje. Um sanduíche\ngrande de {0109:0000}, por favor!
 59 = Meu Pokémon tem um apetite enorme,\nigual ao meu!
 60 = Nham, nham... Delicioso!\nEste é o melhor momento do meu dia!
 61 = Nham, nham... Delicioso! Mas acho\nque não foi isso que eu pedi...
@@ -58,10 +58,10 @@
 71 = Skwee weep...
 72 = Pikaaaa!
 73 = Kroooko!
-74 = Cheri Berry
-75 = Persim Berry
-76 = Pecha Berry
-77 = Chesto Berry
+74 = Fruta Cheri
+75 = Fruta Persim
+76 = Fruta Pecha
+77 = Fruta Chesto
 78 = Você vai servir o sanduíche de\n{0109:0000} para este cliente?
 79 = Village Bridge
 80 = Restaurante Village Bridge Os sanduíches\nVillage são nossa especialidade!

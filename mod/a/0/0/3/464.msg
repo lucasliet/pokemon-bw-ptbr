@@ -1,10 +1,10 @@
 0 = É uma máquina de bebidas.\nQual bebida você quer?
-1 = Caiu uma unidade de {0109:0000}!{BE01}
-2 = Bônus! Caiu mais uma unidade\nde {0109:0000}.{BE01}
+1 = Caiu: {0109:0000}!{BE01}
+2 = Bônus! Caiu outro item:\n{0109:0000}.{BE01}
 3 = Dinheiro insuficiente...
 4 = Decidiu não comprar uma bebida.
 5 = Gostaria de comprar outra?
-6 = Fresh Water{BD03:0001}$200
+6 = Água Fresca{BD03:0001}$200
 7 = Soda Pop{BD03:0001}$300
 8 = Lemonade{BD03:0001}$350
 9 = Cancelar

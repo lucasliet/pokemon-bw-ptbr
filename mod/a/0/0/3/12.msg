@@ -1,4 +1,4 @@
-0 = Bem-vindo ao Ginásio Pokémon\nde Striaton City.{BE01}
+0 = Bem-vindo ao Ginásio Pokémon\nda Cidade de Striaton.{BE01}
 2 = Sou o Chili! Eu boto fogo com\nPokémon de tipo Fogo!{BE01}
 3 = Sou especialista em Pokémon de tipo Água,\nmeu nome é Cress.{BE00}\nÉ um prazer conhecê-lo.{BE01}
 4 = E meu nome é Cilan.\nGosto de Pokémon de tipo Planta.{BE01}
@@ -24,7 +24,7 @@
 24 = {0109:0000} contém Empolgação.{BE01}\nSe usar Empolgação, o Ataque e o Atq. Esp.\ndo Pokémon aumentam!{BE01}\nAliás, as MTs podem ser usadas\nquantas vezes quiser.
 25 = Na região de Unova, ainda somos\nLíderes de Ginásio novatos.{BE01}\nO que significa que os outros Líderes de\nGinásio são bem mais fortes que nós.{BE00}\nPrecisaremos nos esforçar e melhorar.
 26 = Não acredito que as MTs podem ser usadas\nmais de uma vez!{BE01}\nSe quisesse, você poderia usar uma para\nensinar o mesmo golpe a todos os Pokémon!
-27 = Se houvesse 17 irmãos no\nGinásio de Striaton City...{BE01}\nHaveria um especialista para\ncada tipo de Pokémon.
+27 = Se houvesse 17 irmãos no\nGinásio da Cidade de Striaton...{BE01}\nHaveria um especialista para\ncada tipo de Pokémon.
 28 = Cilan: Na região de Unova, hã,\nainda somos Líderes de Ginásio novatos.{BE01}\nO que significa, bem, que os outros\nLíderes são bem mais fortes que nós.{BE01}\nIr... devagar... e firme... tudo bem,\nentão... nós competimos entre si{BE00}\ne ficamos, hã, cada vez mais fortes.
 29 = Chili: Oh! É você!{BE01}\nSeu fogo está mais intenso do que\nquando ganhou a Insígnia Trio!
 30 = Cress: ...Ouvimos sobre\no incidente com o N's Castle.{BE01}\nSe tivéssemos recebido a mensagem a tempo,\nnós três poderíamos ter ajudado.

@@ -1,4 +1,4 @@
-0 = Boas-vindas a Black City.{BE01}\nA cidade dos sonhos, da ganância e\nde mais ganância.{BE01}\nE eu sou o chefe de Black City, então\nsou um turbilhão de ganância!{BE01}
+0 = Boas-vindas à Cidade Preta.{BE01}\nA cidade dos sonhos, da ganância e\nde mais ganância.{BE01}\nE eu sou o chefe da Cidade Preta, então\nsou um turbilhão de ganância!{BE01}
 1 = Esta cidade é cheia de gente vibrante,\ntodo mundo pura pilha de ganância.{BE01}\nHmm. Tente derrotar {0204:0000}\npessoas lá fora.{BE01}\nAí vou atender à sua ganância.{BE01}
 2 = Vejo que já derrotou {0204:0001}.\nHmph. Continue tentando.
 3 = O quê?\nJá derrotou {0204:0000} pessoas?{BE01}\nVocê...\nTem mais ganância do que eu esperava.{BE00}\nNo fundo, quer tudo, né?{BE01}\nGostei de você!\nVou atender à sua ganância.{BE01}

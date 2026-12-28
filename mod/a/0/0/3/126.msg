@@ -2,7 +2,7 @@
 1 = Ooooh!\nIsso foi tão legal!{BE01}\nFiquei muuuito feliz de poder batalhar\ncom um Treinador tão forte quanto você!{BE01}
 2 = {0100:0000} recebeu a Insígnia Lenda\nda Iris.{BE01}
 3 = Ei, essa é sua oitava Insígnia, né?\nQue legal!{BE01}\nAgora todo Pokémon vai obedecer ao\nque você pedir, por maior que ele seja!{BE01}\nQuer saber? Vou te dar esta MT também!{BE01}
-4 = Cauda do Dragão não causa apenas dano.{BE01}\nEla também manda o outro Pokémon\nde volta para a Poké Ball!{BE01}
+4 = Cauda do Dragão não causa apenas dano.{BE01}\nEla também manda o outro Pokémon\nde volta para a Poké Bola!{BE01}
 5 = Ooh, ei!\nComo será que vai o Mister Alder?{BE01}\nSerá que ele está batalhando agora com\naquele Treinador N na Liga Pokémon?{BE01}\nVocê sabe sobre a Liga Pokémon?{BE01}\nFica depois da Estrada da Vitória,\nno fim da Rota 10!
 6 = Você viajou e conheceu muito\ndo mundo.{BE01}\nEu também sou assim! Sou lá do interior,\nde um lugar bem distante.{BE01}\nEstou muito feliz de ter podido\nconhecer muitas pessoas diferentes{BE00}\ne Pokémon!!
 7 = Você viajou e conheceu muito\ndo mundo.{BE01}\nEu também sou assim! Sou lá do interior,\nde um lugar bem distante.{BE01}\nEstou muito feliz de ter podido\nconhecer muitas pessoas diferentes{BE00}\ne Pokémon!!
@@ -10,12 +10,12 @@
 9 = Maravilhoso.{BE01}\nSou grato por termos tido\na chance de nos encontrar e batalhar.{BE01}
 10 = {0100:0000} recebeu a Insígnia Lenda\ndo Drayden!{BE01}
 11 = Bem, então. Você obteve todas as\nInsígnias de Ginásio de Unova.{BE01}\nAgora, todos os Pokémon seguirão\nseus comandos obedientemente.{BE01}\nQuero que você fique com isto também.\nÉ uma MT da qual gosto muito.{BE01}\nO nome dela é Cauda do Dragão.{BE01}
-12 = Cauda do Dragão é um golpe que devolve o\nPokémon atingido à sua Poké Ball.{BE01}\nEm outras palavras, ele troca o\nPokémon do seu inimigo.{BE01}
-13 = Agora, tenho um pedido a você.{BE01}\nVá até a Liga Pokémon e\npersiga o Alder.{BE01}\nA Liga Pokémon fica depois da Rota 10,\nque vai de Opelucid City{BE00}\naté a Estrada da Vitória.{BE01}\nConheço a força do Alder, mas não\nconheço a profundidade do poder do N...
+12 = Cauda do Dragão é um golpe que devolve o\nPokémon atingido à sua Poké Bola.{BE01}\nEm outras palavras, ele troca o\nPokémon do seu inimigo.{BE01}
+13 = Agora, tenho um pedido a você.{BE01}\nVá até a Liga Pokémon e\npersiga o Alder.{BE01}\nA Liga Pokémon fica depois da Rota 10,\nque vai da Cidade de Opelucid{BE00}\naté a Estrada da Vitória.{BE01}\nConheço a força do Alder, mas não\nconheço a profundidade do poder do N...
 14 = Pokémon e pessoas não envelhecem\npor causa da passagem do tempo.{BE01}\nEles ficam velhos quando a energia\nque flui em seus corações se seca.{BE01}\nEssa energia em nossos corações\nvem da verdade, ideais ou sonhos...{BE01}\nIsso provavelmente muda conforme\no que você mais deseja na vida.
 15 = Obrigado por vir!\nRecebo você com alegria!{BE01}\nMas...\nPosso ser um pouco duro com você!{BE01}
 16 = Avançar ou recuar é com você.\nMas se for seguir, esteja preparado!{BE01}\nIr em frente sem vontade é\nfaltar com respeito aos seus Pokémon!
-17 = Bem-vindo ao Ginásio de Opelucid, a maior\ne mais dura das provas da região de Unova!{BE01}\nPrimeiro, aceite este Fresh Water.\nEle vai ajudar no desafio pela frente.{BE01}
+17 = Bem-vindo ao Ginásio de Opelucid, a maior\ne mais dura das provas da região de Unova!{BE01}\nPrimeiro, aceite esta Água Fresca.\nEla vai ajudar no desafio pela frente.{BE01}
 18 = Deixe-me dar uma breve explicação do\ntruque do Ginásio de Opelucid!{BE01}\nO caminho deste Ginásio tem o formato de\ndois dragões.{BE01}\nEsse caminho muda quando você pisa nos\ninterruptores nos braços dos dragões.{BE01}\nPreste atenção em como os pescoços\ndos dragões se movem!
 19 = Você venceu o Líder de Ginásio?\nUau, que incrível!{BE01}\nAh, a propósito, já que te dei todo aquele\nFresh Water...{BE00}\nnão devia me dar parte dos seus ganhos?{BE01}\n...Estou brincando! É só uma piada!\nNão, sério, parabéns!
 20 = Ginásio Pokémon de Opelucid{BE01}\nLíder de Ginásio: Iris\nTreinadores Certificados:

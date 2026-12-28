@@ -1,5 +1,5 @@
 0 = Uma bela melodia se espalha\npela cidade...
-1 = Anville Town\nAvançando sobre Trilhos de Aço
+1 = Cidade de Anville\nAvançando sobre Trilhos de Aço
 2 = É um mapa do metrô da região de Unova.{BE01}
 3 = Ah, você também quer saber mais\nsobre aquele trem?
 4 = Infelizmente, nenhum trem\npassou por aqui hoje.{BE01}
@@ -41,7 +41,7 @@
 40 = Este vagão é do mesmo modelo\nde um Trem Individual.{BE01}\nComo é um vagão antigo, a manutenção\né difícil, mas pego sempre este,{BE00}\npois adorava quando criança!{BE01}
 41 = Os vagões antigos, feitos com muitas\npeças pequenas, têm uma beleza única{BE00}\ne atraem muitos fãs.{BE01}\nEsses vagões não circulam mais pelo Metrô\nde Batalha, mas ouvi dizer que ainda são{BE00}\nusados em uma região distante.{BE01}\nAh... Eu adoraria andar nesse trem!{BE01}
 42 = Ih, se ele realmente cuspisse fogo,\nseria um problema!{BE01}\nMas ele tem as tecnologias mais\nrecentes! Ainda está em testes.{BE01}\nSe chama trem de bitola variável.{BE01}\nÉ um vagão fofo que consegue ajustar suas\nrodas para circular em qualquer trilho!{BE01}
-43 = O trem para Nimbasa City vai partir\nda estação em instantes.{BE01}\nQuer embarcar?
+43 = O trem para a Cidade de Nimbasa vai partir\nda estação em instantes.{BE01}\nQuer embarcar?
 44 = Por favor, entre no trem e aguarde.{BE01}
 45 = Esta é uma cidade tranquila!\nRelaxe e fique um pouco.
 46 = Entregou {0109:0000} em troca de\n{0109:0002}!

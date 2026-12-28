@@ -7,7 +7,7 @@
 6 = Selecione o tipo.
 7 = Selecione a forma.
 8 = Selecione a cor.
-9 = Pokémon encontrado!
+9 = Encontrado!
 10 = Nenhum Pokémon encontrado...
 11 = Buscando...
 12 = ORDEM

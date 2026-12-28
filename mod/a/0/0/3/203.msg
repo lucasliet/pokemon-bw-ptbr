@@ -29,7 +29,7 @@
 29 = N: {BE09:0001}Tsc! Por quê?{BE01}\nÉ impossível vencer enquanto me sinto\nmal por ser um Treinador?{BE01}\nComo se pudesse buscar a verdade com\nalgo tão sem sentido quanto uma batalha!{BE01}\nComo se isso me fizesse digno de ser\namigo do Pokémon lendário!{BE09:0000}{BE01}
 30 = N: {BE09:0001}Tsc! Por quê?{BE01}\nÉ impossível vencer enquanto me sinto\nmal por ser um Treinador?{BE01}\nComo se pudesse buscar meus ideais com\nalgo tão sem sentido quanto uma batalha!{BE01}\nComo se isso me fizesse digno de ser\namigo do Pokémon lendário!{BE09:0000}{BE01}
 31 = Bianca: {0100:0000}!{BE01}
-32 = Falta só um pouquinho para Mistralton City!{BE01}
+32 = Falta só um pouquinho para a Cidade de\nMistralton!{BE01}
 33 = Professora Juniper: Bianca,\nvocê tem bons ouvidos.{BE01}\nNão acredito que ouviu a voz de\n{0100:0000} de tão longe.{BE01}\n{0100:0000}, quem é esse Treinador?{BE01}
 34 = N: {BE09:0001}Professora Juniper,\nno que você está pensando?{BE01}\nParece não ter nenhum problema com a\nrelação entre Pokémon e pessoas.{BE01}\nVocê categoriza Pokémon usando regras\narbitrárias e acha que consegue{BE00}\nentendê-los assim...{BE00}\nA simples ideia de uma Pokédex me revolta.{BE01}\nO que tem a dizer em sua defesa?{BE09:0000}{BE01}
 35 = Professora Juniper: Nossa.\nParece que você não é muito meu fã.{BE01}\nSua opinião é compreensível.\nEla só é diferente da minha,{BE00}\no que também é compreensível.{BE01}\nE se cada pessoa decidir por conta\nprópria como se relacionar com Pokémon?{BE01}

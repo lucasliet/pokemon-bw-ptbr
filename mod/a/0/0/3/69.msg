@@ -12,4 +12,4 @@
 11 = Girando, girando na roda-gigante!\nSubindo, subindo na roda-gigante!
 12 = Por mais velho que você fique, parques\nde diversões sempre empolgam, não é?
 13 = Olha! Olha!\nÉ um palhaço!
-14 = Ginásio Pokémon de Nimbasa City\nLíder: Elesa{BE00}\nA beleza radiante
+14 = Ginásio Pokémon da Cidade de Nimbasa\nLíder: Elesa{BE00}\nA beleza radiante

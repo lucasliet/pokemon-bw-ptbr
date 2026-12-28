@@ -7,7 +7,7 @@
 6 = A cientista Fennel estava\nprocurando por você há pouco!
 7 = A cientista Fennel estava\nprocurando por você há pouco!{BE01}
 8 = Uau!\nUma Insígnia de Ginásio brilhante!{BE01}\nGanhar essa Insígnia provou que você tem\nhabilidade de sobra para o que vier!
-9 = O Líder de Ginásio de Striaton City.{BE01}\nNão importa quantas vezes eu o desafie,\nsempre usa Pokémon{BE00}\nque eu não gosto...
+9 = O Líder de Ginásio da Cidade de Striaton.{BE01}\nNão importa quantas vezes eu o desafie,\nsempre usa Pokémon{BE00}\nque eu não gosto...
 10 = Se o tipo do Pokémon e o tipo do golpe\nforem iguais, o poder do golpe aumenta!{BE00}\nFoi o Líder de Ginásio quem me disse!
 11 = No local de uma antiga fábrica,\num lugar que chamamos de Dreamyard,{BE00}\nhá um Pokémon incomum{BE00}\nque consegue fazer sonhos aparecerem!
 12 = Eu também estudei na Escola de Treinadores\nquando era iniciante.
@@ -20,7 +20,7 @@
 19 = Viver tranquilo e pescar bastante...\nRealmente vivo minha existência ideal!
 20 = Pokémon também aparecem em lugares\nescuros. É aí que uma Dusk Ball resolve!{BE00}\nAqui está uma para você.{BE01}
 21 = A Dusk Ball funciona bem à noite\nou em cavernas.{BE01}\nE o nome é excelente!\nDusk Ball. Dusk!
-22 = Striaton City\nTrês unidos como um só!
+22 = Cidade de Striaton\nTrês unidos como um só!
 23 = Dreamyard logo adiante.\nUm lugar para Treinadores iniciantes.
 24 = Escola de Treinadores Atualize\nseus conhecimentos sobre Pokémon!
-25 = Ginásio Pokémon de Striaton City\nLíder: ---{BE00}\nProblema Triplo!
+25 = Ginásio Pokémon da Cidade de Striaton\nLíder: ---{BE00}\nProblema Triplo!

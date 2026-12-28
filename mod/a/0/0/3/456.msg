@@ -1,6 +1,6 @@
 0 = ???: O que é isto?{BE01}
 1 = Que semelhança impressionante...{BE01}\nÉ surpreendente conhecer outro Treinador\ncom um olhar intenso como aquele{BE00}\nTreinador Pokémon.{BE01}\nQual é o seu nome?{BE01}\n...{BE01}\nOK. Vou me lembrar disso!\n{0100:0000}, prazer em te conhecer.{BE01}\nEu sou Cynthia.\nSou uma Treinadora Pokémon, como você.{BE01}\nTenho uma curiosidade insaciável por\npesquisar os mitos dos Pokémon.{BE01}
-2 = Tenho certeza de que você conhece as\nAbyssal Ruins de Undella Town, certo?{BE01}\nEstou hospedada aqui na casa de veraneio\nde uma amiga para investigá-las.{BE01}
+2 = Tenho certeza de que você conhece as\nRuínas Abissais da Cidade de Undella,{BE00}\ncerto?{BE01}\nEstou hospedada aqui na casa de veraneio\nde uma amiga para investigá-las.{BE01}
 3 = Para nos conhecermos melhor\ncomo Treinadoras Pokémon,{BE00}\nquero uma batalha de nossos Pokémon.{BE01}\nAceita ser minha oponente?
 4 = Antes de enviar meu Pokémon,\nmeu coração sempre começa a acelerar...{BE01}\nInteressante...\nMeus Pokémon em suas Poké Bolas estão{BE00}\nirradiando uma sensação de felicidade.{BE01}\nVocê é o motivo?\nO que é você?{BE01}
 5 = Ha ha. Você prefere fazer as coisas\ncom calma e racionalidade, não é?{BE01}\nQuando estiver pronto, venha falar comigo.\nFicarei feliz em te ver.
@@ -9,7 +9,7 @@
 8 = Cynthia: Adoro vir aqui na\nprimavera e no verão.{BE01}\nMas há muitas coisas para\ninvestigar em Sinnoh também.{BE01}\nFicaria encantada em te ver de novo.\nVocê é uma Treinadora Pokémon incrível!
 9 = Cynthia: Que ótimo te ver de novo!{BE01}\nPreciso te contar... Meus Pokémon estão\nanimados para batalhar com os seus.{BE01}\nAceita ser minha oponente?
 10 = Cynthia: Isto vai ser tão divertido!\nSem piedade!{BE01}
-11 = Cynthia: Ah, que pena.{BE01}\nVerões em Undella Town:\nsão férias! Esqueço batalhas!{BE01}\nMas na primavera, sinto vontade\nde me animar com boas batalhas.
+11 = Cynthia: Ah, que pena.{BE01}\nNos verões da Cidade de Undella:\nsão férias! Esqueço batalhas!{BE01}\nMas na primavera, sinto vontade\nde me animar com boas batalhas.
 12 = Cynthia: Percebo que meus Pokémon estão\nanimados para batalhar com os seus...{BE01}\nAceita ser minha oponente?
 13 = Cynthia: Por algum motivo, isto me lembra\nda época em que disse a um Treinador como{BE00}\nvocê para ir ver muito, muito mais lugares{BE00}\ne conhecer muito mais Pokémon.{BE01}\nPara mim, valeu muito a pena\nvir de tão longe até a distante Unova.{BE01}\nPor quê? Porque...\neu conheci você, e meu mundo se ampliou!
 14 = Cynthia: Para viverem suas vidas ao máximo,\npessoas e Pokémon precisam{BE00}\nda chance de se lançarem{BE00}\nnuma batalha contra a oposição mais feroz.{BE01}\nÉ por isso que quero batalhar com você.\nQue tal?
@@ -43,7 +43,7 @@
 42 = Skyla: Até a distante Sinnoh fica a um pulo\nse eu usar meu avião de carga.{BE01}\nMas... eu também adoro viajar pelo céu\ncom um Pokémon quando ele usa Voar!
 43 = Skyla: Mmm...\nNadar no mar é uma delícia!
 44 = Elesa: Sinceramente, é difícil alguém\nfazer sobressair o charme de um Pokémon{BE00}\nse não tiver charme nenhum.
-45 = Elesa: Você conhece Nimbasa City?{BE01}\nSabe que ela funciona com energia gerada\npor Pokémon do tipo Elétrico?{BE01}\n...Brincadeirinha!
+45 = Elesa: Você conhece a Cidade de Nimbasa?{BE01}\nSabe que ela funciona com energia gerada\npor Pokémon do tipo Elétrico?{BE01}\n...Brincadeirinha!
 46 = Elesa: Ficar remoendo preocupações\nfaz mal ao corpo e ao espírito.{BE01}\nÉ nessas horas que você deve dar um curto\nnos circuitos lógicos e reiniciar o coração.
 47 = Elesa: Sem dizer uma palavra...\nSem sequer um sussurro...{BE01}\nMeus Pokémon me ligam a Treinadores,\nlevando o fluxo dos meus sentimentos.
 48 = Elesa: Sendo bem direta,\ntrajes de banho são só tecido, não é?

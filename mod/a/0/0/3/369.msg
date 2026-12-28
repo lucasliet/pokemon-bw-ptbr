@@ -1,5 +1,5 @@
-0 = O Xtransceiver está tocando.
-1 = {0100:0000} atendeu o Xtransceiver.{BE01}
+0 = O Comunicador X está tocando.
+1 = {0100:0000} atendeu o Comunicador X.{BE01}
 2 = Aquela passarela elevada...{BE01}\nSe você parar, vai cair, então\nprecisa continuar andando.
 3 = Ora! Teve coragem de vir falar comigo,\nhein?{BE01}\nVocê é Treinador de verdade.\nGostei de você! Tome esta MT!{BE01}
 4 = Quando um Pokémon usa Carga de Raio,\nàs vezes seu Atq. Esp. aumenta.{BE01}\nSe você tiver sorte, o poder vai\ncontinuar aumentando!

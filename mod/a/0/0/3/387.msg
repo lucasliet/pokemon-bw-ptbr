@@ -14,6 +14,6 @@
 14 = Bianca: Ele foi embora.{BE01}
 15 = {0100:0000}!{BE01}\nEu também! Farei o possível pra ajudar!{BE01}\nEntão...\nÉ...{BE01}\nQueria dizer algo superinspirador,\nsabe?{BE01}\nÉ...\nTá... Vamos dar o nosso melhor!{BE01}
 16 = Você chegou até aqui. Muito bem.\nÉ uma conquista impressionante.{BE01}\nPara demonstrar o respeito que sinto por\nvocê, gostaria de lhe dar este presente.{BE01}
-17 = É uma Dusk Stone.\nEste item faz certos Pokémon evoluírem.{BE01}\nUsei uma para evoluir um Lampent\nda Torre Celestial.
+17 = É uma Pedra do Crepúsculo.\nEste item faz certos Pokémon evoluírem.{BE01}\nUsei uma para evoluir um Lampent\nda Torre Celestial.
 18 = Rota 10
 19 = Portões de Verificação de Insígnias\nAbra os portões e mude a história!

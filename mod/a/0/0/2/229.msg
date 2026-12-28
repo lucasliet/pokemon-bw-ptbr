@@ -59,7 +59,7 @@
 58 = Dinamarca
 59 = Djibuti
 60 = Dominica
-61 = República Dominicana
+61 = Rep. Dominicana
 62 = Equador
 63 = Egito
 64 = El Salvador
@@ -120,7 +120,7 @@
 119 = Liechtenstein
 120 = Lituânia
 121 = Luxemburgo
-122 = Macedônia (Ex-Rep. Iugoslava)
+122 = Macedônia (ARJM)
 123 = Madagascar
 124 = Malaui
 125 = Malásia
@@ -232,7 +232,7 @@
 231 = Zâmbia
 232 = Zimbábue
 233 = Selecione um andar.
-234 = Quer ir para o\n{0124:0000}º andar?
+234 = Ir para o\n{0124:0000}º andar?
 235 = SIM
 236 = NÃO
 237 = {0202:0002}º andar

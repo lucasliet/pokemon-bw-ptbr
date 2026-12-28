@@ -8,7 +8,7 @@
 7 = Clay: Não precisa agradecer, não.{BE01}\nSeus companheiros estavam tentando\nroubar os Pokémon das pessoas.{BE01}
 8 = Ghetsis: O que é isso? Parece que\nhouve um mal-entendido.{BE01}\nSó libertamos Pokémon de pessoas más.{BE01}
 9 = Clay: Bom, isso parece muito bonito,\nse for verdade.{BE01}\nPosso não falar bonito, mas pelo menos\nsou um homem honesto.{BE01}\nVocê fala muito bonito, mas o que está\ndizendo parece mentira.{BE01}\nEntão me diga direito: o que você está\ntentando dizer?{BE01}
-10 = Ghetsis: A Equipe Plasma também tem\ninteresse em Driftveil City.{BE01}\nE temos muito, muito mais membros\nalém dos que estão aqui...{BE01}
+10 = Ghetsis: A Equipe Plasma também tem\ninteresse na Cidade de Driftveil.{BE01}\nE temos muito, muito mais membros\nalém dos que estão aqui...{BE01}
 11 = Clay: ...Bom, não sei se você está\nmentindo, mas acho que você venceu{BE00}\nsem lutar.{BE01}\nHrrmph. Tá bom. Leve-os e suma daqui!{BE01}
 12 = Ghetsis: Uma decisão digna de um\nempresário chamado Rei Mineiro.{BE01}\nSua compreensão da situação\né excepcional.{BE01}\nMuito bem, nós vamos tirar\nnossos colegas de suas mãos...{BE01}
 13 = Zinzolin: Ghetsis...\nMuito obrigado...{BE01}
@@ -40,7 +40,7 @@
 40 = Você tem uma atitude boa, hein!{BE01}\nSou um conquistador...\nMeu nome... Charles.{BE01}\nEu estou sempre a mil.{BE01}
 41 = Odeio estragar o entusiasmo agora\nque você está todo empolgado, mas...{BE01}\nNas Batalhas Triplas, é preciso ter\ntrês ou mais Pokémon para batalhar.
 42 = Sou um conquistador...\nMeu nome... Charles.{BE01}\nTenho um conselho para você.\nO desafio é a essência da vida!
-43 = Puxa. Que vergonha. Fui derrotado\nquando ia ensinar.{BE01}\nMesmo assim, você tem potencial!{BE01}\nVocê precisa entender seus Pokémon\npara vencer numa Batalha Tripla.{BE01}\nSe quiser mais Batalhas Triplas, você\ndeve ir a Opelucid City.
+43 = Puxa. Que vergonha. Fui derrotado\nquando ia ensinar.{BE01}\nMesmo assim, você tem potencial!{BE01}\nVocê precisa entender seus Pokémon\npara vencer numa Batalha Tripla.{BE01}\nSe quiser mais Batalhas Triplas, você\ndeve ir à Cidade de Opelucid.
 44 = Sou um conquistador...\nMeu nome... Charles.{BE01}\nPedalar e virar o vento combina com\num cara rebelde como eu.
 45 = Sou um conquistador...\nMeu nome... Charles.{BE01}\nQuis chamar a atenção da garota que\neu gosto, então aprendi um novo estilo de{BE00}\nbatalha Pokémon.{BE01}\nSeu nome... Batalha Rotativa!\nQuer aprender sobre ela?
 46 = Puxa vida! Chamar a atenção de alguém é\nmuito difícil.
@@ -49,10 +49,10 @@
 49 = Você tem uma atitude boa, hein!{BE01}\nSou um conquistador...\nMeu nome... Charles.{BE01}\nEu estou sempre a mil.{BE01}
 50 = Odeio estragar o entusiasmo agora\nque você está todo empolgado, mas...{BE01}\nNas Batalhas Rotativas, é preciso ter\ntrês ou mais Pokémon para batalhar.
 51 = Sou um conquistador...\nMeu nome... Charles.{BE01}\nTenho um conselho para você.{BE01}\nO desafio é a essência da vida!
-52 = Puxa. Que vergonha. Fui derrotado\nquando ia ensinar.{BE01}\nMesmo assim, você tem potencial!{BE01}\nVocê precisa entender seus Pokémon\npara vencer numa Batalha Rotativa.{BE01}\nSe quiser ter mais\nBatalhas Rotativas, vá a Opelucid City.
+52 = Puxa. Que vergonha. Fui derrotado quando\nia ensinar.{BE01}\nMesmo assim, você tem potencial!{BE01}\nVocê precisa entender seus Pokémon para\nvencer numa Batalha Rotativa.{BE01}\nSe quiser ter mais Batalhas Rotativas, vá\nà Cidade de Opelucid.
 53 = Sou um conquistador...\nMeu nome... Charles.{BE01}\nPedalar e virar o vento combina com\num cara rebelde como eu.
 54 = Ponte Levadiça de Driftveil
-55 = Bem-vindo a Driftveil City!
-56 = Driftveil City\nA Cidade das Velas ao Vento
+55 = Bem-vindo à Cidade de Driftveil!
+56 = Cidade de Driftveil\nA Cidade das Velas ao Vento
 57 = Mercado de Driftveil
-58 = Ginásio Pokémon de Driftveil City\nLíder: Clay{BE00}\nO Chefe Subterrâneo
+58 = Ginásio Pokémon da Cidade de Driftveil\nLíder: Clay{BE00}\nO Chefe Subterrâneo

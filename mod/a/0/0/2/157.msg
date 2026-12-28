@@ -40,14 +40,14 @@
 39 = Qual golpe deve ser\nesquecido?
 40 = 1, {BE02:0014}2 e{BE02:0014}... {BE02:0014}... {BE02:0014}... Tcharam!{BE05:0003}{BE05:0006}{BE01}\n{0102:0000} esqueceu como\nusar {0107:0001}.{BE01}\nE...
 41 = {0102:0000} aprendeu\n{0107:0001}!{BE05:0002}{BE05:0005}
-42 = {0102:0000} e {0107:0001}\nnão são compatíveis.{BE01}\nNão pode aprender {0107:0001}.
+42 = {0102:0000} e {0107:0001}\nincompatíveis.{BE01}\nNão aprende {0107:0001}.
 43 = {0102:0000} já conhece\n{0107:0001}.
 44 = Os PS de {0102:0000} foram\nrestaurados em {0202:0001} ponto(s).
 45 = {0102:0000} foi curado\ndo envenenamento.
 46 = {0102:0000} foi curado\nda paralisia.
 47 = A queimadura de {0102:0000} foi curada.
 48 = {0102:0000} descongelou.
-49 = Os PP foram restaurados.
+49 = PP restaurados.
 50 = {0102:0000} se recuperou\ndo desmaio!
 51 = {0102:0000} recuperou a saúde.
 52 = Os PP de {0107:0000}\naumentaram.
@@ -61,7 +61,7 @@
 60 = 
 61 = {0102:0000} não está segurando\nnada.
 62 = Recebeu o {0109:0001}\nde {0102:0000}.
-63 = A Mochila está cheia.
+63 = Mochila cheia.
 64 = O {0109:0001} foi retirado e\nsubstituído pelo {0109:0002}.
 65 = 
 66 = 

@@ -1,7 +1,7 @@
-0 = Ho! Hoo!\nBem-vindo a White Forest!{BE01}\nEm White Forest, as pessoas vivem em\nharmonia com a natureza e com os Pokémon.{BE01}\nPor favor, ouça a voz da floresta.{BE01}\nEla está dizendo “Bienvenue!”\nHo! Hoo! Hoo!{BE01}
+0 = Ho! Hoo!\nBem-vindo à Floresta Branca!{BE01}\nNa Floresta Branca, as pessoas vivem em\nharmonia com a natureza e com os Pokémon.{BE01}\nPor favor, ouça a voz da floresta.{BE01}\nEla está dizendo “Bienvenue!”\nHo! Hoo! Hoo!{BE01}
 1 = Eu pesquiso os Pokémon\nque vivem nesta floresta.{BE01}\nEm teoria, você deveria encontrar\n{0101:0000} vivendo nesta floresta.{BE01}
 2 = Hoo!\nLá está {0101:0000}!{BE01}\nEntão ele vive nesta floresta também!{BE01}
-3 = E mais: você o capturou hoje!\nHo hoo!{BE01}\nIsso significa que há {0101:0000}\nem White Forest.{BE01}\nPara você, meu habilidoso caçador de\nPokémon-- esta pequena lembrancinha. Hoo!{BE01}
+3 = E mais: você o capturou hoje!\nHo hoo!{BE01}\nIsso significa que há {0101:0000}\nna Floresta Branca.{BE01}\nPara você, hábil caçador de Pokémon...\nesta pequena lembrancinha. Hoo!{BE01}
 4 = Se você voltar aqui amanhã, com certeza\na floresta dirá “Bienvenue” de novo!
 5 = Muito obrigado por hoje.\nAté amanhã!{BE01}\nA floresta está murmurando: “À très vite!”{BE01}
 6 = Estou pesquisando os Pokémon\nque vivem nesta floresta. Hoo!{BE01}\nMas ultimamente não há Pokémon,\ne a floresta está tristonha.

@@ -4,9 +4,9 @@
 3 = Usar o marcador de grafite
 4 = Congelar imagem
 5 = Sair do modo grafite
-6 = Mudar o tamanho da caneta
+6 = Espessura do lápis
 7 = Escolher cor com o conta-gotas
-8 = Usar como borracha
+8 = Borracha
 9 = Fechar o marcador de grafite
 10 = Carimbos
 11 = MODO GRAFITE
@@ -30,7 +30,7 @@
 29 = 
 30 = 
 31 = 
-32 = Deseja encerrar o Xtransceiver?
+32 = Deseja encerrar o Comunicador X?
 33 = Se o líder sair, o grupo será\ndissolvido. Tudo bem?
 34 = SIM
 35 = NÃO

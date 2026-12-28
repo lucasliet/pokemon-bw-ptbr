@@ -1,1 +1,1 @@
-0 = Ei! Onde você está agora?{BE01}\nPode me fazer um favor?\nVamos ter uma batalha Pokémon!{BE01}\nA Iris me treinou e fiquei um pouco\nmais forte. Acho que agora já consigo{BE00}\nproteger meus próprios Pokémon.{BE01}\nA gente se vê no portão da Rota 4!{BE01}\nOK, até mais!{BE01}
+0 = Ei! Onde você está agora?{BE01}\nPode me fazer um favor?\nVamos ter uma batalha Pokémon!{BE01}\nA Iris me treinou e fiquei um pouco\nmais forte. Acho que agora consigo{BE00}\nproteger meus próprios Pokémon.{BE01}\nTe vejo no Acesso da Rota 4!{BE01}\nOK, até mais!{BE01}

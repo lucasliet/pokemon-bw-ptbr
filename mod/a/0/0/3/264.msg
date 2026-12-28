@@ -1,9 +1,9 @@
-0 = {0100:0000} usou o Pass Power\n“{011C:0002}!”{BE01}
+0 = {0100:0000} usou o Poder de Passe\n“{011C:0002}!”{BE01}
 1 = O efeito de “{011C:0002}”\nacabou!
 2 = O efeito de “{011C:0002}”\nacabou!{BE01}
-3 = Verificando o status do Pass Power.{BE01}
-4 = {FF00:0002}Pass Power Registrado{FF00:0000}
-5 = {FF00:0002}Pass Power Ativo{FF00:0000}
+3 = Verificando o status do Poder de Passe.{BE01}
+4 = {FF00:0002}Poder de Passe Registrado{FF00:0000}
+5 = {FF00:0002}Poder de Passe Ativo{FF00:0000}
 8 = A chance de {0100:0000}\nencontrar Pokémon aumentou!
 9 = A chance de {0100:0000}\nencontrar Pokémon diminuiu.
 10 = A chance dos Pokémon\nchocarem de Ovos aumentou!

@@ -14,5 +14,5 @@
 13 = 
 14 = 
 15 = 
-16 = VERIFICAÇÃO DE SINCRONIA
+16 = SINCRONIA
 17 = Tire os dois polegares da tela e\nrecomece com o polegar esquerdo.

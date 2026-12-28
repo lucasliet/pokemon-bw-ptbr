@@ -100,7 +100,7 @@
 105 = {0100:0000} obteve uma sequência de\n{0203:0001} vitórias no desafio do Trem Múltiplo{BE00}\ncom um Treinador.{BE01}
 106 = {0100:0000} venceu {0203:0001} vezes seguidas\nno desafio do Trem Múltiplo com um amigo.{BE01}
 107 = {0100:0000} obteve uma sequência de {0203:0001}\nvitórias no desafio do Trem Múltiplo com um{BE00}\nTreinador e uma sequência de {0203:0002} vitórias{BE00}\nno desafio do Trem Múltiplo com um amigo.{BE01}
-109 = Quer embarcar\nno trem para Anville Town?
+109 = Quer embarcar\nno trem para a Cidade de Anville?
 110 = O trem vai partir em instantes.\nTodos a bordo!{BE01}
 111 = Esperamos vê-lo novamente!
 112 = Esperamos vê-lo novamente!{BE01}

@@ -19,7 +19,7 @@
 18 = Reforça golpes de Fogo se\nfor atingido por um deles.
 19 = Bloqueia efeitos extras\ndos ataques recebidos.
 20 = Impede que o Pokémon\nfique confuso.
-21 = Anula golpes que forçam\na troca de Pokémon.
+21 = Anula golpes e itens\nque forçam a troca.
 22 = Reduz o Ataque do\ninimigo.
 23 = Impede que o inimigo\nfuja.
 24 = Inflige dano ao atacante\nem caso de contato.

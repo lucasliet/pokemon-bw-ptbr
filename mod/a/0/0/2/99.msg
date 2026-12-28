@@ -2,7 +2,7 @@
 1 = Devo minha vitória\na {011C:0000}!
 2 = {011C:0000} é forte,\nnão é?
 3 = É {011C:0000}\n{011C:0001}, afinal!
-4 = Quando se trata de {011C:0000},\nminha escolha é sempre {011C:0001}!
+4 = Para {011C:0000}, sempre escolho\n{011C:0001}!
 5 = Vitória em uma\nbatalha de {011C:0000}!
 6 = Oba, {011C:0000}!\n{011C:0001}!
 7 = Desculpa, é {011C:0000}\n{011C:0001}.

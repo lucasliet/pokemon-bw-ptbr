@@ -11,7 +11,7 @@
 10 = Issooooooo! Obrigado por se dar\nao trabalho de me chamar!{BE01}\nVou pôr minha gratidão nos golpes\ndos meus Pokémon e...{BE00}\nfazer ela chegar até você!{BE01}
 11 = Se você não pisasse naquele botão,\neu ainda estaria escondido.{BE01}\nÉ isso aí! Treinadores do Ginásio Inseto\nadoram ser incomodados!
 12 = Escondido sob o piso, entendo como\num Pokémon do tipo Inseto se sente.
-13 = O que achou de Castelia City?{BE01}\nAposto que, com tanta gente agitada,\nvocê perdeu o fôlego no{BE00}\ncaminho para o Ginásio!{BE01}\nNão esquenta! Isso vai ajudar. Pegue!{BE01}
+13 = O que achou da Cidade de Castelia?{BE01}\nAposto que, com tanta gente agitada,\nvocê perdeu o fôlego no{BE00}\ncaminho para o Ginásio!{BE01}\nNão esquenta! Isso vai ajudar. Pegue!{BE01}
 14 = O tema deste Ginásio é\natravessar paredes.{BE01}\nÀ primeira vista, estas paredes de mel\nparecem intransponíveis, impossíveis.{BE00}\nCom esforço, vai dar certo. É o que digo.{BE01}\nMas... se não der, uma dica doce:\npise nos botões no chão!
 15 = Uau! Que incrível!{BE01}\nVocê espantou os ataques traiçoeiros\ndo nosso Líder de Ginásio Burgh...{BE01}\nNem imagino quanto ainda vai\nficar mais forte!
 16 = O Líder de Ginásio disse que ia ao\nPíer Prime e saiu por um instante.{BE01}\nFique à vontade para ir atrás dele.

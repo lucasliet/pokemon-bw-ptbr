@@ -18,10 +18,10 @@
 28 = {0102:0000} não lembrou o\ngolpe {0107:0001}.{BE01}
 29 = {0100:0000} entregou uma\nHeart Scale em troca.
 30 = Tudo bem esquecer o\ngolpe {0107:0000}?
-31 = Me chamam de Lembradora de Golpes.{BE01}\nEu conheço todos os golpes que os Pokémon\naprendem ao subir de nível.{BE01}\nE posso fazer os Pokémon\nlembrarem esses golpes!{BE01}\nSe você me trouxer uma Heart Scale,\neu faço um Pokémon lembrar de um golpe.{BE01}
+31 = Me chamam de Lembradora de Golpes.{BE01}\nEu conheço todos os golpes que os Pokémon\naprendem ao subir de nível.{BE01}\nE posso fazer os Pokémon\nlembrarem esses golpes!{BE01}\nSe você me trouxer uma Escama de Coração,\neu faço um Pokémon lembrar de um golpe.{BE01}
 32 = Um golpe deve ser lembrado?
 33 = Qual Pokémon deve aprendê-lo?{BE01}
-34 = Se algum dos seus Pokémon precisar lembrar\nde um golpe, traga uma Heart Scale!
+34 = Se algum dos seus Pokémon precisar lembrar\nde um golpe, traga uma Escama de Coração!
 35 = Ovos não podem lembrar golpes!
 36 = Este Pokémon não esqueceu\nnenhum golpe.
 38 = PODER

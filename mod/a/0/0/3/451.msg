@@ -9,5 +9,5 @@
 8 = Até Empregadas às vezes fazem um pouso.{BE01}\nAh, me confundi! Um Pokémon recupera\nseus PS quando usa o golpe Pouso!{BE01}\nPara pessoas, isso se chama descansar.
 9 = A luz do sol está forte...{BE01}\nDependendo do Pokémon, isso pode ser\numa vantagem ou uma desvantagem.{BE01}\nSol forte deixa golpes do tipo Fogo mais\nfortes e golpes do tipo Água mais fracos.
 10 = Iuuuupi! Iuuuupi!\nUndella Town!!
-11 = Undella Town\nA Vila das Ondas Suaves
+11 = Cidade de Undella\nA Vila das Ondas Suaves
 12 = Esta grande mansão pertence aos Riches!

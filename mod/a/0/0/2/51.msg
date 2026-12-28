@@ -1,5 +1,5 @@
 0 = O resultado do Teste de Sentimentos\nentre você e {0100:0000} mostra que...
-1 = RESULTADOS
+1 = RESULT.
 2 = Você está tocando a tela do jeito errado.\nSiga as instruções do guia para jogar.
 3 = Seus sentimentos estão no Rank I!\nPerto o bastante para um oi amigável.
 4 = Seus sentimentos estão no Rank H!\nHá interesse mútuo entre vocês.

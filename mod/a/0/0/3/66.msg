@@ -1,6 +1,6 @@
 0 = Bem-vindos!\nBem-vindos à minha festa!{BE01}\nAproveitem para conversar\ncom todo mundo!
 1 = Consegui comprar um carro!{BE01}\nAgora a próxima cidade está\nao meu alcance, mesmo sem Insígnias!{BE01}\nA não ser que eu seja reprovado\nno exame para tirar carteira...
-2 = Olá. Já provou um Casteliacone?{BE01}\nConsegui comprar um na terça-feira, mas\né muito difícil encontrar!
+2 = Olá. Já provou um Cone de Castelia?{BE01}\nConsegui comprar um na terça-feira, mas\né muito difícil encontrar!
 3 = Ei, Treinador!\nOlha só meus movimentos!{BE01}\nJá foi à próxima cidade?\nAprendi este movimento no{BE00}\nMusical de lá.{BE00}\nLegal, né?
 4 = Ahhh! Seus Pokémon são tão adoráveis!{BE01}\nTambém quero Pokémon fofos, para\npoder usar isto!{BE01}
 5 = Este golpe deixa seu Pokémon\nencantador demais!{BE01}\nTodos os Pokémon do sexo oposto\nvão se apaixonar!

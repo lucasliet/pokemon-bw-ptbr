@@ -16,8 +16,8 @@
 15 = Brycen: ...{BE01}
 16 = Skyla: Estou ótima! Não se preocupe!{BE01}
 17 = Iris: Não precisa se preocupar!{BE01}
-18 = Drayden: Quem porta a Dark Stone,\npor favor, siga em frente!{BE01}
-19 = Drayden: Quem porta a Light Stone,\npor favor, siga em frente!{BE01}
+18 = Drayden: Quem porta a Pedra da Escuridão,\npor favor, siga em frente!{BE01}
+19 = Drayden: Quem porta a Pedra da Luz,\npor favor, siga em frente!{BE01}
 20 = Giallo: Ghetsis nos chamou de escolhidos.{BE01}\nEle nos escolheu e nos reuniu aqui\npara mudarmos o mundo!{BE00}\nPara nós, a derrota é impossível!
 21 = Bronius: Não vão interferir com a\nEquipe Plasma... Nem com o nosso rei!
 22 = Ryoku: Só podemos fazer o nosso melhor e\ndeixar o resto para o destino.{BE01}\nFizemos tudo o que estava ao alcance.\nAgora só nos resta acreditar no nosso{BE00}\nsenhor N... e esperar.

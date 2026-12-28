@@ -23,5 +23,5 @@
 22 = Plataforma dos Trens Super Individuais
 23 = Plataforma dos Trens Super Duplos
 24 = Plataforma dos Trens Super Múltiplos
-25 = Plataforma dos trens para Anville Town
+25 = Plataforma dos trens para a\nCidade de Anville
 26 = Em construção

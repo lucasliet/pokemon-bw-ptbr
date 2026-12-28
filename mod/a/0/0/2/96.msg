@@ -15,6 +15,6 @@
 14 = Boa sorte,\n{011C:0000}!
 15 = Contemple meu {011C:0000}\n{011C:0001}!
 16 = O poder de {011C:0000}!\nDeixe-me mostrar!
-17 = Você escolhe {011C:0000} \nse eu escolher {011C:0001}, certo?
+17 = Você escolhe {011C:0000}\nse eu escolher {011C:0001}, certo?
 18 = Eu imploro, {011C:0000}.\nPor favor, escolha {011C:0001}!
 19 = Que {011C:0000} pouse\ncom segurança em {011C:0001}!

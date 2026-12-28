@@ -1,10 +1,10 @@
-0 = Ghetsis: Boas-vindas,\nvocê que possui a Dark Stone.{BE01}
-1 = Ghetsis: Boas-vindas,\nvocê que possui a Light Stone.{BE01}
+0 = Ghetsis: Boas-vindas,\nvocê que possui a Pedra da Escuridão.{BE01}
+1 = Ghetsis: Boas-vindas,\nvocê que possui a Pedra da Luz.{BE01}
 2 = O castelo que surgiu como se estivesse\nenvolvendo a Liga Pokémon{BE00}\né um símbolo.{BE00}\nSignifica que Unova vai mudar.{BE01}
 3 = O rei deste castelo é o\nTreinador mais forte do mundo.{BE01}\nEle está acompanhado do\nPokémon lendário.{BE01}\nEle derrotou o Campeão.{BE01}\nAlém de tudo isso, seu coração arde\ncom o desejo de melhorar o mundo.{BE01}\nSe isso não basta para ser um herói,\no que mais seria preciso?{BE01}
 4 = Agora que o palco está pronto, podemos\ndominar mentes e corações.{BE01}\nPodemos criar o mundo que eu...\nnão, que a Equipe Plasma... deseja,{BE00}\nmais facilmente do que você imagina!{BE01}\nSomente nós usaremos Pokémon, e\ngovernaremos o povo indefeso!{BE01}
 5 = Esperei tanto tempo por isso!{BE01}\nMantive silêncio para que ninguém\njuntasse as peças do meu plano.{BE00}\nAgora, esses dias de sofrimento acabaram!{BE01}
 6 = Vão! Avancem!{BE01}
 7 = Descubra se você tem o que\né preciso para ser um herói!{BE01}
-8 = Ghetsis: Vá!\nVocê que possui a Dark Stone!{BE01}\nNesta sala, você descobrirá se\ntambém pode ser um herói!
-9 = Ghetsis: Vá!\nVocê que possui a Light Stone!{BE01}\nNesta sala, você descobrirá se\ntambém pode ser um herói!
+8 = Ghetsis: Vá!\nVocê que possui a Pedra da Escuridão!{BE01}\nNesta sala, você descobrirá se\ntambém pode ser um herói!
+9 = Ghetsis: Vá!\nVocê que possui a Pedra da Luz!{BE01}\nNesta sala, você descobrirá se\ntambém pode ser um herói!

@@ -1,1 +1,1 @@
-0 = {0100:0000}!{BE01}\n{0100:0000}!!{BE01}\nAlô?\n{0100:0000}!!{BE01}\nAh! Você atendeu!\nEi, {0100:0000}.{BE01}\nVenha ao museu em Nacrene City\nimediatamente! Já, entendeu?{BE01}\nQuero dizer, agora mesmo!{BE01}
+0 = {0100:0000}!{BE01}\n{0100:0000}!!{BE01}\nAlô?\n{0100:0000}!!{BE01}\nAh! Você atendeu!\nEi, {0100:0000}.{BE01}\nVenha ao museu na Cidade de Nacrene\nimediatamente! Já, entendeu?{BE01}\nQuero dizer, agora mesmo!{BE01}

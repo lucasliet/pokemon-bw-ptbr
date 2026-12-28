@@ -97,7 +97,7 @@
 97 = Ver o pêndulo balançando induz\nsono em três segundos, até em\nquem acabou de acordar.
 98 = Vive em tocas na areia da praia.\nAs pinças crescem de novo se\nquebrarem em batalha.
 99 = A pinça maior tem força de 10.000\ncavalos. Porém, é tão pesada que\né difícil de mirar.
-100 = Parece exatamente uma Poké Ball.\nÉ perigoso, pois pode dar choques\nou explodir ao toque.
+100 = Parece exatamente uma Poké Bola.\nÉ perigoso, pois pode dar choques\nou explodir ao toque.
 101 = Sabe-se que flutua ao vento\nquando inchado de eletricidade\narmazenada até estourar.
 102 = Seus seis ovos se comunicam por\ntelepatia. Reúnem-se rapidamente\nse forem separados.
 103 = É chamado de “A Selva Ambulante.”\nSe uma cabeça cresce demais, cai e\nvira um Exeggcute.

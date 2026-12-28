@@ -11,7 +11,7 @@
 10 = Sim?
 11 = O que foi?
 12 = Burgh: Uma coisa que todos temos em\ncomum é que nos importamos muito{BE00}\ncom os Pokémon.{BE01}\nAté pessoas que acabaram de se conhecer\npodem conversar sobre Pokémon.{BE00}\nConversar, batalhar ou trocar...{BE01}
-13 = Lembra do seu discurso em Accumula Town?{BE01}\nVocê foi responsável por me fazer\nrepensar minha relação com os Pokémon.{BE00}\nPor isso, eu te agradeço.{BE01}\nNaquela época, fiz uma promessa...{BE01}\nJurei a mim mesmo que me dedicaria\nainda mais aos Pokémon!{BE01}\nO que vocês estão fazendo... Não vão\nfortalecer ainda mais o vínculo entre{BE00}\npessoas e Pokémon?{BE01}
+13 = Lembra do seu discurso na Cidade de\nAccumula?{BE01}\nVocê foi responsável por me fazer\nrepensar minha relação com os Pokémon.{BE00}\nPor isso, eu te agradeço.{BE01}\nNaquela época, fiz uma promessa...{BE01}\nJurei a mim mesmo que me dedicaria ainda\nmais aos Pokémon!{BE01}\nO que vocês estão fazendo... Não vão\nfortalecer ainda mais o vínculo entre{BE00}\npessoas e Pokémon?{BE01}
 14 = Ghetsis: Myah-ha-ha-ha!{BE01}\nVocê é bem difícil de decifrar, um pouco\nmais inteligente do que eu esperava.{BE01}\nEu gosto de pessoas inteligentes, sabe.\nVocê vai gostar de ouvir isto...{BE01}\nDe todos os cantos do mundo,\nreuni pessoas sábias{BE00}\npara o benefício do nosso rei.{BE01}\nVocê poderia chamá-los de Sete Sábios.{BE01}\nMuito bem! Vamos acatar a sua\nopinião e seguir nosso caminho.{BE01}
 15 = Aquela garota ali...\nDevolva o Pokémon dela!{BE01}
 16 = Bianca: O-obrigada!{BE01}\nMunna, que alegria ver você de novo!{BE01}
@@ -23,7 +23,7 @@
 22 = Bianca: Está tudo bem. Obrigada, Iris!{BE01}\nNinguém se machucou. Acima de tudo,\nrecuperei meu querido Pokémon!{BE01}
 23 = Iris: Tudo bem, se você está feliz...{BE01}
 24 = Burgh: O que todos\npretendem fazer agora?{BE01}
-25 = Bianca: Ah, seria sensacional dar uma\nolhada em Castelia City, mas...{BE01}
+25 = Bianca: Ah, seria sensacional dar uma\nolhada na Cidade de Castelia, mas...{BE01}
 26 = Iris: Não se preocupe!\nEu continuo sendo sua guarda-costas!{BE01}
 27 = Bianca: Iris...{BE01}
 28 = Burgh: Hum-hum. Que ótimo!{BE01}\nIris é uma Treinadora deslumbrante,\nmas talvez ainda não se sinta em casa na{BE00}\ngrande cidade.{BE01}\nEntão, é toma lá dá cá, hein! Pessoas e\nPokémon precisam se ajudar!{BE01}

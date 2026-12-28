@@ -237,7 +237,7 @@
 236 = Luar
 237 = Poder Oculto
 238 = Golpe Cruzado
-239 = Twister
+239 = Tornado
 240 = Dança da Chuva
 241 = Dia Ensolarado
 242 = Mastigada

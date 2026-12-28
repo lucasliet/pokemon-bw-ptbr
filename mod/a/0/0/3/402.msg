@@ -3,7 +3,7 @@
 2 = Amanhã também vou caçar tesouros\naqui.{BE01}\nTalvez eu ache algo, então, se tiver\ntempo, dê uma passada aqui.
 3 = Rota 13
 4 = Rota 13
-5 = Dicas de Treinador!{BE01}\nEnquanto usa o Xtransceiver,\nse você pressionar para a esquerda,\ndireita, para cima ou para baixo{BE00}\nno +Control Pad, a aparência{BE00}\nda tela muda de várias formas!
+5 = Dicas de Treinador!{BE01}\nEnquanto usa o Comunicador X,\nse você pressionar para a esquerda,\ndireita, para cima ou para baixo{BE00}\nno +Control Pad, a aparência{BE00}\nda tela muda de várias formas!
 6 = Wreek... Wree...
 7 = Wreek!
 8 = Wree wreek!

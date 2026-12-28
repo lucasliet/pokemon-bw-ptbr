@@ -54,7 +54,7 @@
 54 = Desafio
 55 = Informações
 56 = Voltar
-57 = Uma Partida Aleatória é uma batalha com fãs\nde Pokémon do mundo todo.{BE01}\nHá cinco tipos de Partida Aleatória:\nIndividual, Dupla, Tripla, Rotativa{BE00}\ne com Lançador.{BE01}\nAlém disso, há dois modos:\nModo Livre e Modo de Classificação.{BE01}\nNo Modo Livre, todos podem participar\nlivremente das batalhas.{BE01}\nNo Modo de Classificação, você pode\nbatalhar depois de configurar o Game{BE00}\nSync, acessar o site Pokémon Global{BE00}\nLink pelo computador e registrar seu{BE00}\nID do Game Sync.{BE01}\nhttp://www.pokemon-gl.com/\n(Pokémon Global Link){BE01}
+57 = Uma Partida Aleatória é uma batalha com\nfãs de Pokémon do mundo todo.{BE01}\nHá cinco tipos de Partida Aleatória:\nIndividual, Dupla, Tripla, Rotativa e com{BE00}\nLançador.{BE01}\nAlém disso, há dois modos: Modo Livre e\nModo de Classificação.{BE01}\nNo Modo Livre, todos podem participar\nlivremente das batalhas.{BE01}\nNo Modo de Classificação, você pode\nbatalhar depois de configurar a Sincronia{BE00}\nde Jogo, acessar o site Pokémon Global{BE00}\nLink pelo computador e registrar seu ID{BE00}\nda Sincronia de Jogo.{BE01}\nhttp://www.pokemon-gl.com/ (Pokémon\nGlobal Link){BE01}
 58 = Gostaria de saber mais detalhes?
 59 = Modo Livre
 60 = Modo de Classificação

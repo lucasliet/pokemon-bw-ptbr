@@ -48,10 +48,10 @@
 47 = Você empatou com\n{010E:0000} {0100:0001}!
 48 = Você derrotou\n{0100:0000}!
 49 = Você derrotou {0100:0000}\ne {0100:0001}!
-50 = Jogador perdeu contra\n{0100:0000}!
-51 = Jogador perdeu para {0100:0000}\ne {0100:0001}!
-52 = Jogador empatou contra\n{0100:0000}!
-53 = Jogador empatou contra\n{0100:0000} e {0100:0001}!
+50 = Você perdeu para\n{0100:0000}!
+51 = Você perdeu para {0100:0000}\ne {0100:0001}!
+52 = Você empatou contra\n{0100:0000}!
+53 = Você empatou contra\n{0100:0000} e {0100:0001}!
 54 = {0100:0000} não tem mais\nPokémon utilizáveis!{BE01}
 55 = {0100:0000} deixou cair ${0204:0001}\nem pânico...
 56 = {0100:0000} pagou ${0204:0001}\nao vencedor...
@@ -65,7 +65,7 @@
 64 = Droga!\nE estava tão perto!
 65 = Peguei!\n{0101:0000} foi capturado!
 66 = Os dados de {0101:0000}\nforam adicionados à Pokédex.
-67 = O Treinador bloqueou a Poké Ball!{BE01}\nNão seja ladrão!
+67 = O Treinador bloqueou sua Poké Bola!{BE01}\nNão tente roubar!
 68 = Mas não teve efeito!
 69 = O que {010C:0000} vai fazer?
 70 = O que {0100:0000} vai fazer?
@@ -197,4 +197,4 @@
 196 = Mas não é aqui que este item\npode ser usado!
 197 = Queda Livre não deixa {010C:0000} escapar!
 198 = A partida foi abandonada.
-199 = Metronome de ({0200:0000}) {0202:0001}:{0107:0002}
+199 = Metrônomo de ({0200:0000}) {0202:0001}:{0107:0002}

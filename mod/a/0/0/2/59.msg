@@ -1,4 +1,4 @@
-0 = CAIXA DE CORREIO
+0 = CAIXA DE CARTAS
 1 = 
 2 = 
 3 = 

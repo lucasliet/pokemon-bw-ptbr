@@ -1,7 +1,7 @@
 0 = {0100:0000}
 1 = ID {0204:0000}
 2 = Quando o grupo estiver pronto:\nBotão A: Continuar   Botão B: Cancelar
-3 = Este grupo está bom?
+3 = Tudo certo?
 4 = Cancelar a Troca Giratória?
 5 = A Troca Giratória será cancelada.
 6 = Um participante saiu.

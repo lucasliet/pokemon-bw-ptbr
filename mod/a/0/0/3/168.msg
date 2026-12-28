@@ -3,7 +3,7 @@
 2 = Ah, você gostou do Plume Fossil?{BE01}\nÉ o fóssil de um Pokémon pássaro\nque vivia numa floresta antiga.{BE00}\n...Mas dizem que ele não conseguia voar.{BE01}
 3 = Ah, por favor, fique com um!\nEles estão pesando muito.
 4 = Ah, mudou de ideia? Ótimo!\nPode escolher um dos Fósseis!
-5 = O museu de Nacrene City...{BE01}\nOuvi dizer que lá dá para restaurar\nPokémon a partir de Fósseis.{BE01}\nÉ que Lenora adora ossos e Fósseis!
+5 = O museu da Cidade de Nacrene...{BE01}\nOuvi dizer que lá dá para restaurar\nPokémon a partir de Fósseis.{BE01}\nÉ que a Lenora adora ossos e fósseis!
 6 = Cover Fossil
 7 = Plume Fossil
 8 = Cancelar

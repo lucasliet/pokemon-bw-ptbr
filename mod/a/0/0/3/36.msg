@@ -14,12 +14,12 @@
 13 = Burgh: Ah, por favor!\n{0100:0000}, deixo aquele com você!{BE01}
 14 = Burgh: Parece que nossa única opção é\nbatalhar contra eles e seguir em frente.
 15 = Equipe Plasma: Isso é ruim...{BE01}\nRuimruimruimruimruimruim!{BE01}\nRuim pra Equipe Plasma!\nOu PlasmaRuim, pra encurtar!{BE01}\nÉ do meu interesse\nir relatar aos Sete Sábios agora mesmo!{BE01}
-16 = Iris: Ufa, nos perdemos.{BE01}\nMesmo com as instruções do\nXtransceiver, não consegui entender!{BE01}
+16 = Iris: Ufa, nos perdemos.{BE01}\nMesmo com as instruções do\nComunicador X, não consegui entender!{BE01}
 17 = Burgh: A Equipe Plasma está lá dentro.{BE01}\nOs Pokémon roubados também podem\nestar ali.{BE00}\nOK, vou entrar!{BE01}
 18 = Iris: OK! Desta vez, vou entrar na briga!{BE01}\nVamos, Bianca. Você também!{BE01}
 19 = Bianca: E-espera!{BE01}\n{0100:0000}! Você também vem!{BE01}
-20 = O Xtransceiver está tocando.
-21 = {0100:0000} atendeu o Xtransceiver.{BE01}
+20 = O Comunicador X está tocando.
+21 = {0100:0000} atendeu o Comunicador X.{BE01}
 22 = O que os Líderes de Ginásio testam é\na força do vínculo entre o desafiante{BE00}\ne seus Pokémon!
 23 = Antes de desafiar o Ginásio, é bom\nse certificar de ter Poções suficientes.
 24 = Ser um Treinador Pokémon não torna\nninguém necessariamente mais forte.{BE01}\nMas todos podem amar seus Pokémon\ne se divertir brincando juntos.

@@ -1,9 +1,9 @@
 0 = {FF00:0002}Bicycle{FF00:0000}
-1 = {FF00:0002}Town Map{FF00:0000}
+1 = {FF00:0002}Mapa da Região{FF00:0000}
 2 = {FF00:0002}Vs. Recorder{FF00:0000}
 3 = {FF00:0002}Pal Pad{FF00:0000}
 4 = {FF00:0002}Super Rod{FF00:0000}
-5 = {FF00:0002}Dowsing MCHN{FF00:0000}
+5 = {FF00:0002}Detector de Itens{FF00:0000}
 6 = {FF00:0002}Gracidea{FF00:0000}
 7 = Info do Pokémon{FF00:0001}>{FF00:0000}Status
 8 = Info do Pokémon{FF00:0001}>{FF00:0000}Golpes

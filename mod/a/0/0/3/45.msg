@@ -1,7 +1,7 @@
 0 = Pansage, Pansear e Panpour são\nPokémon que evoluem com pedras especiais!{BE01}\nQual Pokémon você quer evoluir?
-1 = Pansage...\nEntão, você precisa de uma Leaf Stone.{BE01}
-2 = Pansear...\nEntão, você precisa de uma Fire Stone.{BE01}
-3 = Panpour...\nEntão, você precisa de uma Water Stone.{BE01}
+1 = Pansage...\nEntão, você precisa de uma Pedra da Folha.{BE01}
+2 = Pansear...\nEntão, você precisa de uma Pedra do Fogo.{BE01}
+3 = Panpour...\nEntão, você precisa de uma Pedra da Água.{BE01}
 4 = Talvez você já saiba, mas vou te\ndar um conselho!{BE01}\nQuando um Pokémon evolui, ele fica mais\nforte, mas demora mais para aprender{BE00}\num golpe novo.{BE01}\nIsso vale principalmente para Pokémon que\nevoluem com pedras.{BE01}\nEntão, você decide: pode ensinar a ele\num bom golpe e depois evoluí-lo com{BE00}\numa pedra, ou evoluí-lo logo com uma pedra{BE00}\ne depois ensinar um golpe com uma MT!
 5 = Pansage
 6 = Pansear

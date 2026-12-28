@@ -1,7 +1,7 @@
 0 = Cheren: Ufa! Finalmente alcancei vocês.{BE01}
 1 = Alder: Vocês dois. Venham aqui...\nFiquem ao meu lado.{BE01}
-2 = Ghetsis: Parece que todos chegaram.{BE01}\nPelo visto, vocês estão se esforçando\npara ressuscitar Zekrom, o outro{BE00}\nPokémon do tipo Dragão, não é?{BE01}\nMas a Dark Stone que procuram\nnão está aqui.{BE01}
-3 = Ghetsis: Parece que todos chegaram.{BE01}\nPelo visto, vocês estão se esforçando\npara ressuscitar Reshiram, o outro{BE00}\nPokémon do tipo Dragão, não é?{BE01}\nMas a Light Stone que procuram\nnão está aqui.{BE01}
+2 = Ghetsis: Parece que todos chegaram.{BE01}\nPelo visto, vocês estão se esforçando\npara ressuscitar Zekrom, o outro{BE00}\nPokémon do tipo Dragão, não é?{BE01}\nMas a Pedra da Escuridão que procuram\nnão está aqui.{BE01}
+3 = Ghetsis: Parece que todos chegaram.{BE01}\nPelo visto, vocês estão se esforçando\npara ressuscitar Reshiram, o outro{BE00}\nPokémon do tipo Dragão, não é?{BE01}\nMas a Pedra da Luz que procuram\nnão está aqui.{BE01}
 4 = Bem, então, meus parabéns!\n{0100:0000}, você foi escolhido pelo nosso rei.{BE01}\nSe quer mesmo manter o mundo como está,\ncom Pokémon vivendo ao lado{BE00}\ndas pessoas, precisa trazer o outro{BE00}\nPokémon do tipo Dragão mencionado{BE00}\nna lenda e lutar contra nosso rei.{BE01}\nCaso contrário, a Equipe Plasma roubará\ntodos os Pokémon de todas as pessoas{BE00}\ndo mundo e os libertará!{BE01}
 5 = Alder: Libertá-los, é?{BE01}\nOs Pokémon que vivem com seus\nTreinadores querem isso mesmo?{BE01}\nEssa libertação de que fala é só\nroubar os Pokémon das pessoas?{BE01}
 6 = Ghetsis: O que é isso?{BE01}\nCampeão Alder, embora uma doença tenha\nlevado o Pokémon que foi seu parceiro{BE00}\npor tantos anos, e você não tenha{BE00}\ntravado uma batalha séria desde então...{BE01}\nAté você, que mandou a Elite dos Quatro\nproteger a Liga Pokémon e partiu{BE00}\nsozinho para vagar por Unova...{BE01}\nAté um Campeão como você quer proteger\num mundo onde Pokémon e pessoas{BE00}\nvivem juntos?{BE01}
@@ -12,7 +12,7 @@
 11 = Alder: Então ficou para trás só para\nme dizer isso? Para me humilhar?{BE01}
 12 = Ghetsis: Claro que não.{BE01}\nFaço isso por gentileza.\nSim, por gentileza.{BE01}\nEstou evitando que o Campeão\nse machuque sem motivo.{BE01}\nMas confesso: ver alguém\nperder toda a esperança...{BE01}\nAdoro assistir\na esse instante.{BE01}\nBem, até mais.{BE01}
 13 = Cheren: Alder...\nO que vai fazer agora?{BE01}
-14 = Alder: Hmm...{BE01}\nParece que só me resta voltar à Liga\nPokémon e lutar contra N.{BE01}\nMas me incomoda fazer exatamente o\nque Ghetsis quer...{BE01}\nMais importante: o que faremos\ncom a Dark Stone?{BE01}
-15 = Alder: Hmm...{BE01}\nParece que só me resta voltar à Liga\nPokémon e lutar contra N.{BE01}\nMas me incomoda fazer exatamente o\nque Ghetsis quer...{BE01}\nMais importante: o que faremos\ncom a Light Stone?{BE01}
+14 = Alder: Hmm...{BE01}\nParece que só me resta voltar à Liga\nPokémon e lutar contra N.{BE01}\nMas me incomoda fazer exatamente o\nque Ghetsis quer...{BE01}\nMais importante: o que faremos\ncom a Pedra da Escuridão?{BE01}
+15 = Alder: Hmm...{BE01}\nParece que só me resta voltar à Liga\nPokémon e lutar contra N.{BE01}\nMas me incomoda fazer exatamente o\nque Ghetsis quer...{BE01}\nMais importante: o que faremos\ncom a Pedra da Luz?{BE01}
 16 = Cheren: Alder...\nQue tal sairmos daqui por enquanto?{BE01}
 17 = Alder: Sim... boa ideia.\nEstá difícil respirar aqui!{BE01}

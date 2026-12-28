@@ -4,6 +4,6 @@
 3 = Este café tem promoção toda quarta-feira!
 4 = Por mim, não faz diferença se o café\nfica numa área rural{BE00}\nque ninguém conhece.
 5 = Conhece a Caixa de Batalha?{BE01}\nOuvi dizer que é uma função útil que\ndá para usar no Centro Pokémon.
-6 = Os Líderes de Ginásio de Striaton City\nsão um ótimo trio de trigêmeos!{BE01}\nCilan, que usa Pokémon do tipo Planta,\nescolhe ótimas folhas de chá.{BE01}\nCress, que usa Pokémon do tipo Água,\nprepara a melhor água.{BE01}\nE Chili, que usa Pokémon do tipo Fogo,\nfaz a água na temperatura certa.{BE01}\nNão é à toa que o chá deles é o melhor!
+6 = Os Líderes de Ginásio da Cidade de Striaton\nsão um ótimo trio de trigêmeos!{BE01}\nCilan, que usa Pokémon do tipo Planta,\nescolhe ótimas folhas de chá.{BE01}\nCress, que usa Pokémon do tipo Água,\nprepara a melhor água.{BE01}\nE Chili, que usa Pokémon do tipo Fogo,\nfaz a água na temperatura certa.{BE01}\nNão é à toa que o chá deles é o melhor!
 7 = Ao batalhar com um amigo pela\ncomunicação sem fio, você pode usar{BE00}\nitens com o Lançador Wonder!
 8 = Sim, eu sei!{BE01}\nCom o Lançador Wonder, a energia\ncarrega e dá para usar{BE00}\nvários itens.

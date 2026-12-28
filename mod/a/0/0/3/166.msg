@@ -13,12 +13,12 @@
 12 = Alder foi na frente. Vamos, depressa.
 13 = Cheren: É difícil colocar em palavras...\nmas nunca vou perdoá-los por isso!{BE01}
 14 = Alder: O que será que esse tal de\nN pode querer?{BE01}\nSerá que ele está tentando provar que\nestá certo ao vencer a batalha dos{BE00}\ndois dragões?{BE01}
-16 = O Xtransceiver está tocando.
-17 = {0100:0000} atendeu o Xtransceiver.{BE01}
-18 = Alder: Consegui ouvir a voz da Professora\nJuniper daqui, de tão longe!{BE00}\nParece que algo grande está acontecendo.{BE01}\nFico imaginando o que está\nesperando no museu de Nacrene City.{BE00}\nEu vou na frente!{BE01}
-19 = Cheren: Vou dar mais uma olhada por aqui.{BE01}\nEu não quero acreditar no que\naquele Ghetsis diz...{BE01}\nVocê deveria ir para o\nMuseu de Nacrene City.
+16 = O Comunicador X está tocando.
+17 = {0100:0000} atendeu o Comunicador X.{BE01}
+18 = Alder: Consegui ouvir a voz da Professora\nJuniper daqui, de tão longe!{BE00}\nParece que algo grande está acontecendo.{BE01}\nFico imaginando o que está\nesperando no museu da Cidade de Nacrene.{BE00}\nEu vou na frente!{BE01}
+19 = Cheren: Vou dar mais uma olhada por aqui.{BE01}\nEu não quero acreditar no que\naquele Ghetsis diz...{BE01}\nVocê deveria ir para o\nMuseu da Cidade de Nacrene.
 20 = Vim até o Desert Resort\npara treinar, mas...{BE01}\nTem tantos Pokémon do tipo Terrestre,\ne eu já estou em frangalhos...
 21 = Você é a primeira pessoa a vir\naté aqui só para falar comigo!{BE01}\nQue emoção!\nEntão, vou te dar isto!{BE01}
-22 = Se um Pokémon segurar esta Soft Sand,\no poder de golpes Terrestre aumenta!
+22 = Se um Pokémon segurar esta Areia Fina,\no poder de golpes Terrestre aumenta!
 23 = Pelo que eu ouvi, aquele Relic Castle\né a ruína de uma cidade construída{BE00}\npelo herói antigo e pelo Pokémon dragão{BE00}\nque acompanhava o herói.
 25 = Ah! Um mar de areia! Não preciso de\nGo-Goggles aqui!{BE01}\nAh, eu vim de tão longe, lá da\nregião de Hoenn.

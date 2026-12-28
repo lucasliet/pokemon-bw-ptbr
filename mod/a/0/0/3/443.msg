@@ -1,5 +1,5 @@
-0 = Esta é uma Poké Ball que ganhei\nhá muito tempo. Vou dar para você.{BE01}
-1 = Você não pode capturar um Pokémon\nsem ter uma Poké Ball!{BE01}\nExistem vários tipos de Poké Balls,\nentão use a melhor para cada situação.
+0 = Esta é uma Poké Bola que ganhei\nhá muito tempo. Vou dar para você.{BE01}
+1 = Você não pode capturar um Pokémon\nsem ter uma Poké Bola!{BE01}\nExistem vários tipos de Poké Bolas,\nentão use a melhor para cada situação.
 2 = Crii, crii!
 3 = Oi, oi!\nVamos brincar de jokenpô Pokémon!
 4 = Ah, assim não tem graça!

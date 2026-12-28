@@ -8,7 +8,7 @@
 7 = Burgh: Exato!\nNão tema! Vamos recuperar esse Pokémon.{BE01}
 8 = Certo, {0100:0000}?{BE01}
 9 = Certo, {0100:0000}?{BE01}
-10 = Dito isso, encontrar uma pessoa ou um\nPokémon aqui em Castelia City será{BE00}\ncomo procurar agulha em palheiro.{BE01}
+10 = Dito isso, encontrar uma pessoa ou um\nPokémon aqui na Cidade de Castelia será{BE00}\ncomo procurar uma agulha num palheiro.{BE01}
 11 = Equipe Plasma: Ora, um Líder de Ginásio?!{BE01}\nDa última vez deu tão certo que pensei\nem pegar outro Pokémon...{BE00}\nPensando melhor...{BE00}\nPreciso cair fora daqui!{BE01}
 12 = Burgh: {0100:0000}, vamos!{BE01}\nIris! Fique ao lado daquela moça.{BE01}
 13 = Burgh: {0100:0000}, vamos!{BE01}\nIris! Fique ao lado daquela moça.{BE01}

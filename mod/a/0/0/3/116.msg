@@ -8,7 +8,7 @@
 7 = Se um Pokémon segurar um item chamado\nSharp Beak, seus golpes do tipo Voador{BE00}\nficarão mais poderosos!
 8 = Olá!{BE01}\nEntregue muita carga rapidamente!\nAqui é o Serviço de Carga Mistralton.
 9 = Doces, o lindo Sweet Heart! ♪ Verifica\nos sentimentos entre duas pessoas.{BE01}\nSe forem um ótimo par, podem se encantar\npelo Sweet Heart! ♪{BE00}\nSweet Heart, tão doce que derrete! ♪{BE01}
-10 = Ah, hã, é você?\nVocê tem Sweet Heart!{BE01}\nVocê aceitaria trocar dez pedaços do seu\nSweet Heart pela minha Heart Scale?
+10 = Ah, é você? Você tem Coração Doce!{BE01}\nVocê aceitaria trocar dez pedaços do seu\nCoração Doce pela minha Escama de{BE00}\nCoração?
 12 = Se você trouxer muitos Sweet Hearts,\neu troco por algo que deixe você feliz!
 13 = Iuhuuu!\nTenho muito do seu coração!{BE01}
 14 = Ah... Que pena.\nQue pena enorme!{BE01}\nVocê deve ter muitas\nHeart Scales já.

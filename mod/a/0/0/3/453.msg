@@ -17,8 +17,8 @@
 17 = Ah, está bem agitado aqui por algum motivo.{BE01}
 18 = Agradeço de coração por batalhar\ncom meus netos.{BE01}\nE agora, gostaria de ver de que formas\nsuas habilidades superam as deles.{BE01}
 19 = Hoho! Você tem confiança de que\npode me vencer?{BE01}
-20 = Undella Town é um lugar relaxante e\naconchegante.{BE01}\nMas meus netos parecem\nmeio entediados.{BE01}\nPor favor, nos visite amanhã também.\nMeus netos ficarão felizes{BE00}\nem vê-lo novamente.{BE01}
-21 = Undella Town é um lugar relaxante e\naconchegante.{BE01}\nMas meus netos parecem\nmeio entediados.{BE01}\nPor favor, nos visite amanhã também.\nMeus netos ficarão felizes{BE00}\nem vê-lo novamente.
+20 = A Cidade de Undella é um lugar relaxante e\naconchegante.{BE01}\nMas meus netos parecem\nmeio entediados.{BE01}\nPor favor, nos visite amanhã também.\nMeus netos ficarão felizes{BE00}\nem vê-lo novamente.{BE01}
+21 = A Cidade de Undella é um lugar relaxante e\naconchegante.{BE01}\nMas meus netos parecem\nmeio entediados.{BE01}\nPor favor, nos visite amanhã também.\nMeus netos ficarão felizes{BE00}\nem vê-lo novamente.
 22 = Ho, ho. Você é realmente forte!\nParece ser de confiança!{BE01}
 23 = Boas-vindas de novo, jovem Treinador.{BE01}\nMeus netos estão loucos para\nbatalhar mais com você.
 24 = As crianças de hoje são muito fortes em\nbatalhas Pokémon.{BE01}\nHoho! Será que meus netos podem se tornar\nTreinadores como você?

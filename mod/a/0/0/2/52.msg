@@ -5,7 +5,7 @@
 4 = A conexão caiu.\nRealinhe os Cartuchos infravermelhos.
 5 = 
 6 = 
-7 = TESTE DE RITMO
+7 = RITMO
 8 = 
 9 = 
 10 = 

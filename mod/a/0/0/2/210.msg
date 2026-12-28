@@ -53,7 +53,7 @@
 52 = Sim
 53 = Não
 54 = Procurando dados da competição...
-55 = O Game Sync ID não foi\nregistrado no Pokémon Global Link.{BE01}\nConclua as configurações do Game Sync\ne acesse o site do Pokémon Global Link{BE01}\npara se registrar.\nhttp://www.pokemon-gl.com{BE01}
+55 = O ID da Sincronia de Jogo não foi\nregistrado no Pokémon Global Link.{BE01}\nConfigure a Sincronia de Jogo\ne acesse o Pokémon Global Link{BE01}\npara se registrar.\nhttp://www.pokemon-gl.com{BE01}
 56 = 
 57 = Nenhuma competição foi encontrada\npara você participar.{BE01}\nNa Competição de Batalha,\nvocê não pode participar da mesma{BE00}\ncompetição duas vezes.{BE01}
 58 = O Player ID será atualizado...\nNão desligue o console.

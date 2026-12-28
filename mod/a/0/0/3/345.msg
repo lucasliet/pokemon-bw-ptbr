@@ -1,2 +1,2 @@
-0 = Dizem que as ruínas do Entralink\nexistem desde muito antes de nós{BE00}\ncomeçarmos a viver com os Pokémon.{BE01}\nÉ inacreditável que esse poder tenha\nexistido por tanto tempo.
+0 = Dizem que as ruínas do Conectamundos\nexistem desde muito antes de nós{BE00}\ncomeçarmos a viver com os Pokémon.{BE01}\nÉ inacreditável que esse poder tenha\nexistido por tanto tempo.
 1 = Hã? Onde todo mundo foi?{BE01}\nEu vim para o mar com outras pessoas, e\nestava brincando com elas...

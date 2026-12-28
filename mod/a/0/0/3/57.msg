@@ -28,7 +28,7 @@
 29 = Certo, Treinador! Vou dar uma\ndemonstração prática de que não sou só um{BE00}\ngaroto de bermuda!{BE01}
 30 = Argh! Eu perdi!\nTiro o chapéu... e as meias para você!
 31 = Escuta! Escuta!\nEu amo este navio porque posso{BE00}\ntrazer meus Pokémon a bordo!
-32 = Ei! Quer ouvir minha história?{BE01}\nOutro dia, eu fui a Nimbasa City!{BE01}\n... ... ... ... ...\n... ... ... ... Pois é, né?{BE00}\nEntão, ... ... ... ...{BE00}\n... ... ... ... ...{BE00}\n... ... ... ... ...{BE00}\n... ... ... Pelo menos foi o que ouvi!{BE01}
+32 = Ei! Quer ouvir minha história?{BE01}\nOutro dia, eu fui à Cidade de Nimbasa!{BE01}\n... ... ... ... ...\n... ... ... ... Pois é, né?{BE00}\nEntão, ... ... ... ...{BE00}\n... ... ... ... ...{BE00}\n... ... ... ... ...{BE00}\n... ... ... Pelo menos foi o que ouvi!{BE01}
 33 = Ah! Um apito!{BE01}\nDesculpe por fazer você ouvir\numa história tão longa...{BE00}\nMas foi divertido conversar. Obrigado!
 34 = Sou um Treinador.\nVim de uma região distante.{BE00}\nVou mostrar meus Pokémon tão raros!{BE01}
 35 = Meus Pokémon! Não eram diferentes?\nO Wormadam, em especial, é meu favorito!
@@ -65,4 +65,4 @@
 68 = Você venceu todos os Treinadores do navio!
 69 = Agradecemos por navegar conosco\nno Royal Unova.{BE01}\nO número de Treinadores a bordo do\nRoyal Unova hoje é {0200:0003}.{BE00}\nAproveite a viagem.{BE01}
 70 = O número de Treinadores a bordo do\nRoyal Unova hoje é {0200:0003}.{BE00}\nVocê... Parabéns!{BE01}\nVocê venceu todos os Treinadores\na bordo!{BE01}\nO navio está se aproximando do porto.\nGostaria de desembarcar?
-71 = Agradecemos por navegar conosco.{BE01}\nEste navio de cruzeiro chegará\na Castelia City em breve.{BE01}
+71 = Agradecemos por navegar conosco.{BE01}\nEste navio de cruzeiro chegará\nà Cidade de Castelia em breve.{BE01}

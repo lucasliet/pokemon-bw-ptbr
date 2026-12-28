@@ -30,13 +30,13 @@
 29 = Para garantir a libertação dos Pokémon,\nvamos roubar Pokémon dos Treinadores!{BE01}\nMesmo que vocês sejam Líderes de Ginásio,\nnão toleraremos mais nenhuma{BE00}\nobstrução de vocês.{BE01}\nEnfim, vamos acertar isso um dia.{BE01}\nEspero que vocês aguardem essa hora\ntanto quanto eu...{BE01}
 30 = Lenora: Eles são bem rápidos.{BE01}\nO que você pretende fazer, Burgh?\nVai correr atrás deles?{BE01}
 31 = Burgh: Hmmm...{BE01}\nRecuperamos a Dragon Skull roubada,\ne se os encurralarmos, não dá para{BE00}\nsaber do que eles são capazes.{BE01}\nAcho que vou voltar, Lenora...{BE01}
-32 = Bem, bem. Bem...\nEstarei esperando pelo seu desafio no{BE00}\nGinásio Pokémon de Castelia City.{BE01}\nIsso mesmo.\nEstou muito ansioso por isso!{BE01}
+32 = Bem, bem. Bem...\nEstarei esperando pelo seu desafio no{BE00}\nGinásio Pokémon da Cidade de Castelia.{BE01}\nIsso mesmo.\nEstou muito ansioso por isso!{BE01}
 33 = Lenora: {0100:0000}!{BE01}\nVocê está com a Dragon Skull que\nse esforçou tanto para recuperar, não é?{BE01}
 34 = {0100:0000} deu\n{0109:0001} para a Lenora!{BE01}
 35 = Lenora: {0100:0000}, muito obrigada.{BE01}\nCom um Treinador gentil como você\ncuidando deles, os Pokémon{BE00}\nque estão com você devem estar felizes.{BE01}\nAqui está um sinal da minha gratidão.\nPor favor, use com cuidado!{BE01}
-36 = Lenora: Esta é uma Moon Stone!{BE01}\nAlguns Pokémon evoluem quando você\nusa este item neles.{BE01}\nAgora, preciso devolver a Dragon Skull\npara o museu!{BE01}\nAté mais! Cuide-se!{BE01}
+36 = Lenora: Esta é uma Pedra da Lua!{BE01}\nAlguns Pokémon evoluem quando você\nusa este item neles.{BE01}\nAgora, preciso devolver o Crânio do Dragão\npara o museu!{BE01}\nAté mais! Cuide-se!{BE01}
 37 = Eu corro todo dia!\nMeu objetivo é ser o campeão de maratona{BE00}\nda região de Unova!
-38 = As árvores cortadas nesta floresta\nvão de Driftveil City para o mundo.
+38 = As árvores cortadas nesta floresta\nvão da Cidade de Driftveil para o mundo.
 39 = Você já ouviu falar em fitoncidas?{BE01}\nEu não entendo muito bem, mas ouvi dizer\nque o motivo de as florestas nos fazerem{BE00}\nse sentir bem são as fitoncidas!
 40 = Hmm... Eu consigo sentir...\nA presença de Pokémon ferozes.
 41 = A superfície está coberta de musgo.\nTocá-la é bom de alguma forma.

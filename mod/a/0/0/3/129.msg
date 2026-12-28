@@ -6,4 +6,4 @@
 5 = Tenho um item que não sei como\nusar. Pode experimentar e ver se{BE00}\nconsegue fazê-lo funcionar?
 6 = Eu sei... Você também vai ter\ndificuldade para descobrir.
 7 = Talvez você consiga dominá-lo. Aqui está!{BE01}
-8 = Se um Pokémon segurar um Ring Target,\npode ser atingido até por golpe que{BE00}\nnormalmente não teria efeito.{BE01}\nPor exemplo, um golpe do tipo Normal\natingiria um Pokémon do tipo Fantasma.{BE01}\nDominar este item é meio difícil...\nNa verdade, é bem difícil, mas pense{BE00}\nem como ele pode ser útil!
+8 = Se um Pokémon segurar um Alvo Anelar,\npode ser atingido até por golpes que{BE00}\nnormalmente não teriam efeito.{BE01}\nPor exemplo, um golpe do tipo Normal\natingiria um Pokémon do tipo Fantasma.{BE01}\nDominar este item é meio difícil...\nNa verdade, é bem difícil, mas pense{BE00}\nem como ele pode ser útil!
