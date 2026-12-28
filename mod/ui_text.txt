@@ -105,7 +105,7 @@
 A Pokémon is evolving = Um Pokémon está evoluindo
 A bite! = Pegou!
 A drawing board. Drawing needs a mouse or a touch screen. = Uma prancheta. Desenhar requer um mouse ou uma Tela de Toque.
-A file in the saves folder holds no save that can be read. It was moved to the folder unreadable, beside the saves. = Um arquivo na pasta de saves não contém um save legível. Foi movido para a pasta unreadable, ao lado dos saves.
+A file in the saves folder holds no save that can be read. It was moved to the folder unreadable, beside the saves. = Um arquivo na pasta de saves não contém um save legível. Foi movido para a pasta “unreadable”, ao lado dos saves.
 A file with that name is already there. Choose another name. = Já existe um arquivo com esse nome. Escolha outro nome.
 A mod stopped this. = Um mod interrompeu isso.
 A new season: %s = Uma nova temporada: %s

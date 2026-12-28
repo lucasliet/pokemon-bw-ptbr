@@ -192,7 +192,7 @@
 191 = 
 192 = 
 193 = Este Pokémon não pode ser trocado\nsegurando esse item!{BE01}
-194 = O.T.
+194 = TO
 195 = 
 196 = 
 197 = 

@@ -11,6 +11,6 @@
 10 = Seus sentimentos estão no Rank B!\nTodo mundo tem muita inveja de vocês.
 11 = Seus sentimentos estão no Rank A!\nVocês estão em sintonia emocional.
 12 = Seus sentimentos estão no Rank S!\nSem dúvida, uma dupla predestinada!
-13 = {0100:0000} guardou {0200:0002} {0109:0001}\nno Estojo de {FF00:0002}Medicamentos{FF00:0000}.
-14 = {0100:0000} guardou {0200:0002} {0109:0001}\nno Estojo de {FF00:0002}Medicamentos{FF00:0000}.
+13 = {0100:0000} guardou {0200:0002} {0109:0001}\nno Estojo de {FF00:0002}Remédios{FF00:0000}.
+14 = {0100:0000} guardou {0200:0002} {0109:0001}\nno Estojo de {FF00:0002}Remédios{FF00:0000}.
 15 = Que pena!\nA Mochila está cheia...

@@ -9,7 +9,7 @@
 8 = Info do Pokémon{FF00:0001}>{FF00:0000}Golpes
 9 = Info do Pokémon{FF00:0001}>{FF00:0000}Fitas
 10 = Mochila{FF00:0001}>{FF00:0000}Itens
-11 = Mochila{FF00:0001}>{FF00:0000}Medicamentos
+11 = Mochila{FF00:0001}>{FF00:0000}Remédios
 12 = Mochila{FF00:0001}>{FF00:0000}MTs e MOs
 13 = Mochila{FF00:0001}>{FF00:0000}Bagas
 14 = Mochila{FF00:0001}>{FF00:0000}Itens-chave
