@@ -21,10 +21,10 @@
 20 = Mom: O que será que o Cheren e a Bianca\nvão encontrar durante as viagens deles.{BE01}\nO que eles realmente querem da vida...{BE01}\nSe descobrirem isso sozinhos, acho que\nas jornadas deles vão acabar sendo{BE00}\ntudo o que eles podiam esperar!
 21 = Mom: {0100:0000}!\nQue bom te ver em casa!{BE01}\nPelo jeito você passou por muita coisa!\nDevia descansar um pouquinho!{BE01}
 22 = Mom: Nossa! Você e seu Pokémon\nestão pulando de energia!{BE01}\nIsso é só um conselhinho da sua mãe,\nmas...{BE01}\nQuando a energia de um Pokémon--quer\ndizer, os PS--acabam, corra a um{BE00}\nCentro Pokémon e recupere-os.{BE01}\nTambém é bom comprar Poções\nna Loja Pokémon para quando estiver{BE00}\naventurando longe da civilização.{BE01}\nPor favor, tome cuidado!\nTenha uma boa viagem!{BE00}\nVou torcer por você sempre!
-23 = “Mom": Que bom te ver em casa, {0100:0000}.{BE01}\nPelo visto você passou por muitas\ncoisas incríveis, não é mesmo?{BE01}
-24 = “Mom": Incrível, deveras.{BE01}\nEspantoso, absolutamente, conhecer esses\ndois Pokémon lendários!{BE01}
-25 = “Mom": Ah, ah, isso é...{BE01}
-26 = “Mom": Oh!\nAinda estou com meu disfarce! Perdão!{BE01}\nOu, antes, deixe-me apresentar-me.{BE01}
+23 = “Mãe”: Que bom te ver em casa, {0100:0000}.{BE01}\nPelo visto você passou por muitas\ncoisas incríveis, não é mesmo?{BE01}
+24 = “Mãe”: Incrível, deveras.{BE01}\nEspantoso, absolutamente, conhecer esses\ndois Pokémon lendários!{BE01}
+25 = “Mãe”: Ah, ah, isso é...{BE01}
+26 = “Mãe”: Oh!\nAinda estou com meu disfarce! Perdão!{BE01}\nOu, antes, deixe-me apresentar-me.{BE01}
 27 = Eu sou um agente de elite da\nPolícia Internacional que rodopia o globo.{BE01}\nMeu nome... Ah, não, só direi\nmeu codinome a vocês.{BE01}\nMeu codinome é Looker.\nÉ assim que me chamam!{BE01}
 28 = Looker: Nos bastidores desta região\nde Unova, uma organização chamada{BE00}\nEquipe Plasma conspira...{BE01}\nIsso eu ouvi, e por isso a esta região\ndevia eu vir, mas...{BE01}
 29 = Graças aos Líderes de Ginásio e a você,\nsim, o castelo da Equipe Plasma caiu.{BE01}\nE os membros seguiram cada um\nseu próprio caminho!{BE00}\nFoi o que ouvi, com toda certeza!{BE01}

@@ -1,4 +1,4 @@
-0 = Insira um cartucho de Pokémon\nDiamond, Pearl, Platinum, HeartGold\nou SoulSilver Version no outro\nsistema DS e ligue-o. Depois, selecione\n“Poké Transfer ID: {0204:0000}"\nem “DS Download Play."
+0 = Insira um cartucho de Pokémon\nDiamond, Pearl, Platinum, HeartGold\nou SoulSilver Version no outro\nsistema DS e ligue-o. Depois, selecione\n“Poké Transfer ID: {0204:0000}”\nem “DS Download Play.”
 1 = Enviando dados para\no outro sistema DS.
 2 = Selecione os Pokémon\nno outro sistema DS.
 3 = Ativando o Poké Transfer...
@@ -18,7 +18,7 @@
 17 = Pokémon White Version\nPrograma Relocator
 18 = SIM
 19 = NÃO
-20 = Insira um cartucho de Pokémon Diamond,\nPearl, Platinum, HeartGold ou\nSoulSilver Version no outro\nsistema DS e ligue-o.\n\nDepois, selecione\n“Relocator ID: {0204:0000}"\nem “DS Download Play."\n\nAperte o Botão B para cancelar.
+20 = Insira um cartucho de Pokémon Diamond,\nPearl, Platinum, HeartGold ou\nSoulSilver Version no outro\nsistema DS e ligue-o.\n\nDepois, selecione\n“Relocator ID: {0204:0000}”\nem “DS Download Play.”\n\nAperte o Botão B para cancelar.
 21 = Ativando o Relocator...\nAguarde.
 22 = Nº de Pokémon de distribuição especial: {0202:0000}\nDeseja transferir estes Pokémon{BE01}\npara Pokémon Black Version?
 23 = Nº de Pokémon de distribuição especial: {0202:0000}\nDeseja transferir estes Pokémon{BE01}\npara Pokémon White Version?

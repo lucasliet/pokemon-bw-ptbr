@@ -11,7 +11,7 @@
 10 = {BD02}A enquete ainda\n{BD02}não terminou.
 11 = {BD02}Analisando os resultados...
 12 = {BD02}- RELATÓRIO DA ENQUETE -
-13 = {BD03:000A}Perg. {0201:0000}: {0113:0001}\n{BD03:000A}{0204:0002} pes.\n{BD03:000A}{0204:0003}%
+13 = {BD03:000A}Nº {0201:0000}: {0113:0001}\n{BD03:000A}{0204:0002} pes.\n{BD03:000A}{0204:0003}%
 14 = {BD03:000A}Minha resposta é\n{BD03:000A}{0113:0000}
 15 = {BD03:000A}Total encontrado hoje\n{BD03:000A}{0203:0000} pes.
 16 = {BD03:0008}Modo de Exibição:\n{BD03:0008}Pessoas de hoje

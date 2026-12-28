@@ -55,7 +55,7 @@
 54 = 
 55 = {010D:0001} de base de\n{0102:0000} aumentou!
 56 = Isso não pode ser usado até que\numa nova Insígnia seja obtida.
-57 = É preciso remover o Mail antes\nde o Pokémon segurar um item.
+57 = É preciso remover a Carta antes\nde o Pokémon segurar um item.
 58 = {0102:0000} já está segurando\n{0109:0001}.{BE01}\nDeseja trocar os\ndois itens?
 59 = 
 60 = 
@@ -96,8 +96,8 @@
 95 = Só podem entrar três\nPokémon, no máximo.
 96 = Só podem entrar quatro\nPokémon, no máximo.
 97 = Só podem entrar cinco\nPokémon, no máximo.
-98 = A Mail foi transferida da\nCaixa de Correio.
-99 = Este Pokémon está segurando um item.\nNão pode segurar Mail.
+98 = A Carta foi transferida da\nCaixa de Correio.
+99 = Este Pokémon está segurando um item.\nNão pode segurar Carta.
 100 = Não dá para usar isso\nnesse Pokémon.
 101 = 
 102 = 

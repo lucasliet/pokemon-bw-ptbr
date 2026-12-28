@@ -33,7 +33,7 @@
 32 = Quer receber este Pass Power\nda Entree?
 33 = 
 34 = PASS POWER DISPONÍVEL
-35 = Recebeu “{011C:0000}"\nda Entree!{BE01}\nO “{011C:0000}" foi\nregistrado no C-Gear!
+35 = Recebeu “{011C:0000}”\nda Entree!{BE01}\nO “{011C:0000}” foi\nregistrado no C-Gear!
 36 = RECEBER PODER
 37 = Selecione o Pass Power que deseja\nreceber da Entree.
 38 = PASS POWER ATUAL

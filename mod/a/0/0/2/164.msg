@@ -48,7 +48,7 @@
 47 = De qual Líder de Ginásio você mais gosta?
 48 = De qual tipo de Pokémon você mais gosta?
 49 = Há quanto tempo você joga?
-50 = Pesquisa “Pokémon Black Version ou\nPokémon White Version"
+50 = Pesquisa “Pokémon Black Version ou\nPokémon White Version”
 51 = Pesquisa sobre “Gênero”
 52 = Pesquisa sobre “Batalhar ou trocar”
 53 = Pesquisa sobre “Onde morar”

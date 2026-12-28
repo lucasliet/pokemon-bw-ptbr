@@ -814,7 +814,7 @@
 813 = Plasmaaaa!\nIsso é um pesadelo!
 814 = Ei, ei, ora essa!\nNão acredito que perdi para um pirralho!
 815 = O melhor é usar o que você aprendeu\npara dominar de vez!{BE01}
-816 = O que dá para aprender perdendo?\nAcho que tem um “Eureka!" aqui pra mim.
+816 = O que dá para aprender perdendo?\nAcho que tem um “Eureka!” aqui pra mim.
 817 = Estou dominando essa lição em três\ndimensões, vivendo tudo na prática!
 818 = Ora, chega!\nVocê é só um pirralho se achando!
 819 = Nossas regras e as suas regras\nsão diferentes!
@@ -1125,7 +1125,7 @@
 1124 = Ami: Tomamos um vareio.{BE01}\nEira: Vou pra casa.
 1125 = O estilo da Elesa\ntambém é bem descolado.
 1126 = Uma batalha de um contra dois\né descolada demais!
-1127 = Ei, o que quer dizer “long ball”?{BE01}
+1127 = Ei, o que quer dizer “bola longa”?{BE01}
 1128 = 
 1129 = Pelo que ouvi,\nquer dizer home run.{BE01}\n“Homer” também\nsignifica home run!
 1130 = Nós batalhamos em dupla,\nentão você precisa de dois Pokémon!
@@ -1238,7 +1238,7 @@
 1237 = Brycen, Cheren...\nFicam andando por aí, irritantes.{BE01}
 1238 = Eu não entendo...\nEu não entendo vocês...
 1239 = Por que você e os Líderes de Ginásio\nestão contra nós?{BE00}\nEu simplesmente não consigo entender.
-1240 = Tenho certeza de que você também pensou\n“Eu sou forte" e “Eu posso vencer"{BE00}\ne veio até aqui.{BE01}
+1240 = Tenho certeza de que você também pensou\n“Eu sou forte” e “Eu posso vencer”{BE00}\ne veio até aqui.{BE01}
 1241 = Hã...\nVocê pensou certo!
 1242 = Se o rei da Equipe Plasma governar o\nmundo, os Treinadores desaparecerão, e{BE00}\nas disputas acabarão!
 1243 = Existimos para servir ao nosso senhor N!{BE01}
@@ -1653,7 +1653,7 @@
 1652 = Vamos continuar andando!\nEnquanto a estrada continuar...{BE00}\nEnquanto eu estiver com meu Pokémon!
 1653 = Você é a 99ª pessoa\nque cumprimento assim.{BE01}\nVamos batalhar com Pokémon!{BE01}
 1654 = Obrigado! Agora você e eu somos amigos.\nCerto?
-1655 = Se pudéssemos cumprimentar todos\ncom “Vamos batalhar com Pokémon!"{BE00}\nseria maravilhoso!
+1655 = Se pudéssemos cumprimentar todos\ncom “Vamos batalhar com Pokémon!”{BE00}\nseria maravilhoso!
 1656 = Meus movimentos não têm força!
 1657 = Eu saí do ritmo!\nPreciso retomar minhas aulas!
 1658 = Meu jogo de pés não estava tão afiado.

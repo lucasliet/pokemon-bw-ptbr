@@ -51,5 +51,5 @@
 64 = É um prêmio por completar\na Pokédex de Unova!{BE01}
 65 = É um prêmio por completar\na Pokédex no Modo Nacional!{BE01}
 66 = Troféu de quem venceu o Mestre Individual\nno Metrô de Batalha!
-67 = É troféu de quem venceu o Mestre Duplo\nno Metrô de Batalha!
+67 = É um troféu de quem venceu o Mestre Duplo\nno Metrô de Batalha!
 68 = Troféu de quem venceu o Mestre Múltiplo\nno Metrô de Batalha!

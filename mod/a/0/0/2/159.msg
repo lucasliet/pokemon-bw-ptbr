@@ -104,12 +104,12 @@
 103 = Cancelar a troca?
 104 = Aguardando o outro jogador terminar...
 105 = Ovo
-106 = O Mail que o Pokémon estava segurando\nfoi enviado ao seu PC.
+106 = A Carta que o Pokémon estava segurando\nfoi enviado ao seu PC.
 107 = 
 108 = 
 109 = 
 110 = 
-111 = O outro Treinador não pode\nreceber Mail. A troca será cancelada.
+111 = O outro Treinador não pode\nreceber Carta. A troca será cancelada.
 112 = 
 113 = Escolha o Pokémon que quer oferecer.\nVocê pode selecionar até três Pokémon.
 114 = {BD03:0000}Selecionando...

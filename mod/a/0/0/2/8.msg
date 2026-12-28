@@ -9,7 +9,7 @@
 8 = Você não tem Pass Orbs suficientes\npara usar este Pass Power.\n{0202:0002} necessários/{0202:0003} em posse
 9 = Usando {0111:0001}.\nSegundos restantes: {0201:0005}.
 10 = Usando {0111:0001}.\nTempo restante: {0202:0004} min., {0201:0005} seg.
-11 = Disse: “{011C:0000}!"
+11 = Disse: “{011C:0000}!”
 12 = VER
 13 = SIM
 14 = NÃO
@@ -64,5 +64,5 @@
 63 = {0100:0000} entrou\nno Poké Transfer.
 64 = {0102:0002}, de {0100:0000},\nestá participando\ndo Musical.
 65 = {0100:0000} usou\no {0111:0001} que recebeu!
-66 = {0100:0000} disse:\n“{011C:0001}."
+66 = {0100:0000} disse:\n“{011C:0001}.”
 67 = mensagem de teste

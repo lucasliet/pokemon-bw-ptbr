@@ -18,7 +18,7 @@
 17 = Encontramos alguém para trocar!
 18 = BUSCAR
 19 = Selecione com quem você\ndeseja trocar.
-20 = Pressione “BUSCAR" quando escolher\nas condições de troca desejadas.
+20 = Pressione “BUSCAR” quando escolher\nas condições de troca desejadas.
 21 = 
 22 = 
 23 = PROCURO

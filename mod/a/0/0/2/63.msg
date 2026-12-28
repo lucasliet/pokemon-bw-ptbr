@@ -1,8 +1,8 @@
 0 = MENU PRINCIPAL
 1 = SOBRE O CENTRO POKÉMON
 2 = SOBRE O C-GEAR
-3 = SOBRE “MENU"
-4 = SOBRE “BATALHA"
+3 = SOBRE “MENU”
+4 = SOBRE “BATALHA”
 5 = SOBRE O POKÉMON
 6 = OUTROS TÓPICOS
 7 = CONTINUAR
@@ -43,7 +43,7 @@
 42 = POKÉDEX
 43 = DICAS PARA CAPTURAR POKÉMON
 44 = TIPOS E VANTAGENS DE TIPO
-45 = “FÍSICO," “ESPECIAL," E “STATUS"
+45 = “FÍSICO,” “ESPECIAL,” E “STATUS”
 46 = DESMAIADO
 47 = VENENO
 48 = PARALISIA
@@ -114,7 +114,7 @@
 113 = Toque no ícone de balão de fala para enviar\nmensagens a outro jogador com o C-Gear\nligado.\n\nNunca envie mensagens ofensivas ou que\ncontenham informações pessoais, como nomes\ne números de telefone.
 114 = Toque no ícone de sorriso para enviar\numa mensagem de agradecimento.\n\nToque no ícone e escolha a quem agradecer.
 115 = Uma Pesquisa de Passantes pode mostrar,\npor exemplo, quantas pessoas ao seu redor\ngostam de certos hobbies.
-116 = Você pode aceitar pedidos de Passerby Survey\nna Passerby Analytics HQ, em Castelia City.
+116 = Aceite pedidos de Pesquisa de Passantes\nna Sede de Análise, em Castelia City.
 117 = Quando o líder pedir uma pesquisa,\ntoque no ícone de gráfico de pizza\nno canto inferior esquerdo do C-Gear\npara escolher qual fazer.\n\nA pesquisa em andamento ficará marcada\nna sua lista.
 118 = Depois de escolher qual pesquisa fazer,\nbasta ligar o seu C-Gear.\n\nA pesquisa acontecerá automaticamente\nquando pessoas passarem por você.\n\nA pesquisa continuará mesmo com o seu\nDS fechado ou enquanto você estiver\njogando.
 119 = Antes de informar o líder em Castelia City,\nconfira os resultados em “CONFERIR\nRESULTADOS DA PESQUISA” no seu C-Gear.\n\nQuando vir que a pesquisa terminou,\nvá à Sede da Análise de Passantes\nem Castelia City para falar com o líder.
@@ -126,7 +126,7 @@
 125 = Perto de pontos de acesso sem fio,\nse as configurações da Nintendo Wi-Fi\nConnection não estiverem completas,\no fundo de “ONLINE” ficará vermelho.
 126 = Os dados salvos enviados pelo Game Sync\nvão para o Pokémon Dream World.\n\nO Pokémon Dream World fica no site oficial\ndo Pokémon Global Link.
 127 = Para jogar no Pokémon Dream World,\nvocê precisa configurar o seguinte:\n\n-Configurações da Conexão Nintendo Wi-Fi\n-Configurações do Game Sync\n-Registro de usuário pelo seu computador\n  no site oficial do\n  Pokémon Global Link.
-128 = Você pode ir ao centro da região de Unova,\nchamado Entralink, tocando na moldura\namarela com “WIRELESS"\nno seu C-Gear.\n\nNo centro do seu Entralink há uma árvore\nchamada Entree.
+128 = Você pode ir ao centro da região de Unova,\nchamado Entralink, tocando na moldura\namarela com “WIRELESS”\nno seu C-Gear.\n\nNo centro do seu Entralink há uma árvore\nchamada Entree.
 129 = O Entralink cria pontes para visitar o\nmundo de outras pessoas perto de você\nque estejam com o C-Gear ligado.\n\n*Observe que você não pode entrar no seu\n Entralink se outra pessoa estiver nele.
 130 = Aguarde na ponte esquerda ou direita\ndo Entralink para criar uma ponte\ncom o outro Treinador.\n\nSó é possível criar uma ponte quando\no outro Treinador estiver em uma das oito\ncidades ou rotas ao redor do Entralink.\nEle não pode estar dentro de um prédio.
 131 = Quando a ponte do Entralink for criada,\na Tela de Toque mostrará\nquem é o outro Treinador.\n\nVocê pode entrar pela ponte\nno mundo do outro Treinador.\n\nO outro mundo parecerá acinzentado,\ne sua aparência também mudará.
@@ -172,8 +172,8 @@
 171 = Depois que você receber o Running Shoes,\npressione o Botão B para correr.
 172 = O Dowsing MCHN indica itens escondidos\nna Tela de Toque.\n\nSiga as direções para achá-los. Ao ficar\nsobre um item escondido, ele pisca.\n\nNão dá para pegar um item sob seus pés.\nAfaste-se, vire-se para o item\ne aperte o Botão A.
 173 = Este item permite falar com seus amigos\npela Comunicação Sem Fio do DS\nou pela Nintendo Wi-Fi Connection.\n\nCom Nintendo DSi ou DSi XL,\nvocês podem usar a câmera para se ver\nenquanto conversam.\nAmbos devem registrar Códigos de Amigo\nantes de conversar pelo Xtransceiver.
-174 = ■ Usando a Comunicação Sem Fio do DS\nToque em “WIRELESS” no C-Gear\npara selecionar o Xtransceiver.\nOs nomes e números de ID dos Treinadores\ncom quem trocou Códigos de Amigo\naparecerão na Tela de Toque.\nSelecione quem quer chamar e ligue.\n\nVocê pode chamar três pessoas de uma vez.
-175 = O botão “WIRELESS” do seu C-Gear vai\npiscar, e o C-Gear vai tocar.\n\nO Xtransceiver mostrará o nome do seu amigo.\nToque nele para atender a ligação.\n\nVocê não poderá atender se tocar\nno Xtransceiver.
+174 = ■ Usando a Comunicação Sem Fio do DS\nToque em “SEM FIO” no C-Gear\npara selecionar o Xtransceiver.\nOs nomes e números de ID dos Treinadores\ncom quem trocou Códigos de Amigo\naparecerão na Tela de Toque.\nSelecione quem quer chamar e ligue.\n\nVocê pode chamar três pessoas de uma vez.
+175 = O botão “SEM FIO” do seu C-Gear vai\npiscar, e o C-Gear vai tocar.\n\nO Xtransceiver mostrará o nome do seu amigo.\nToque nele para atender a ligação.\n\nVocê não poderá atender se tocar\nno Xtransceiver.
 176 = ■ Usando o Clube Wi-Fi\nNo Clube Wi-Fi, fale com um Treinador.
 177 = ■ Como usar o Xtransceiver\nUse a Tela de Toque. Toque no botão\nno meio enquanto você fala nele.\n\nUse o medidor à sua esquerda para mudar\no tom da sua voz.
 178 = Com o Nintendo DSi e o Nintendo DSi XL,\nvocê verá o rosto do outro jogador na tela\nde cima. Você pode cobri-lo com rabiscos\nusando o botão no canto superior direito.\nVocê também pode congelar a imagem usando\no botão no canto inferior direito.\n\n“SOUND ONLY” será exibido\nse o sistema DS não tiver uma câmera.

@@ -18,10 +18,10 @@
 17 = O Musical será\ncancelado.
 18 = O Metrô de Batalha será\ncancelado.
 19 = 
-20 = Não há membros.\nA Batalha em Grupo será cancelada.
+20 = Não há membros.\nA Batalha Múltipla será cancelada.
 21 = Aguarde.\nBotão B: Cancelar
 22 = 
-23 = Parece haver um problema.\nA Batalha em Grupo será cancelada.{BE02:003C}
+23 = Parece haver um problema.\nA Batalha Múltipla será cancelada.{BE02:003C}
 24 = Parece haver um problema.\nO Musical será cancelado.{BE02:003C}
 25 = Parece haver um problema.\nO Metrô de Batalha será cancelado.{BE02:003C}
 26 = {0201:0000}:
@@ -31,7 +31,7 @@
 30 = Os membros estão reunidos.\nPor favor, entre na sala.
 31 = {0100:0000} recusou...{BE02:003C}
 32 = Aguardando resposta de {0100:0000}...\nBotão B: Cancelar
-33 = {0100:0000} respondeu: “OK."
+33 = {0100:0000} respondeu: “OK.”
 34 = Aguarde.\nBotão B: Cancelar
 35 = Quer sair do grupo?
 36 = Parece haver um problema...{BE02:003C}

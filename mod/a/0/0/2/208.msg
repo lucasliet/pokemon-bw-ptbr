@@ -36,7 +36,7 @@
 35 = As Caixas estão cheias.\nNão dá para receber Pokémon!{BE01}
 36 = Encontramos alguém para trocar!
 37 = 
-38 = Toque em “SELECT” para definir a troca.
+38 = Toque “SELECIONAR” p/ definir a troca.
 39 = Altere suas condições.
 40 = Aguarde um pouco.
 41 = Sua equipe está cheia. Não pode receber\num Pokémon segurando uma Carta.{BE01}
