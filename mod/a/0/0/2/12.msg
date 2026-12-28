@@ -10,4 +10,4 @@
 9 = Reprodução pausada...\nAguarde um momento.
 10 = Dados corrompidos.\nReprodução cancelada.
 11 = Pulando o vídeo...\nAguarde um momento.
-12 = Reprodução interrompida...\nAguarde um momento.
+12 = A reprodução foi interrompida...\nAguarde um momento.
