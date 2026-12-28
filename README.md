@@ -1,5 +1,9 @@
 # Pokémon Black and White PT-BR
 
+> **Superseded.** For Pokémon Black, use [lucasliet/versao-preta](https://github.com/lucasliet/versao-preta): the
+> translation by Elite dos Quatro Traduções, with this mod's translation of eidos's own interface. This repository is kept
+> as the source of those interface words and is no longer updated.
+
 **Unofficial.** Pokémon Black and Pokémon White in Brazilian Portuguese, as a mod for
 [eidos](https://github.com/Project-Holon/eidos).
 
