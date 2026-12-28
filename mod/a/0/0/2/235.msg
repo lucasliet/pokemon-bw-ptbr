@@ -587,7 +587,7 @@
 587 = Vivem em copas de árvores e planam\ncom o lado interno da membrana\nde capa, emitindo eletricidade.
 588 = Quando ameaçados, cosprem\num líquido ácido para afastar\natacantes. Seu alvo é Shelmet.
 589 = Estes Pokémon evoluem ao vestir\na concha de um Shelmet. Sua armadura\nde aço protege o corpo inteiro.
-590 = Por algum motivo, parece uma\nPoké Ball. Libera esporos venenosos\npara afastar quem quer capturá-lo.
+590 = Por algum motivo, parece uma\nPoké Bola. Libera esporos venenosos\npara afastar quem quer capturá-lo.
 591 = Exibem seus chapéus de Poké Bola\npara atrair presas, mas pouquíssimos\nPokémon caem nesse truque.
 592 = Paralisam presas com veneno\ne as arrastam para suas tocas,\na 8 km sob a superfície.
 593 = Impulsionam-se expelindo a água\ndo mar absorvida pelo corpo.\nSua comida favorita é energia vital.

@@ -2,7 +2,7 @@
 1 = Então!{BE01}\nVou te dar algo para ajudar.\nEsta MO é para você!{BE01}
 5 = Existem golpes que um Pokémon pode\nusar mesmo fora de batalha!{BE01}\nCom esta MO, você pode ensinar\no golpe Cortar ao seu Pokémon.{BE00}\nCom ele, dá para cortar árvores pequenas.{BE01}\nE você pode usar a MO quantas\nvezes quiser, assim como uma MT.{BE00}\nNão é ótimo?{BE01}\nMas é difícil fazer um Pokémon esquecer\num golpe de MO depois de aprendê-lo.{BE01}
 6 = E eu também queria te pedir um favor!{BE01}\nHá um lugar chamado Jardim dos Sonhos nos\narredores da Cidade de Striaton.{BE01}\nEu queria um pouco da Névoa dos Sonhos\nque um Pokémon de lá chamado Munna{BE00}\nlibera.{BE01}\nCom ela, poderei usar a {FF00:0002}Sincronia de Jogo\n{FF00:0000}para coletar arquivos salvos de vários{BE00}\nTreinadores!
-7 = Fennel: A Juniper pediu para\nvocê completar a Pokédex?{BE01}\nÉ um desafio manter a Pokédex\nsempre atualizada, não é?{BE01}\nOpa! Me distraí! Traga um pouco da\nDream Mist que o Munna libera{BE00}\nno Dreamyard!
+7 = Fennel: A Juniper pediu para\nvocê completar a Pokédex?{BE01}\nÉ um desafio manter a Pokédex\nsempre atualizada, não é?{BE01}\nOpa! Me distraí! Traga um pouco da\nNévoa dos Sonhos que o Munna libera{BE00}\nno Jardim dos Sonhos!
 8 = Fennel: Tcharam!{BE01}\nGraças a você, consegui um pouco\nde Névoa dos Sonhos e agora posso coletar{BE00}\narquivos salvos de vários Treinadores!{BE00}\nMuito obrigada!{BE01}\nComo forma de agradecimento,\nvou te dar este C-Gear para usar!{BE01}\nO C-Gear é um aparelho relacionado\na comunicações, como{BE00}\na Conexão Infravermelha ou{BE00}\na Conexão Nintendo Wi-Fi.{BE01}
 9 = {0100:0000} obteve o {FF00:0002}C-Gear{FF00:0000}!
 10 = Ligar o C-Gear e estabelecer\na comunicação?
@@ -23,13 +23,13 @@
 27 = Amanita: Deixa eu te explicar rapidinho!{BE01}\nSe você costuma usar um Pokémon em\nsuas batalhas, pode registrá-lo na{BE00}\nCaixa de Batalha!
 28 = Amanita: Por favor, use a Caixa de Batalha.{BE01}\nVocê também pode registrar Pokémon\nno PC ali!
 29 = Amanita: Ah, Treinador! Muito obrigada\npor ajudar a Fennel!{BE01}\nIsto é um presente meu. Pode pegar.\nNão precisa ficar sem graça.{BE01}
-30 = Você pode registrar seus amigos no\nPal Pad.{BE01}\nDepois de registrá-los, você pode se\nconectar com esses amigos pela Nintendo{BE00}\nWi-Fi Connection e fazer várias coisas!{BE01}\nDá para trocar Pokémon, desafiar\nseus amigos para batalhas e muito mais.{BE01}\nDeixa eu te explicar rapidinho como\nregistrar seus amigos.{BE01}\nVocê pode inserir o código do seu amigo\ndiretamente usando o Pal Pad...{BE01}\nOu usar a Conexão IR\ndo C-Gear.{BE01}\nAssim, você registra seu amigo!{BE01}
+30 = Você pode registrar seus amigos no\nCaderno de Amigos.{BE01}\nDepois de registrá-los, você pode se\nconectar com esses amigos pela Nintendo{BE00}\nWi-Fi Connection e fazer várias coisas!{BE01}\nDá para trocar Pokémon, desafiar\nseus amigos para batalhas e muito mais.{BE01}\nDeixa eu te explicar rapidinho como\nregistrar seus amigos.{BE01}\nVocê pode inserir o código do seu amigo\ndiretamente usando o Caderno de Amigos...{BE01}\nOu usar a Conexão IR\ndo C-Gear.{BE01}\nAssim, você registra seu amigo!{BE01}
 31 = Amanita: Quer me perguntar\nalguma coisa?
 32 = Na Caixa de Batalha, você pode registrar\naté seis Pokémon que usa com frequência{BE00}\nem batalhas.{BE01}\nAo batalhar pela Conexão\nInfravermelha, você pode escolher lutar{BE00}\ncom os Pokémon da sua equipe ou com{BE00}\nos Pokémon da Caixa de Batalha!
-33 = Para registrar seu amigo\nno Pal Pad...{BE01}\nVocê pode inserir o código dele\ndiretamente usando o Pal Pad...{BE01}\nOu usar a Conexão IR\ndo C-Gear.{BE01}\nAssim, você registra seu amigo!
+33 = Para registrar seu amigo\nno Caderno de Amigos...{BE01}\nVocê pode inserir o código dele\ndiretamente usando o Caderno de Amigos...{BE01}\nOu usar a Conexão IR\ndo C-Gear.{BE01}\nAssim, você registra seu amigo!
 34 = Capture muitos Pokémon\ne use bastante as Caixas!
 35 = Caixa de Batalha
-36 = Pal Pad
+36 = Caderno de Amigos
 37 = Cancelar
 38 = Treinador! Você usa o PC de um\nCentro Pokémon?{BE01}\nSou eu quem administra o\nsistema de Caixas.{BE01}\nConhece a Caixa de Batalha?
 39 = Ajuda do C-Gear{BE01}\nSe tiver dificuldade para usá-lo, toque no\nícone “?” da tela!

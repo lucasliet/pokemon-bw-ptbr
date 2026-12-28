@@ -180,7 +180,7 @@
 179 = Ataque total que fica mais poderoso\nquanto menos PS o usuário tiver.
 180 = O usuário lança sua maldição sobre o\núltimo golpe usado pelo alvo, removendo\n4 PP dele.
 181 = O usuário ataca com uma rajada gelada\nde neve em pó.\nTambém pode congelar os alvos.
-182 = Permite que o usuário se esquive de todos\nos ataques. A chance de falhar aumenta\nse for usado em sequência.
+182 = Permite que o usuário desvie de todos\nos ataques. A chance de falhar aumenta\nse for usado em sequência.
 183 = O usuário dá um soco em velocidade\ncegante. Com certeza, ataca primeiro.
 184 = Assusta o alvo com uma careta terrível\npara reduzir muito sua Velocidade.
 185 = Aproxima-se do alvo de modo inofensivo\ne desfere um golpe traiçoeiro.\nAcerta sempre.
@@ -314,7 +314,7 @@
 313 = O usuário finge chorar para desconcertar\no alvo, reduzindo muito a sua\nDef. Esp.
 314 = O usuário lança um vento cortante\npara golpear a equipe adversária.\nAcertos críticos ocorrem mais facilmente.
 315 = O usuário ataca o alvo com toda a força.\nO recuo do golpe reduz muito o Atq. Esp.\ndo usuário.
-316 = Permite atingir alvos do tipo Fantasma\ncom golpes Normal e Lutador. Também\npermite atingir alvos esquivos.
+316 = Permite atingir alvos do tipo Fantasma\ncom golpes Normal e Lutador. Também\npermite atingir alvos em evasão.
 317 = Pedregulhos são arremessados no alvo.\nTambém reduz a Velocidade do alvo,\nimpedindo seu movimento.
 318 = O alvo é atacado com escamas em pó\nsopradas pelo vento.\nPode elevar todos os status do usuário.
 319 = Um som horrível, como metal sendo\nraspado, reduz muito a Def. Esp.\ndo alvo.

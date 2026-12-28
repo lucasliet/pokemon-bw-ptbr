@@ -62,7 +62,7 @@
 61 = Usou uma MO.
 62 = Continha\n{0107:0000}.{BE01}\nEnsinar {0107:0000}\na um Pokémon?
 63 = {0100:0000} usou\n{0109:0001}.
-64 = Como o efeito do Repel ainda dura,\nnão pode usar isso agora.
+64 = Como o efeito do Repelente ainda dura,\nnão pode usar isso agora.
 65 = 
 66 = 
 67 = 

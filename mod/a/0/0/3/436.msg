@@ -24,9 +24,9 @@
 24 = Cheren: Calma aí. Você fala rápido demais.{BE01}\nE que história é essa de Pokémon...falar?\nQue coisa estranha de dizer.{BE01}
 25 = ???: {BE09:0001}Sim, eles estão falando.{BE01}\nAh. Então,\nvocês dois também não conseguem ouvir...{BE00}\nQue triste.{BE01}\nMeu nome é N.{BE09:0001}{BE01}
 26 = Cheren: Meu nome é Cheren,\ne este é {0100:0000}.{BE01}\nFomos convidados a completar a Pokédex,\ne acabamos de partir em nossa jornada.{BE01}\nMeu objetivo principal, porém,\né me tornar o Campeão.{BE01}
-27 = N: {BE09:0001}A Pokédex, hein?{BE01}\nOu seja, vocês vão prender muitos e muitos\nPokémon em Poké Balls para isso.{BE01}\nEu também sou Treinador,\nmas não consigo deixar de me perguntar...{BE01}\nOs Pokémon são realmente felizes assim?{BE09:0000}{BE01}
+27 = N: {BE09:0001}A Pokédex, hein?{BE01}\nOu seja, vocês vão prender muitos e muitos\nPokémon em Poké Bolas para isso.{BE01}\nEu também sou Treinador,\nmas não consigo deixar de me perguntar...{BE01}\nOs Pokémon são realmente felizes assim?{BE09:0000}{BE01}
 28 = {BE09:0001}Bem, {0100:0000}, será que é? Deixe eu\nouvir a voz do seu Pokémon de novo!{BE09:0000}{BE01}
-29 = N: {BE09:0001}Enquanto os Pokémon estiverem presos\nem Poké Balls...{BE01}\nNunca serão\nseres perfeitos.{BE01}\nPreciso mudar o mundo para\nos Pokémon, porque eles são meus amigos.{BE09:0000}{BE01}
+29 = N: {BE09:0001}Enquanto os Pokémon estiverem presos\nem Poké Bolas...{BE01}\nNunca serão\nseres perfeitos.{BE01}\nPreciso mudar o mundo para\nos Pokémon, porque eles são meus amigos.{BE09:0000}{BE01}
 30 = Cheren: Hum... Que cara estranho.{BE01}\nMas não vou me preocupar com isso.{BE01}\nTreinadores e Pokémon se ajudam\nmutuamente!{BE01}\nEscute, vou seguir em frente.{BE01}\nQuero batalhar com o Líder de Ginásio\nna próxima cidade, a Cidade de Striaton.{BE01}\nBusque enfrentar um Líder de Ginásio\ndepois do outro. A melhor forma de um{BE00}\nTreinador se tornar mais forte é desafiar{BE00}\nos Líderes de Ginásio de cada região.{BE01}
 31 = O que é isso?{BE01}\nVocê e seus Pokémon\nde alguma forma se parecem!
 32 = Deixe-me compartilhar\na minha experiência.{BE01}\nEstá me ouvindo? O número de Pokémon\nque você pode levar consigo é seis!

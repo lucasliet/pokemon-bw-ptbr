@@ -21,7 +21,7 @@
 20 = Consegui um item muito bom!\nNão acha ótimo? Não acha?
 21 = Este é um pouco diferente.\nNão acha também? Não acha?
 22 = Se mudar de ideia um dia,\nvocê me vende o item raro? Vende?
-23 = Na verdade, é...\nÉ um tesouro raro, a Relic Crown!{BE01}\nMe disseram que ela estava no ponto\nmais profundo das Abyssal Ruins!{BE01}\nEu entendo que você queira guardá-la\ncomo tesouro, mas vai vender{BE00}\npara mim por ${0207:0001}? Vende?
+23 = Na verdade, é...\nÉ um tesouro raro, a Relic Crown!{BE01}\nMe disseram que ela estava no ponto\nmais profundo das Ruínas Abissais!{BE01}\nEu entendo que você queira guardá-la\ncomo tesouro, mas vai vender{BE00}\npara mim por ${0207:0001}? Vende?
 24 = Há algo que este bilionário\nquer pôr as mãos, mesmo que{BE00}\nisso custe uma fortuna.{BE01}\nVocê tem um item tão raro assim?\nTem?{BE01}\nGrrr! Você não tem um item raro,\nnão é?
 25 = Ei, olha só.\nTenho uma proposta boa pra você!{BE01}\nSabe como os Pokémon gostam de se\nesconder atrás de pedras ou rochas, né?{BE01}\nÀs vezes eles também escondem coisas.{BE01}\nSe você achar algo legal atrás\nde uma pedra, traga para mim.{BE01}\nVou te pagar bem por isso.{BE01}
 26 = E aí?\nAchou algo legal pra mim?{BE01}

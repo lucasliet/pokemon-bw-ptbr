@@ -53,7 +53,7 @@
 52 = Esconda 1 {0109:0000} em frente à\nfonte na Cidade de Undella!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
 53 = Esconda 1 {0109:0000} em frente a\nonde o Músico estava na Rota 5!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
 54 = Esconda 1 {0109:0000} no meio\nda ponte ao norte na Rota 6!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
-55 = Esconda 1 {0109:0000} em frente à\nCelestial Tower na Rota 7!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
+55 = Esconda 1 {0109:0000} em frente à\nTorre Celestial na Rota 7!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
 56 = Esconda 1 {0109:0000} em frente à\nplaca na Rota 8!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
 57 = Esconda 1 {0109:0000} em frente à\nlixeira na Rota 9!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
 58 = Esconda 1 {0109:0000} em frente ao\ntrailer na Rota 11!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
@@ -71,7 +71,7 @@
 70 = Esconda 1 {0109:0000} em frente à\nfonte na Cidade de Undella!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
 71 = Esconda 1 {0109:0000} em frente a\nonde o Músico estava na Rota 5!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
 72 = Esconda 1 {0109:0000} no meio\nda ponte ao norte na Rota 6!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
-73 = Esconda 1 {0109:0000} em frente à\nCelestial Tower na Rota 7!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
+73 = Esconda 1 {0109:0000} em frente à\nTorre Celestial na Rota 7!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
 74 = Esconda 1 {0109:0000} em frente à\nplaca na Rota 8!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
 75 = Esconda 1 {0109:0000} em frente à\nlixeira na Rota 9!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 
 76 = Esconda 1 {0109:0000} em frente ao\ntrailer na Rota 11!\n(A missão reinicia se falarem com você!)\n\n\nTempo limite: {0202:0002} segundos\n\nPrêmio em Orbes de Passe: {0201:0003} 

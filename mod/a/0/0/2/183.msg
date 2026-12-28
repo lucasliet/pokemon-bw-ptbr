@@ -6,7 +6,7 @@
 5 = O Pokémon não pode ser\nderrotado com um só golpe.
 6 = Impede o uso de\ngolpes autodestrutivos.
 7 = O Pokémon é protegido\ncontra paralisia.
-8 = Aumenta a esquiva em\ntempestades de areia.
+8 = Aumenta a evasão em\ntempestades de areia.
 9 = O contato com o Pokémon\npode causar paralisia.
 10 = Recupera PS ao receber um\ngolpe Elétrico.
 11 = Recupera PS ao ser\natingido por golpe de Água.
@@ -108,7 +108,7 @@
 107 = Detecta golpes perigosos\ndo inimigo.
 108 = Descobre quais golpes\no inimigo conhece.
 109 = Ignora qualquer alteração\nnos atributos do Pokémon.
-110 = Aumenta a força de golpes\n"não muito eficazes".
+110 = Aumenta a força de golpes\n“não muito eficazes”.
 111 = Reduz o dano de golpes\nsupereficazes.
 112 = Reduz Ataque e Velocidade\nà metade por um tempo.
 113 = Permite que golpes acertem\nPokémon do tipo Fantasma.

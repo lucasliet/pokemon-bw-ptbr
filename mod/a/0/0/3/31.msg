@@ -1,5 +1,5 @@
 0 = Boas-vindas ao Café Warehouse,\num café estiloso numa área rural!
-1 = Boas-vindas ao Café Warehouse,\num café estiloso numa área rural!{BE01}\nTemos promoção toda quarta-feira!\nAqui, experimente uma Soda Pop!{BE01}\nAproveite o sabor da nossa especialidade!{BE01}
+1 = Boas-vindas ao Café Warehouse,\num café estiloso numa área rural!{BE01}\nTemos promoção toda quarta-feira!\nAqui, experimente uma Refrigerante!{BE01}\nAproveite o sabor da nossa especialidade!{BE01}
 2 = Aproveite o sabor da nossa especialidade!
 3 = Este café tem promoção toda quarta-feira!
 4 = Por mim, não faz diferença se o café\nfica numa área rural{BE00}\nque ninguém conhece.

@@ -422,9 +422,9 @@
 421 = O {0102:0000} selvagem mostrou o Cartão\nVermelho para o {0102:0001} selvagem!
 422 = O {0102:0000} inimigo mostrou o Cartão Vermelho\npara {0102:0001}!
 423 = O {0102:0000} inimigo mostrou o Cartão Vermelho\npara o {0102:0001} inimigo!
-424 = {0102:0000} sofreu dano\npor causa do Rocky Helmet!
-425 = O {0102:0000} selvagem sofreu dano\npor causa do Rocky Helmet!
-426 = O {0102:0000} inimigo sofreu dano\npor causa do Rocky Helmet!
+424 = {0102:0000} sofreu dano\npor causa do Capacete Rochoso!
+425 = O {0102:0000} selvagem sofreu dano\npor causa do Capacete Rochoso!
+426 = O {0102:0000} inimigo sofreu dano\npor causa do Capacete Rochoso!
 427 = O poder dos golpes de tipo Fogo\nde {0102:0000} aumentou!
 428 = O poder dos golpes de tipo Fogo\ndo {0102:0000} selvagem aumentou!
 429 = O poder dos golpes de tipo Fogo\ndo {0102:0000} inimigo aumentou!

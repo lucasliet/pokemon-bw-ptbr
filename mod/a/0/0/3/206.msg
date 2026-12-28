@@ -8,5 +8,5 @@
 7 = Alder: Se usar o golpe Surfar, você\npode atravessar a água.{BE01}\nNos veremos de novo, jovens Treinadores.{BE01}\nNão se esqueçam das necessidades\ndos Pokémon ao seu lado!{BE01}
 8 = Cheren: O que faço com meu poder...{BE01}\nAinda não sei a resposta. Primeiro, quero\nme tornar um Treinador forte para que{BE00}\ntodos reconheçam esse poder!{BE01}
 9 = {0100:0000}...\nDa próxima vez, eu vou vencer!{BE01}
-10 = Você é {0100:0000}, não é?{BE01}\nSurpreso que eu saiba?\nO Clay me contou.{BE01}\nOpa! Para entrar na Twist Mountain,\nvocê precisa de uma Insígnia de Ginásio{BE00}\ndo Ginásio de Mistralton!{BE01}\nOs Pokémon selvagens aqui são mais\nfortes. Você precisa estar pronto!
-11 = Twist Mountain adiante.\nCuidado com os Pokémon selvagens.
+10 = Você é {0100:0000}, não é?{BE01}\nSurpreso que eu saiba?\nO Clay me contou.{BE01}\nOpa! Para entrar na Montanha Trançada,\nvocê precisa de uma Insígnia de Ginásio{BE00}\ndo Ginásio de Mistralton!{BE01}\nOs Pokémon selvagens aqui são mais\nfortes. Você precisa estar pronto!
+11 = Montanha Trançada adiante.\nCuidado com os Pokémon selvagens.

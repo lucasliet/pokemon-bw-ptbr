@@ -18,7 +18,7 @@
 17 = {0102:0000} lembrou o golpe\n{0107:0001}.{BE05:0004}{BE05:0005}{BE07}{BE01}
 18 = Desistir de fazer o Pokémon\nlembrar {0107:0001}?
 19 = {0102:0000} não lembrou\no golpe {0107:0001}.{BE01}
-20 = {0100:0000} entregou uma\nHeart Scale em troca.
+20 = {0100:0000} entregou uma\nEscama de Coração em troca.
 21 = Tudo bem esquecer o\ngolpe {0107:0000}?
 22 = 
 23 = PODER

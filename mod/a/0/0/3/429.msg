@@ -32,10 +32,10 @@
 31 = E assim se explica por que devo pedir\nisso a você, Treinador de talento!{BE01}\nPercorra toda Unova e procure\npor todos os Sete Sábios!{BE01}\nAlder, o Campeão de renome,\nrecomendou você a mim.{BE01}\nVocê aceita me ajudar?
 32 = Ah, ah!{BE01}\nAinda mais uma vez eu perguntarei!{BE01}\nSe faz favor, percorra a região de Unova\ne procure-a de baixo a cima por estes{BE00}\nSete Sábios!
 33 = Looker: Excelente! Agradeço!{BE01}\nAgora sinto que tenho talvez\num milhão de pessoas ao meu lado.{BE01}\nPermita-me entregar isto em suas mãos!{BE01}
-34 = Mom: ...Essa é uma Super Rod, certo?{BE01}
-35 = Looker: Sim, correto!\nÉ certamente uma Super Rod!{BE01}
+34 = Mom: ...Essa é uma Supervara, certo?{BE01}
+35 = Looker: Sim, correto!\nÉ certamente uma Supervara!{BE01}
 36 = Mom: Não estávamos falando dos\nSete Sábios da Equipe Plasma?{BE01}\nO que isso tem a ver com\nprocurar essas pessoas?{BE01}
 37 = Looker: Entendo.{BE01}\nSó a mamãe de {0100:0000} pra perguntar isso!\nQue pergunta magnífica! Admiro-a.{BE01}\nÉ meu prazer responder.{BE01}\nAbsolutamente nada!{BE01}
 40 = Mom: Entendo...{BE01}
-41 = Looker: Sim, eu darei a explicação\ndeste item, a Super Rod!{BE01}\nPrimeiro!\nEncare a água e use a vara!{BE01}\nSegundo!\nConcentre seu ponto focal!{BE01}\nQuando ocorrer que esses Pokémon mordam,\nindicará “!”. Imediatamente, recolha!{BE01}\nQuanto ao resto, {0100:0000},\neu conto com você!{BE01}
+41 = Looker: Sim, eu darei a explicação\ndeste item, a Supervara!{BE01}\nPrimeiro!\nEncare a água e use a vara!{BE01}\nSegundo!\nConcentre seu ponto focal!{BE01}\nQuando ocorrer que esses Pokémon mordam,\nindicará “!”. Imediatamente, recolha!{BE01}\nQuanto ao resto, {0100:0000},\neu conto com você!{BE01}
 42 = Mom: Pessoas da Polícia Internacional\nsão meio...peculiares, não são?{BE01}\nBem, não se preocupe. Acho que você deve\nsimplesmente fazer o que quer fazer.{BE01}\nVocê já é praticamente um adulto!

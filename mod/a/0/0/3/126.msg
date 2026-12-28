@@ -17,7 +17,7 @@
 16 = Avançar ou recuar é com você.\nMas se for seguir, esteja preparado!{BE01}\nIr em frente sem vontade é\nfaltar com respeito aos seus Pokémon!
 17 = Bem-vindo ao Ginásio de Opelucid, a maior\ne mais dura das provas da região de Unova!{BE01}\nPrimeiro, aceite esta Água Fresca.\nEla vai ajudar no desafio pela frente.{BE01}
 18 = Deixe-me dar uma breve explicação do\ntruque do Ginásio de Opelucid!{BE01}\nO caminho deste Ginásio tem o formato de\ndois dragões.{BE01}\nEsse caminho muda quando você pisa nos\ninterruptores nos braços dos dragões.{BE01}\nPreste atenção em como os pescoços\ndos dragões se movem!
-19 = Você venceu o Líder de Ginásio?\nUau, que incrível!{BE01}\nAh, a propósito, já que te dei todo aquele\nFresh Water...{BE00}\nnão devia me dar parte dos seus ganhos?{BE01}\n...Estou brincando! É só uma piada!\nNão, sério, parabéns!
+19 = Você venceu o Líder de Ginásio?\nUau, que incrível!{BE01}\nAh, a propósito, já que te dei todo aquele\nÁgua Fresca...{BE00}\nnão devia me dar parte dos seus ganhos?{BE01}\n...Estou brincando! É só uma piada!\nNão, sério, parabéns!
 20 = Ginásio Pokémon de Opelucid{BE01}\nLíder de Ginásio: Iris\nTreinadores Certificados:
 21 = Ginásio Pokémon de Opelucid{BE01}\nLíder de Ginásio: Iris\nTreinadores Certificados:{BE00}\n{0100:0000}
 22 = Ginásio Pokémon de Opelucid{BE01}\nLíder de Ginásio: Iris\nTreinadores Certificados:{BE00}\n{0100:0000}{BE00}\nCheren{BE00}\nBianca

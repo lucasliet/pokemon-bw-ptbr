@@ -27,7 +27,7 @@
 27 = Se houvesse 17 irmãos no\nGinásio da Cidade de Striaton...{BE01}\nHaveria um especialista para\ncada tipo de Pokémon.
 28 = Cilan: Na região de Unova, hã,\nainda somos Líderes de Ginásio novatos.{BE01}\nO que significa, bem, que os outros\nLíderes são bem mais fortes que nós.{BE01}\nIr... devagar... e firme... tudo bem,\nentão... nós competimos entre si{BE00}\ne ficamos, hã, cada vez mais fortes.
 29 = Chili: Oh! É você!{BE01}\nSeu fogo está mais intenso do que\nquando ganhou a Insígnia Trio!
-30 = Cress: ...Ouvimos sobre\no incidente com o N's Castle.{BE01}\nSe tivéssemos recebido a mensagem a tempo,\nnós três poderíamos ter ajudado.
+30 = Cress: ...Ouvimos sobre\no incidente com o Castelo do N.{BE01}\nSe tivéssemos recebido a mensagem a tempo,\nnós três poderíamos ter ajudado.
 31 = Olá! Sou o Clyde, o guia dos Treinadores\nque desafiam um Ginásio Pokémon.{BE01}\nAgradecemos por desafiar o Ginásio.\nAceite isto para comemorar a ocasião.{BE01}
 32 = Um elemento básico das batalhas Pokémon é\na relação entre os tipos.{BE01}\nSe escolher Pokémon com tipos eficazes\ne golpes eficazes,{BE00}\na vitória está a um passo!{BE01}\nNeste Ginásio, você avança\npisando no interruptor com{BE00}\no tipo que é eficaz contra o{BE00}\ntipo de Pokémon mostrado na cortina.
 33 = Espero que sempre se lembre do\nmomento incrível em que recebeu{BE00}\nesta Insígnia de Ginásio.

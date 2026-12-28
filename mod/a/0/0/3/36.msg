@@ -23,6 +23,6 @@
 22 = O que os Líderes de Ginásio testam é\na força do vínculo entre o desafiante{BE00}\ne seus Pokémon!
 23 = Antes de desafiar o Ginásio, é bom\nse certificar de ter Poções suficientes.
 24 = Ser um Treinador Pokémon não torna\nninguém necessariamente mais forte.{BE01}\nMas todos podem amar seus Pokémon\ne se divertir brincando juntos.
-25 = Tenho seis Poké Balls na minha Mochila!{BE01}\nMas, na real, o que eu quero\nsão Great Balls e Ultra Balls!{BE01}\nSó que não dá pra comprá-las na Loja\nPokémon enquanto você não tiver Insígnias.
+25 = Tenho seis Poké Bolas na minha Mochila!{BE01}\nMas, na real, o que eu quero\nsão Grandes Bolas e Ultra Bolas!{BE01}\nSó que não dá pra comprá-las na Loja\nPokémon enquanto você não tiver Insígnias.
 26 = Meu Pokémon é tão fofooo!{BE01}\nEle sempre me anima\nquando chego em casa!
 27 = Ginásio Pokémon da Cidade Castelia\nLíder: Burgh{BE00}\nO Maior Artista dos Insetos

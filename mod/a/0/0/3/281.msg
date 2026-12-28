@@ -20,7 +20,7 @@
 19 = Tente usar este também!{BE01}
 20 = Continue com o bom trabalho!
 21 = Aos poucos, mais informações detalhadas\nestão sendo registradas na Pokédex!{BE00}\nDê o seu melhor!{BE01}
-22 = Você está testando diferentes tipos\nde Poké Balls nas suas capturas?{BE01}\nElas vêm em muitas variedades, então\nprocure usar a certa na hora certa!{BE01}
+22 = Você está testando diferentes tipos\nde Poké Bolas nas suas capturas?{BE01}\nElas vêm em muitas variedades, então\nprocure usar a certa na hora certa!{BE01}
 23 = Se você ler as descrições da Pokédex,\npode aprender muitos fatos inesperados{BE00}\nsobre os Pokémon! É divertido!{BE01}
 24 = Evoluir Pokémon é outra maneira importante\nde preencher sua Pokédex. Não é{BE00}\napenas sobre capturá-los!{BE01}
 25 = Trocar Pokémon com amigos também\nconta como capturá-los!{BE01}

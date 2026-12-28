@@ -1,4 +1,4 @@
-0 = Giallo: Saudações, mestre em treinar\nPokémon que veio à Dragonspiral Tower.{BE01}
+0 = Giallo: Saudações, mestre em treinar\nPokémon que veio à Torre Dracoespiral.{BE01}
 1 = Você e Zekrom estão aprendendo\na se compreender?{BE01}
 2 = Você e Zekrom ainda não fizeram\namizade?{BE01}
 3 = Você e Reshiram estão aprendendo\na se compreender?{BE01}

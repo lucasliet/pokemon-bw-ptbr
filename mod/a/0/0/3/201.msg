@@ -16,7 +16,7 @@
 15 = Equipe Plasma: Do meu jeito, sou uma\nparte forte deste grupo da Equipe Plasma!{BE01}
 16 = Equipe Plasma: Hmm-mmm... Por que será...\nEstou ficando com sono do nada.
 17 = Equipe Plasma: Por que será...\nEstou ficando com sono do nada.{BE01}
-19 = Equipe Plasma: Hum.\nEntrar correndo no Cold Storage,{BE00}\nachando que era um contêiner comum...{BE00}\nComo a vida pode ser fria...
+19 = Equipe Plasma: Hum.\nEntrar correndo no Câmara Frigorífica,{BE00}\nachando que era um contêiner comum...{BE00}\nComo a vida pode ser fria...
 20 = Equipe Plasma: Eu?\nPerder pra um Treinador desse jeito?!
 21 = Equipe Plasma: Atchim! Por que vim parar\naqui se tenho alergia a frio!
 22 = Clay: Ora, vejam só!{BE01}\nSe escondendo num muquifo gelado desses...{BE01}

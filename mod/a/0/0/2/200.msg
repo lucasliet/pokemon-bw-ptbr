@@ -190,7 +190,7 @@
 189 = 
 190 = Na Troca Giratória, cada pessoa traz\num Ovo para trocar com as outras.{BE01}\nCom qual Ovo você vai ficar?\nQue tipo de Pokémon há nesse Ovo?{BE00}\nÉ bem empolgante e divertido!{BE01}\nAté cinco jogadores podem participar,\nentão experimente com seus amigos!{BE01}
 191 = Você pode se reunir com outros\njogadores e desenhar.{BE01}\nTodos desenham na mesma folha\nde papel ao mesmo tempo.{BE01}\nUm desenho feito entre amigos\nvai ser uma obra-prima inesquecível!{BE01}\nAté cinco jogadores podem participar,\nentão experimente com seus amigos!{BE01}
-192 = Você pode conversar com outras pessoas\nselecionando "CONVERSAR" no menu.{BE01}\nVá conhecer outros jogadores na\nSala de União!{BE01}\nConte como você é e o que\ngostaria de fazer.{BE01}\nInteraja, converse e aumente seu\ncírculo de amizades!{BE01}
+192 = Você pode conversar com outras pessoas\nselecionando “CONVERSAR” no menu.{BE01}\nVá conhecer outros jogadores na\nSala de União!{BE01}\nConte como você é e o que\ngostaria de fazer.{BE01}\nInteraja, converse e aumente seu\ncírculo de amizades!{BE01}
 193 = 
 194 = 
 195 = 

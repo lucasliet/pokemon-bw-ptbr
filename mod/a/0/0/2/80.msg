@@ -114,7 +114,7 @@
 113 = Recebendo seu presente.\nNão desligue o console.
 114 = Presente recebido!{BE01}\nRetire seu presente com o\nentregador em qualquer Centro Pokémon.{BE01}
 115 = Salvando seu Álbum de Cards...\nNão desligue o console.
-116 = O que deseja fazer com este\nWonder Card?
+116 = O que deseja fazer com este\nCartão Maravilha?
 117 = Trocar
 118 = Descartar
 119 = Voltar
@@ -149,10 +149,10 @@
 148 = Botão A: Ordenar
 149 = VOLTAR
 150 = {0201:0000}/{0201:0001}
-151 = {BD03:0000}{0201:0001}/{0201:0002}/{0203:0000}
+151 = {BD03:0000}{0201:0002}/{0201:0001}/{0203:0000}
 152 = Carta Wonder
 153 = Data de recebimento
-154 = {0201:0001}/{0201:0002}/{0203:0000}
+154 = {0201:0002}/{0201:0001}/{0203:0000}
 155 = A: Concluir
 156 = 
 157 = Obrigado por ir ver\no Filme Pokémon!\nPor favor, retire seu presente com o\nentregador em qualquer Centro Pokémon.
@@ -503,8 +503,8 @@
 502 = Obrigado por jogar o\njogo da série Pokémon Ranger!\nVocê já pegou seu presente\ncom o entregador.
 503 = A Ranger Union pede que você\nproteja um Pokémon.\nVocê já o pegou\ncom o entregador.
 504 = A Ranger Union pediu que você\nproteja um Ovo.\nVocê já o pegou\ncom o entregador.
-505 = Agradecemos por jogar no\nPokémon Dream World!\nVocê já retirou seu presente\ncom o entregador.
-506 = Este é um presente do\nPokémon Dream World!\nVocê já retirou seu presente\ncom o entregador.
+505 = Agradecemos por jogar no\nMundo dos Sonhos Pokémon!\nVocê já retirou seu presente\ncom o entregador.
+506 = Este é um presente do\nMundo dos Sonhos Pokémon!\nVocê já retirou seu presente\ncom o entregador.
 507 = Agradecemos por jogar no Pokémon DW!\nVocê já retirou seu presente\ncom o entregador.
 508 = Este é um presente do Pokémon DW!\nVocê já retirou seu presente\ncom o entregador.
 509 = Agradecemos por vir a um\nevento Pokémon de 2010!\nVocê já retirou seu presente\ncom o entregador.

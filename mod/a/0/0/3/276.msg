@@ -1,4 +1,4 @@
-0 = Vou buscar um novo começo! Eu e o\nPatrat conseguimos fazer isso juntos!{BE01}\nObrigado, Village Bridge, por nos ajudar\na ser quem somos... Adeus!{BE01}
+0 = Vou buscar um novo começo! Eu e o\nPatrat conseguimos fazer isso juntos!{BE01}\nObrigado, Ponte da Vila, por nos ajudar\na ser quem somos... Adeus!{BE01}
 1 = Swonweeya!
 2 = Essa casa não tem um\nambiente incrível?
 3 = Será que essa sala inteira não tem cheiro\nde Patrat?

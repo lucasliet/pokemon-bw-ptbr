@@ -3,11 +3,11 @@
 2 = Bem, se você insiste, deixo você ter\noutra batalha bem empolgante{BE00}\ncomigo amanhã!
 3 = Gostei de você!{BE01}\nVou deixar você ver algo bem especial,\nentão me siga!{BE01}
 4 = O mar... ♪ É fonte de vida... ♪\nO mar... ♪ É muita água... ♪{BE01}\nEntão ensine este golpe ao seu Pokémon\ne poderá mergulhar no mar!{BE01}
-5 = Nesta Máquina Oculta está Mergulhar!{BE01}\nAs partes mais escuras do mar se chamam\npontos de mergulho. Usando Mergulhar lá,{BE00}\nvocê pode mergulhar até o fundo{BE00}\ndo mar!
+5 = Nesta MO está Mergulhar!{BE01}\nAs partes mais escuras do mar se chamam\npontos de mergulho. Usando Mergulhar lá,{BE00}\nvocê pode mergulhar até o fundo{BE00}\ndo mar!
 6 = O mar!!
 7 = Ah, Cynthia...\nPor que você é tão Cynthia...?
 8 = Até Empregadas às vezes fazem um pouso.{BE01}\nAh, me confundi! Um Pokémon recupera\nseus PS quando usa o golpe Pouso!{BE01}\nPara pessoas, isso se chama descansar.
 9 = A luz do sol está forte...{BE01}\nDependendo do Pokémon, isso pode ser\numa vantagem ou uma desvantagem.{BE01}\nSol forte deixa golpes do tipo Fogo mais\nfortes e golpes do tipo Água mais fracos.
-10 = Iuuuupi! Iuuuupi!\nUndella Town!!
+10 = Iuuuupi! Iuuuupi!\nCidade de Undella!!
 11 = Cidade de Undella\nA Vila das Ondas Suaves
 12 = Esta grande mansão pertence aos Riches!

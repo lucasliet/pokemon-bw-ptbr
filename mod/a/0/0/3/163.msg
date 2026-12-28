@@ -4,7 +4,7 @@
 3 = Nós estamos certos!
 4 = Todos os outros estão errados!
 5 = Se você não pensa como nós, vamos usar\ntodo o nosso poder para eliminar você!
-6 = Burgh: Bem, veja bem...{BE01}\nExistem duas saídas da\nPinwheel Forest:{BE01}\na estrada que segue reto e o\ncaminho que serpenteia pela mata.{BE01}
+6 = Burgh: Bem, veja bem...{BE01}\nExistem duas saídas da\nFloresta Pinwheel:{BE01}\na estrada que segue reto e o\ncaminho que serpenteia pela mata.{BE01}
 7 = Eu vou pela estrada reta atrás deles!{BE01}
 8 = Se eles não estiverem lá,\neu bloqueio a saída.{BE01}
 9 = Você poderia ir pelo outro caminho\ne verificar se a Equipe Plasma{BE00}\nestá escondida lá em algum lugar?{BE01}\nVocê vai encontrar muitos Treinadores,\nmas é basicamente um caminho só,{BE00}\nentão sei que você não vai se perder.{BE01}

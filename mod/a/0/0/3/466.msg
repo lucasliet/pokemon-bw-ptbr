@@ -16,7 +16,7 @@
 16 = Se meus óculos superfortes não falham,\nvi um pequeno Wurmple logo num{BE00}\ncantinho aqui adiante!{BE01}\nEste lugar é especial... Tão sereno!
 17 = Dave: E aí! Me chama de Dave!{BE01}\nEu vivia encarando batalhas com\n{0100:0000} lá na Cidade Preta!{BE01}\nPrazer em te conhecer!{BE01}\nAcho que este lugar aguenta bem\num cara durão como eu!{BE01}
 18 = Dave: E aí!\nHoje eu tô com tudo!{BE01}\nEscuta só! Vou espalhar por aí\ntudo o que a natureza tem de{BE00}\nincrível! Com toda a força!{BE01}
-19 = Que é que eu posso dizer?\nWhite Forest é parada demais.{BE01}\nNão tem agito suficiente pra\nprender um cara como eu.
+19 = Que é que eu posso dizer?\nFloresta Branca é parada demais.{BE01}\nNão tem agito suficiente pra\nprender um cara como eu.
 20 = Aaaaaaaaiiiiii!\nAquilo ali é um Gastly?{BE01}\nAh, ufa. É só a sua sombra.\nMas eu vi um Gastly há pouco tempo.
 21 = Britney: Sou Britney, amiga de {0100:0000}.{BE01}\nTô acostumada a viver no limite\nlá na Cidade Preta!{BE01}
 22 = Britney: Estamos cercados de natureza\naqui. Dá uma baita calmaria.{BE01}\nÉ bem diferente da vida solta\ne agitada da Cidade Preta!{BE01}
@@ -47,7 +47,7 @@
 47 = Bom, sabe como é, nasci e cresci na\ncidade, então acho que logo vou pra casa.
 48 = Há pouco um Magby me encarava\nde lá!{BE01}\nEle fugiu assim que nos olhamos.\nSe gosta de mim, devia me mostrar!
 49 = Marie: O oxigênio é tão rico!\nBem como {0100:0000} disse!{BE01}\nNum lugar assim, vou conseguir focar\ne escrever meu artigo!{BE01}
-50 = Marie: Ar puro e um bom artigo...\nQuando terminar, vou apresentá-lo em{BE00}\nBlack City!{BE01}
+50 = Marie: Ar puro e um bom artigo...\nQuando terminar, vou apresentá-lo em{BE00}\nCidade Preta!{BE01}
 51 = Já descansei e me renovei, então\nquero voltar pra Cidade Preta.
 52 = Há alguns segundos, fazendo exercícios\nde respiração, vi um Magnemite{BE00}\nme imitando! Acabei rindo.
 53 = Lena: {0100:0000}...?\nDesculpe. Você lembra alguém...{BE01}\nUma pessoa que conheci na Cidade Preta\ne com quem batalhei...{BE01}
@@ -70,14 +70,14 @@
 70 = Lynette: Esse ambiente cercado só\npela natureza também é bom.{BE00}\nAcalma a alma.{BE01}
 71 = Mas tô um pouco cansada de ficar\nno meio do mato.{BE01}\nQuero passar um tempo num lugar\ncom mais coisas pra fazer.
 72 = Eu vi um Oddish hoje!{BE01}\nNunca tinha visto um de perto,\nentão fiquei fascinada!
-73 = Pierce: Até pouco tempo, eu estava em\nBlack City. Também batalhei com{BE00}\n{0100:0000} lá.{BE01}\nSuspeito que {0100:0000} goste de White\nForest mais do que você imagina.{BE01}
+73 = Pierce: Até pouco tempo, eu estava em\nCidade Preta. Também batalhei com{BE00}\n{0100:0000} lá.{BE01}\nSuspeito que {0100:0000} goste de White\nForest mais do que você imagina.{BE01}
 74 = Pierce: Viver com simplicidade junto\nà natureza e curtir a própria vida...{BE01}\nAcho que não é um jeito ruim de viver.{BE01}
 75 = Hmmm...{BE01}\nMas acho que tô cansando dessa\nvida devagar...
 76 = Hoje eu vi um Mareep!{BE01}\nIsso é algo que você só\npoderia ver na Floresta Branca!
 77 = Gene: A natureza é ótima! Mas às vezes\nlembro da Cidade Preta.{BE01}\nMinha batalha com {0100:0000} é uma\nlembrança importante!{BE01}
 78 = Gene: Meu passatempo é encontrar\nPokémon no habitat natural deles!{BE01}
 79 = Mas ultimamente venho pensando que\nquero testar a força dos Pokémon{BE00}\nque encontrei.
-80 = Encontrei um Aron hoje! Que sorte!{BE01}\nWhite Forest realmente caiu como\numa luva pra mim!
+80 = Encontrei um Aron hoje! Que sorte!{BE01}\nFloresta Branca realmente caiu como\numa luva pra mim!
 81 = Piper: O ambiente natural daqui é muito\nacolhedor.{BE01}\nAté pouco tempo eu morava na Cidade\nPreta, e o estilo de batalha de {0100:0000}{BE00}\nera bastante eficiente.{BE01}
 82 = Piper: Tempo tranquilo passado ao lado\nde Pokémon...{BE00}\nCoisas assim são importantes.{BE01}
 83 = Mas ultimamente, por algum motivo,\npassar o tempo assim com calma me deixa{BE00}\num pouco impaciente.
@@ -102,7 +102,7 @@
 102 = Collin: Adoro como todo mundo aqui parece\ntão feliz!{BE01}\nQuero deixá-los ainda mais felizes com\nmeu negócio!{BE01}
 103 = Oportunidades de negócio não aparecem\nassim tão fácil.{BE01}\nAhh... sinto que a Cidade Preta pode ser\no melhor lugar para mim...
 104 = Quem tem sucesso olha sempre para cima!{BE01}\nOlhei para cima ao andar\ne esbarrei sem querer num Abra.{BE00}\nDesculpa, Abra!
-105 = Ken: Sinto que cresci como Treinador,\nque aprendi a olhar para Pokémon com uma{BE00}\nmente ampla.{BE01}\nComo será que {0100:0000}, que conheci em\nBlack City, está indo ultimamente.{BE01}
+105 = Ken: Sinto que cresci como Treinador,\nque aprendi a olhar para Pokémon com uma{BE00}\nmente ampla.{BE01}\nComo será que {0100:0000}, que conheci em\nCidade Preta, está indo ultimamente.{BE01}
 106 = Ken: Estudar muitos Pokémon diferentes\ne adquirir conhecimento vasto{BE00}\namplia seu mundo.{BE01}
 107 = Mas agora acho que prefiro pensar\na fundo sobre uma única coisa.
 108 = Quando se tem uma mente ampla, você\npercebe coisas sobre a natureza e sobre si{BE00}\ne sobre si e os Pokémon.{BE01}\nPensei nisso quando vi um Nidoran{U+246D}\nali recentemente.

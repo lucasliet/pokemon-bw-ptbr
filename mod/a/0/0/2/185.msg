@@ -88,7 +88,7 @@
 87 = Passarelas elevadas ajudam você a\nevitar o mato alto.
 88 = Chove muito aqui, e o pântano\nabriga muitos Pokémon.
 89 = Esta estrada pavimentada atrai\nquem adora bicicleta.
-90 = Shopping Mall Nine
+90 = Shopping Nine
 91 = Estrada rumo aos Portões de Insígnias,\ncheia de exibidos.
 92 = Rios cristalinos esculpiram uma linda\npaisagem nesta estrada.
 93 = Um lugar divertido, onde é gostoso\nsó de passear por suas colinas suaves.
@@ -97,7 +97,7 @@
 96 = Uma estrada cujos penhascos íngremes\nassustam algumas pessoas.
 97 = Muitos visitantes de Nimbasa\nparam aqui para descansar.
 98 = A correnteza forte daqui dificulta\no surfe.
-99 = Alguns pesquisadores acreditam que já\nfoi contígua ao Desert Resort.
+99 = Alguns pesquisadores acreditam que já\nfoi contígua ao Resort do Deserto.
 100 = A maior e mais longa ponte de Unova\ntem quatro torres de sustentação.
 101 = Uma ponte levadiça sobe e desce\nconforme os horários dos navios.
 102 = Uma ponte de aço resistente que não\nse mexe um centímetro com os trens.

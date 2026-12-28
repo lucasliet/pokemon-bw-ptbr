@@ -1,7 +1,7 @@
-0 = Ryoku: Eu planejava capturar o Pokémon\nchamado Volcarona, que vive{BE00}\nneste Relic Castle, e entregá-lo{BE00}\na Ghetsis.{BE01}\nMas a Tríade das Sombras disse que\nGhetsis foi a algum lugar, não foi?{BE01}
+0 = Ryoku: Eu planejava capturar o Pokémon\nchamado Volcarona, que vive{BE00}\nneste Castelo da Relíquia, e entregá-lo{BE00}\na Ghetsis.{BE01}\nMas a Tríade das Sombras disse que\nGhetsis foi a algum lugar, não foi?{BE01}
 1 = Os Sete Sábios...{BE01}\nSempre dizíamos que, juntos, éramos\ncompletos, nós sete.{BE01}\nAgora já não sei o que essas palavras\nquerem dizer.{BE01}\nNão me importo de termos sido usados,\nmas o sonho acabou.{BE01}
 2 = Não preciso mais disto.{BE01}\nGhetsis me deu, mas não tenho\nutilidade para isso.{BE01}
-3 = Ryoku: Este Relic Castle e o nosso\ncastelo estão desmoronando...{BE01}\nMas há uma diferença: este Relic Castle\né o que restou de uma civilização.{BE01}\nE do nosso castelo não sobrou nada...{BE01}
+3 = Ryoku: Este Castelo da Relíquia e o nosso\ncastelo estão desmoronando...{BE01}\nMas há uma diferença: este Castelo da\nRelíquia é o que restou de uma civilização.{BE01}\nE do nosso castelo não sobrou nada...{BE01}
 4 = Looker: Sobre a Equipe Plasma...{BE01}\nSou um agente da Polícia Internacional,\ne preciso que me forneça{BE00}\nalgumas informações!{BE01}
 5 = Ryoku: Entendido.{BE01}\nMas não sabemos muito\nsobre Ghetsis ou nosso senhor N!{BE01}\nNem sequer descobrimos se são\npai e filho...{BE01}
 6 = Looker: Agradeço!{BE01}\nAgora, sem contar Ghetsis,\nainda resta apenas {0200:0000} dos{BE00}\nSete Sábios à solta.{BE01}\nO que pensam? Sobre que assuntos?\nO que esperam? Que oportunidades?{BE01}\nÉ extremamente urgente.\nVamos! A caminho!{BE01}

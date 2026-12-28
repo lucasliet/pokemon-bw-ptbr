@@ -5,7 +5,7 @@
 4 = Colegial
 5 = Colegial
 6 = Tenista
-7 = Linebacker
+7 = Zagueiro
 8 = Garçom
 9 = Garçonete
 10 = Líder de Ginásio

@@ -11,6 +11,6 @@
 10 = Foi o que meu avô me contou!
 11 = É um pequeno santuário bem antigo.
 12 = É um pequeno santuário bem antigo.{BE01}
-13 = Tornadus e Thundurus estão se debatendo\ndentro de suas Poké Balls!{BE01}
+13 = Tornadus e Thundurus estão se debatendo\ndentro de suas Poké Bolas!{BE01}
 14 = Karamukukuk!
 15 = Landorus voou para longe, rumo ao céu...

@@ -33,7 +33,7 @@
 32 = Cynthia: Aqui está o meu problema.{BE01}\nTenho um maiô branco e\num maiô preto...{BE00}\nQual ficaria melhor em mim?
 33 = Cynthia: Hmm. Isto é difícil.{BE01}\nFui gananciosa e trouxe muitos maiôs,\nmas agora não consigo escolher{BE00}\nqual vestir.
 34 = Iris: Oh, ei!\nVocê viu o Garchomp da Cynthia?{BE01}\nEle é fofo demais!
-35 = Iris: Logo mais, eu e Drayden vamos\npassear no navio de cruzeiro!{BE01}\nCastelia City está lotada de gente,\nmas se eu estiver com ele, vou ficar bem!
+35 = Iris: Logo mais, eu e Drayden vamos\npassear no navio de cruzeiro!{BE01}\nCidade de Castelia está lotada de gente,\nmas se eu estiver com ele, vou ficar bem!
 36 = Iris: Às vezes penso na aldeia\nonde nasci, mas estou super bem!{BE01}\nPorque conheci muitos Pokémon--\ne todos vocês!
 37 = Iris: Olha! Olha! É o oceano!
 38 = Iris: O oceano é tão lindo. Eu amo ele!\nEntão fiquei muito tempo debaixo d'água.{BE00}\nFiz todo mundo se preocupar!

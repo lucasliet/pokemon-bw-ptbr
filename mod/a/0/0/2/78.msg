@@ -1,4 +1,4 @@
-0 = {0201:0001}/{0201:0002}/{0201:0000}
+0 = {0201:0002}/{0201:0001}/{0201:0000}
 1 = 
 2 = 
 3 = Deseja exibir sua Foto do Musical\nno Teatro Musical?

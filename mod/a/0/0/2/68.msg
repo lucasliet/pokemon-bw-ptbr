@@ -56,8 +56,8 @@
 55 = -
 56 = -
 57 = -
-58 = {0100:0000}: Haha!\nPeguei você!{BE01}\nMas é estranho ter um Pokémon\npor aqui.{BE00}\n...O quê?{BE01}\n{0100:0001} usou o\n{011C:0002} recebido do{BE00}\nEntree em {0100:0000}!{BE01}
-59 = {0100:0000}: Haha!\nPeguei você!{BE01}\nMas é estranho ter um Pokémon\npor aqui.{BE00}\n...O quê?{BE01}\n{0100:0001} usou o\n{011C:0002} recebido do{BE00}\nEntree em {0100:0000}!{BE01}
+58 = {0100:0000}: Haha!\nPeguei você!{BE01}\nMas é estranho ter um Pokémon\npor aqui.{BE00}\n...O quê?{BE01}\n{0100:0001} usou o\n{011C:0002} recebido do{BE00}\nConectárvore em {0100:0000}!{BE01}
+59 = {0100:0000}: Haha!\nPeguei você!{BE01}\nMas é estranho ter um Pokémon\npor aqui.{BE00}\n...O quê?{BE01}\n{0100:0001} usou o\n{011C:0002} recebido do{BE00}\nConectárvore em {0100:0000}!{BE01}
 60 = Que fofinho!{BE01}\nQuer brincar com você.
 61 = Está rugindo ferozmente!{BE01}\nQuer brincar com você.
 62 = ...{BE01}\nQuer brincar com você.

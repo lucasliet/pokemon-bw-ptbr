@@ -6,7 +6,7 @@
 6 = Desculpe, estamos preparando tudo.\nVolte mais tarde, por favor.
 7 = Você tem pelo menos um Pokémon\nque não pode ser levado.
 8 = Erro de comunicação.
-9 = Partida Aleatória
+9 = Batalha Aleatória
 10 = Troca Global
 11 = Fotos do Musical
 12 = Vídeos de Batalha
@@ -46,15 +46,15 @@
 46 = Informações
 47 = Voltar
 48 = Gostaria de ver ou enviar\nFotos do Musical?
-49 = Com Fotos do Musical, você pode publicar\numa foto tirada no Musical Pokémon em{BE00}\nNimbasa City usando o Gravador VS.{BE01}\nTambém dá para ver fotos de outros,\nseparadas pelo Pokémon preferido.{BE01}
+49 = Com Fotos do Musical, você pode publicar\numa foto tirada no Musical Pokémon em{BE00}\nCidade de Nimbasa usando o Gravador VS.{BE01}\nTambém dá para ver fotos de outros,\nseparadas pelo Pokémon preferido.{BE01}
 50 = Ver ou enviar
 51 = Informações
 52 = Voltar
-53 = Gostaria de participar do desafio\nde Partida Aleatória?
+53 = Gostaria de participar do desafio\nde Batalha Aleatória?
 54 = Desafio
 55 = Informações
 56 = Voltar
-57 = Uma Partida Aleatória é uma batalha com\nfãs de Pokémon do mundo todo.{BE01}\nHá cinco tipos de Partida Aleatória:\nIndividual, Dupla, Tripla, Rotativa e com{BE00}\nLançador.{BE01}\nAlém disso, há dois modos: Modo Livre e\nModo de Classificação.{BE01}\nNo Modo Livre, todos podem participar\nlivremente das batalhas.{BE01}\nNo Modo de Classificação, você pode\nbatalhar depois de configurar a Sincronia{BE00}\nde Jogo, acessar o site Pokémon Global{BE00}\nLink pelo computador e registrar seu ID{BE00}\nda Sincronia de Jogo.{BE01}\nhttp://www.pokemon-gl.com/ (Pokémon\nGlobal Link){BE01}
+57 = Uma Batalha Aleatória é uma batalha com\nfãs de Pokémon do mundo todo.{BE01}\nHá cinco tipos de Batalha Aleatória:\nIndividual, Dupla, Tripla, Rotativa e com{BE00}\nLançador.{BE01}\nAlém disso, há dois modos: Modo Livre e\nModo de Classificação.{BE01}\nNo Modo Livre, todos podem participar\nlivremente das batalhas.{BE01}\nNo Modo de Classificação, você pode\nbatalhar depois de configurar a Sincronia{BE00}\nde Jogo, acessar o site Pokémon Global{BE00}\nLink pelo computador e registrar seu ID{BE00}\nda Sincronia de Jogo.{BE01}\nhttp://www.pokemon-gl.com/ (Pokémon\nGlobal Link){BE01}
 58 = Gostaria de saber mais detalhes?
 59 = Modo Livre
 60 = Modo de Classificação
@@ -62,7 +62,7 @@
 62 = Entendi
 63 = O Modo Livre é para batalhas casuais\ncontra fãs de Pokémon do mundo todo.{BE01}\nSinta-se à vontade para participar!{BE01}
 64 = O Modo de Classificação é recomendado para\nquem quer dominar as batalhas.{BE01}\nQuando a conexão for estabelecida, você\nprovavelmente batalhará contra alguém com{BE00}\numa classificação parecida.{BE01}\nSua classificação começa em 1500. Quando\nvencer, ela sobe. Quando perder, cai.{BE01}\nQuanto maior sua classificação,\nmais forte você é como Treinador!{BE01}\nHá uma coisa com que tomar cuidado\nno Modo de Classificação.{BE01}\nSeu histórico e sua classificação serão\napagados se você se conectar à Nintendo{BE00}\nWi-Fi Connection com outro Nintendo DS.{BE01}\nEntão, tenha cuidado ao trocar de console!{BE01}
-65 = Há várias regras especiais\npara as Partidas Aleatórias.{BE01}\nPokémon acima do Nv. 50 terão esse nível\nreduzido para a batalha.{BE01}\nOs apelidos dos Pokémon não serão usados.{BE01}\nVocê tem um tempo limitado para escolher\nPokémon para a batalha e dar ordens a eles{BE00}\ndurante a batalha.{BE01}\nNão ultrapasse o limite de tempo,\nou os Pokémon e seus golpes{BE00}\nserão escolhidos para você!{BE01}\nA batalha também tem um limite de tempo.{BE01}\nQuando o tempo acabar, será declarado um\nvencedor, mesmo que ambos ainda tenham{BE00}\nPokémon de pé.{BE01}
+65 = Há várias regras especiais\npara as Batalhas Aleatórias.{BE01}\nPokémon acima do Nv. 50 terão esse nível\nreduzido para a batalha.{BE01}\nOs apelidos dos Pokémon não serão usados.{BE01}\nVocê tem um tempo limitado para escolher\nPokémon para a batalha e dar ordens a eles{BE00}\ndurante a batalha.{BE01}\nNão ultrapasse o limite de tempo,\nou os Pokémon e seus golpes{BE00}\nserão escolhidos para você!{BE01}\nA batalha também tem um limite de tempo.{BE01}\nQuando o tempo acabar, será declarado um\nvencedor, mesmo que ambos ainda tenham{BE00}\nPokémon de pé.{BE01}
 66 = Qual batalha você gostaria\nde escolher?
 67 = Batalha Individual
 68 = Batalha Dupla

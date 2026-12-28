@@ -1,5 +1,5 @@
-0 = Olá, Treinador!\nAcho Potions essenciais em viagens!
-1 = Devia ter comprado mais Poké Balls!{BE01}\nUm Pokémon que eu queria capturar\napareceu e eu o perdi!
+0 = Olá, Treinador!\nAcho Poções essenciais em viagens!
+1 = Devia ter comprado mais Poké Bolas!{BE01}\nUm Pokémon que eu queria capturar\napareceu e eu o perdi!
 2 = Oi! Tenho umas perguntas para você!{BE01}\nPara brincar, você prefere:\nfora de casa ou em casa?
 3 = Entendo, entendo!{BE01}\nEntão, o que te interessa mais:\no que todo mundo conhece{BE00}\nou o que ninguém conhece?
 4 = Ah, é mesmo?{BE01}

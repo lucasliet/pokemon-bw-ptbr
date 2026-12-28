@@ -1,4 +1,4 @@
-0 = {0180:0000} {0201:0001}, 20{0201:0002}
+0 = {0201:0001} de {0180:0000} de 20{0201:0002}
 1 = 
 2 = 
 3 = ◇ Um Treinador da Cidade de Nuvema desafiou um dos Líderes de Ginásio de Striaton, Cilan, Chili ou Cress, e venceu!
@@ -16,7 +16,7 @@
 15 = ◇ “Corra e batalhe! Os trens nunca param!” Metrô de Batalha na Cidade de Nimbasa
 16 = ◇ “Dê o primeiro passo para o estrelato!” Musical na Cidade de Nimbasa
 17 = ◇ “Entregamos a você o que os ventos e as ondas nos trouxeram.” Mercado de Driftveil
-18 = ◇ “A maior área de compras de toda a região de Unova. Não há nada que você não possa comprar!” Shopping Mall Nine
+18 = ◇ “A maior área de compras de toda a região de Unova. Não há nada que você não possa comprar!” Shopping Nine
 19 = ◇ A Cidade de Striaton fica aninhada na floresta, e a brisa traz o cheiro das árvores.
 20 = ◇ As escadas na entrada ajudam a enfrentar a neve forte.
 21 = ◇ O Ginásio de Striaton é um restaurante onde se servem refeições (e batalhas).
@@ -139,7 +139,7 @@
 138 = ◇ Cuidado! Tempestades de areia enormes podem cobrir todo o deserto.
 139 = ◇ Os pesquisadores investigam quando as ruínas foram construídas.
 140 = ◇ Ninguém sabe como a antiga nação acabou em ruínas.
-141 = ◇ Dentro do Relic Castle, a areia ainda escorre e sussurra.
+141 = ◇ Dentro do Castelo da Relíquia, a areia ainda escorre e sussurra.
 142 = ◇ Este é um ótimo ponto turístico para quem gosta de ruínas.
 143 = ◇ O deserto é árido e imenso. Prepare-se bem antes de tentar atravessá-lo.
 144 = ◇ Cuidado! Tempestades de areia enormes podem cobrir todo o deserto.

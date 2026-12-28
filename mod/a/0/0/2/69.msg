@@ -3,7 +3,7 @@
 2 = RECEBER PODER DE PASSE
 3 = VER STATUS
 4 = Já há uma missão\nem andamento.
-5 = Nível Total da ENTREE: {0202:0000}
+5 = Nível Total da CONECTÁRVORE: {0202:0000}
 6 = 
 7 = 
 8 = ◆Nv. White: {0203:0000}
@@ -11,7 +11,7 @@
 10 = Poderes de Passe disponíveis: {0203:0000}
 11 = Tempo gasto no Conectamundos: {0201:0000}:{0201:0001}
 12 = Missões concluídas: {0204:0000}
-13 = STATUS DA ENTREE
+13 = STATUS DA CONECTÁRVORE
 14 = INICIAR UMA MISSÃO
 15 = MISSÃO EM ANDAMENTO
 16 = A missão está começando agora!{BE02:005A}
@@ -32,7 +32,7 @@
 31 = NÃO
 32 = Quer receber este Poder de Passe\nda Conectárvore?
 33 = 
-34 = PASS POWER DISPONÍVEL
+34 = PODER DE PASSE DISPONÍVEL
 35 = Recebeu “{011C:0000}”\nda Conectárvore!{BE01}\nO “{011C:0000}” foi\nregistrado no C-Gear!
 36 = RECEBER PODER
 37 = Selecione o Poder de Passe que deseja\nreceber da Conectárvore.

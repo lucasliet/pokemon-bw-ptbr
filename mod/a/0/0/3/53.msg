@@ -11,7 +11,7 @@
 10 = Bem, vamos começar!{BE01}
 11 = Você pensa nas batalhas com muito cuidado.{BE01}\nPerdi, mas aprendi muito com você.\nE, além disso, foi divertido!{BE01}\nVolte de novo amanhã.
 12 = Não?{BE01}\nTenho criado Pokémon, pensando em\nsuas Habilidades e na combinação{BE00}\nideal de itens segurados.{BE01}\nQue pena...\n
-13 = Eu sou o Snorlax.{BE01}\nNão, não. Eu sou o Planejador!{BE01}\nNão quero me intrometer, mas o item\nLeftovers é importante, não é?
+13 = Eu sou o Snorlax.{BE01}\nNão, não. Eu sou o Planejador!{BE01}\nNão quero me intrometer, mas o item\nSobras é importante, não é?
 14 = Sou o Designer de Som!{BE01}\nImplementei vários recursos incríveis\npara mudar a música do jogo!{BE01}\nQuantos deles você percebeu?
 15 = Percebo que você leva o som a sério,\nentão aqui vai um mimo para você!{BE01}\nO que você acha deste\nsom dramático?{BE01}
 16 = Se surpreendeu?{BE01}\nBem, para um Treinador forte como você,\nvencer da Equipe Rocket{BE00}\nseria moleza!

@@ -1,4 +1,4 @@
-0 = Skyla: Ah, você veio. Obrigada!{BE01}\nEu estava certa.\nO que eu vi era um Pokémon ferido.{BE01}\nMas não se preocupe!\nEle já está bem!{BE01}\nDei um Max Revive para ele,\ne ele melhorou e saiu voando!{BE01}
+0 = Skyla: Ah, você veio. Obrigada!{BE01}\nEu estava certa.\nO que eu vi era um Pokémon ferido.{BE01}\nMas não se preocupe!\nEle já está bem!{BE01}\nDei um Máximo Reviver para ele,\ne ele melhorou e saiu voando!{BE01}
 1 = Hi hi!\nMinha visão é ótima, não é?{BE01}\nNão importa quão longe as coisas estejam,\nos olhos de uma Piloto enxergam tudo!{BE01}
 2 = Ah, é verdade! Já que você veio\naté aqui, por que não toca o sino?{BE01}\nO sino da Torre Celestial serve para\nacalmar os espíritos dos Pokémon.{BE01}\nAlém disso, o som do sino reflete\no caráter de quem o toca.{BE01}
 3 = Skyla: Vamos, não precisa ter vergonha!

@@ -16,7 +16,7 @@
 15 = Esconda um {0109:0000} em frente à\nfonte na Cidade de Undella!
 16 = Esconda um {0109:0000} em frente a\nonde o Músico estava na Rota 5!
 17 = Esconda um {0109:0000} no meio\nda ponte ao norte na Rota 6!
-18 = Esconda um {0109:0000} em frente à\nCelestial Tower na Rota 7!
+18 = Esconda um {0109:0000} em frente à\nTorre Celestial na Rota 7!
 19 = Esconda um {0109:0000} em frente à\nplaca na Rota 8!
 20 = Esconda um {0109:0000} em frente à\nlixeira na Rota 9!
 21 = Esconda um {0109:0000} em frente ao\ntrailer na Rota 11!
@@ -34,7 +34,7 @@
 33 = Esconda um {0109:0000} em frente à\nfonte na Cidade de Undella!
 34 = Esconda um {0109:0000} em frente a\nonde o Músico estava na Rota 5!
 35 = Esconda um {0109:0000} no meio\nda ponte ao norte na Rota 6!
-36 = Esconda um {0109:0000} em frente à\nCelestial Tower na Rota 7!
+36 = Esconda um {0109:0000} em frente à\nTorre Celestial na Rota 7!
 37 = Esconda um {0109:0000} em frente à\nplaca na Rota 8!
 38 = Esconda um {0109:0000} em frente à\nlixeira na Rota 9!
 39 = Esconda um {0109:0000} em frente ao\ntrailer na Rota 11!

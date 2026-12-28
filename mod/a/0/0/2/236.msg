@@ -588,7 +588,7 @@
 588 = Esses misteriosos Pokémon evoluem\nquando recebem estímulo elétrico\nestando no mesmo lugar que Shelmet.
 589 = Voam em alta velocidade golpeando\ncom lanças pontudas. Mesmo em apuros,\nenfrentam os oponentes com bravura.
 590 = Atrai pessoas com seu padrão de Poké\nBall, soltando esporos venenosos. O\nmotivo do disfarce é um mistério.
-591 = Atrai a presa dançando e balançando\nos chapéus dos braços, que parecem\nPoké Balls, em movimento de vaivém.
+591 = Atrai a presa dançando e balançando\nos chapéus dos braços, que parecem\nPoké Bolas, em movimento de vaivém.
 592 = Envolve o corpo do oponente com os\nbraços finos como um véu e afunda\nno fundo do oceano.
 593 = Navios e tripulações que entram no\nhabitat de Jellicent: todos afundados,\ntodos perdidos, todos desaparecidos.
 594 = A membrana especial que envolve\nAlomomola é capaz de curar feridas.

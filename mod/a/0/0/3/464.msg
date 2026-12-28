@@ -5,6 +5,6 @@
 4 = Decidiu não comprar uma bebida.
 5 = Gostaria de comprar outra?
 6 = Água Fresca{BD03:0001}$200
-7 = Soda Pop{BD03:0001}$300
-8 = Lemonade{BD03:0001}$350
+7 = Refrigerante{BD03:0001}$300
+8 = Limonada{BD03:0001}$350
 9 = Cancelar

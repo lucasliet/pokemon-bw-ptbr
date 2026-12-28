@@ -1,6 +1,6 @@
-0 = {BD02}Partida Aleatória: Modo Livre
-1 = {BD02}Partida Aleatória: Modo de Classificação
-2 = {BD02}BATALHA SIMPLES
+0 = {BD02}Batalha Aleatória: Modo Livre
+1 = {BD02}Batalha Aleatória: Modo de Classificação
+2 = {BD02}BATALHA INDIVIDUAL
 3 = {BD02}BATALHA DUPLA
 4 = {BD02}BATALHA TRIPLA
 5 = {BD02}BATALHA DE ROTAÇÃO
@@ -14,7 +14,7 @@
 13 = {BD03:0000}{0204:0000}
 14 = {BD03:0000}Nº de derrotas:
 15 = {BD03:0000}{0204:0000}
-16 = {BD03:0000}{0201:0001} {0201:0002}, {0203:0000} - {0201:0004} {0201:0005}, {0203:0003}
+16 = {BD03:0000}{0201:0002}/{0201:0001}/{0203:0000} - {0201:0005}/{0201:0004}/{0203:0003}
 17 = Pokémon registrados
 18 = Pokémon registrados
 19 = Pokémon registrados
@@ -24,11 +24,11 @@
 23 = {0125:0000}
 24 = Recebendo dados...\nAguarde um momento.
 25 = Qual modo você vai desafiar?
-26 = O modo Livre da Partida Aleatória\nserá iniciado.{BE01}
+26 = O modo Livre da Batalha Aleatória\nserá iniciado.{BE01}
 27 = Livre
 28 = Classificação
 29 = Sair
-30 = Quer sair da Partida Aleatória?
+30 = Quer sair da Batalha Aleatória?
 31 = Sim
 32 = Não
 33 = Procurando seu inimigo...
@@ -37,9 +37,9 @@
 36 = Escolha seu Pokémon.
 37 = Enviando dados...\nNão desligue o console.
 38 = Quer continuar batalhando?
-39 = Quer sair da Partida Aleatória?
+39 = Quer sair da Batalha Aleatória?
 40 = Salvando...\nNão desligue o console.
-41 = O modo de avaliação da Partida\nAleatória será iniciado.{BE01}
+41 = O modo de avaliação da Batalha\nAleatória será iniciado.{BE01}
 42 = Aguardando o servidor...\nNão desligue o console.
 43 = Aguardando comunicação...\nAguarde um instante.
 44 = 

@@ -42,7 +42,7 @@
 45 = Missão
 46 = Teletransporte
 47 = Cancelar
-48 = Primeiro, atravesse uma ponte na\nEntralink, e vá até o mundo de alguém.{BE01}\nDeve haver alguém esperando\npor você lá.
+48 = Primeiro, atravesse uma ponte na\nConectamundos, e vá até o mundo de{BE00}\nalguém.{BE01}\nDeve haver alguém esperando por você lá.
 49 = Você escolheu uma missão!\nPara cumprir a missão,{BE00}\nencontre o aventureiro!{BE01}\nA localização do aventureiro é mostrada\nno mapa abaixo.{BE01}\nToque no lugar no mapa e você poderá\nse teletransportar até lá.{BE01}\nSiga o mapa, encontre o aventureiro\ne cumpra a missão!
 50 = Maravilhoso! Você concluiu a missão! Não\nesperava que chegasse tão longe...{BE01}\nSeu sucesso deu alegria ao Conectamundos,\ne a árvore cresceu um pouquinho.{BE01}\nUm poder misterioso se reunirá aqui\nconforme esta árvore crescer mais.{BE01}\nVocê pode receber este poder!{BE01}\nToque nesta árvore e tente\nreceber o poder misterioso...{BE00}\nPoder de Passe.
 51 = Ah, parece que você fracassou na missão.\nBem, ninguém é perfeito.{BE01}\nAtravesse a ponte e tente de novo!{BE01}\nA dica é olhar bem o mapa e\nencontrar o aventureiro.

@@ -1,4 +1,4 @@
-0 = Bronius: Quando eu vi você em Castelia,\nnão liguei para a sua existência.{BE01}\nAqui na Chargestone Cave,\no Ghetsis testou a sua capacidade...{BE01}\nMais uma vez, vamos testá-lo\npara descobrir o que você é.{BE01}\nEquipe Plasma, apareçam!{BE01}
+0 = Bronius: Quando eu vi você em Castelia,\nnão liguei para a sua existência.{BE01}\nAqui na Caverna Eletrorrocha,\no Ghetsis testou a sua capacidade...{BE01}\nMais uma vez, vamos testá-lo\npara descobrir o que você é.{BE01}\nEquipe Plasma, apareçam!{BE01}
 1 = Equipe Plasma: Bronius dos Sete Sábios,\neu vou derrubar esse pirralho!{BE01}
 2 = Equipe Plasma: Esse pirralho é de verdade!{BE01}
 3 = Equipe Plasma: Por sua causa, agora sou\nmembro ex-Equipe Plasma.{BE01}\nSer um ex não soa legal, não é?\nComo você vai me compensar por isso?{BE01}

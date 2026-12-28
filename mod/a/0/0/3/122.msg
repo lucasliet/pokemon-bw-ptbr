@@ -1,6 +1,6 @@
 0 = Wye: Oi!\nPor aqui, por favorzinho!{BE01}
-1 = Wye: Empolgante! Emocionante! Agitado!\nArrepiante! É o "Quiz Animado"!{BE01}\nO desafiante de hoje é... esta pessoa!{BE01}
-2 = Aha: Oi! Boas-vindas!{BE01}\nO "Quiz Animado" começa AGORA!{BE01}\nResponda a várias perguntas do quiz\ne veja seu cérebro ficar mais esperto!{BE01}\nVamos começar... com... uma pergunta!{BE01}
+1 = Wye: Empolgante! Emocionante! Agitado!\nArrepiante! É o “Quiz Animado”!{BE01}\nO desafiante de hoje é... esta pessoa!{BE01}
+2 = Aha: Oi! Boas-vindas!{BE01}\nO “Quiz Animado” começa AGORA!{BE01}\nResponda a várias perguntas do quiz\ne veja seu cérebro ficar mais esperto!{BE01}\nVamos começar... com... uma pergunta!{BE01}
 3 = Ditoh: Boa sorte!{BE01}
 4 = Aha: Uma pergunta!{BE01}
 5 = Wye: Minha nossa! É dificílima!\nSerá que o desafiante consegue responder?{BE01}
@@ -11,12 +11,12 @@
 10 = Aha: Uhu!\nEstá c-e-r-t-o!{BE01}
 11 = Wye: Mandou bem! É isso aí!{BE01}
 12 = Ditoh: Isso! Isso! Que disposição!{BE01}
-13 = Aha: Parabéns!{BE01}\nAgora, isto sim é um prêmio.\nÉ um Antidote!{BE01}
+13 = Aha: Parabéns!{BE01}\nAgora, isto sim é um prêmio.\nÉ um Antídoto!{BE01}
 14 = Aha: Ah, não. Que pena!\nNão está certo, você errou!{BE01}
 15 = Wye: Ah... que tristeza...{BE01}
 16 = Ditoh: Que disposição!\nQue ânimo! Que ânimo!{BE01}
-17 = Aha: Isso, que ânimo!{BE01}\nAqui está... Leve esta lembrança.\nÉ um Parlyz Heal!{BE01}
-18 = Wye: Empolgante! Emocionante! Agitado!\nArrepiante! Esse é o "Quiz Animado"!{BE01}\nAté amanhã!
+17 = Aha: Isso, que ânimo!{BE01}\nAqui está... Leve esta lembrança.\nÉ um Cura Paralisia!{BE01}
+18 = Wye: Empolgante! Emocionante! Agitado!\nArrepiante! Esse é o “Quiz Animado”!{BE01}\nAté amanhã!
 19 = Aha: Você gosta de programas de quiz?
 20 = Wye: Quero aparecer na TV logo!
 21 = Ditoh: Âââââââânimo!
@@ -67,7 +67,7 @@
 66 = Dica!\nNão é Beleza!{BE01}
 67 = Dica!\nNão é do espaço!{BE01}
 68 = Dica!\nNão é um Pokémon Raio!{BE01}
-69 = Dica!\nFica em Chargestone Cave!{BE01}
+69 = Dica!\nFica em Caverna Eletrorrocha!{BE01}
 70 = Dica!\nÉ parcialmente do tipo Voador!{BE01}
 71 = Dica!\nÉ um Pokémon bem pequeno!{BE01}
 72 = Dica!\nPesa cerca de 15 kg!{BE01}

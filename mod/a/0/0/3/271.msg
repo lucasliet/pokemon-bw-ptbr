@@ -63,5 +63,5 @@
 76 = Fruta Pecha
 77 = Fruta Chesto
 78 = Você vai servir o sanduíche de\n{0109:0000} para este cliente?
-79 = Village Bridge
-80 = Restaurante Village Bridge Os sanduíches\nVillage são nossa especialidade!
+79 = Ponte da Vila
+80 = Restaurante Ponte da Vila Os sanduíches\nVillage são nossa especialidade!

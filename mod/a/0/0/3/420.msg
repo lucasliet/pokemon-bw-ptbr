@@ -1,4 +1,4 @@
-0 = Treinador Pokémon.{BE01}\nO brilho nos seus olhos...\nSinto a sua bondade com os Pokémon!{BE01}\nJá decidi! Vou confiar a você o Ovo\nque encontrei no Relic Castle!{BE01}\nGostaria de receber este\nOvo Pokémon e cuidar dele?
+0 = Treinador Pokémon.{BE01}\nO brilho nos seus olhos...\nSinto a sua bondade com os Pokémon!{BE01}\nJá decidi! Vou confiar a você o Ovo\nque encontrei no Castelo da Relíquia!{BE01}\nGostaria de receber este\nOvo Pokémon e cuidar dele?
 1 = Gostaria de receber este\nOvo Pokémon e cuidar dele?
 2 = Agradeço pela consideração, mas você\nnão pode levar o Ovo agora porque{BE00}\nsua equipe está cheia.
 3 = Bem, a decisão é sua.

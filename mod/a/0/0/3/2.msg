@@ -8,7 +8,7 @@
 8 = Os prédios refletidos nos meus óculos\nsão tão deslumbrantes que fico tonta!
 9 = Dave: E aí! Você tá bombando, hein!\nBora ter uma batalha Pokémon{BE00}\npra ver quem tá mais bombando!{BE01}
 10 = Ninguém tá mais bombando do que você!\nVocê pode andar com todos os durões!
-11 = A vida de durão na cidade é\num pouco demais.{BE01}\nWhite Forest está ficando melhor\na cada dia.
+11 = A vida de durão na cidade é\num pouco demais.{BE01}\nFloresta Branca está ficando melhor\na cada dia.
 12 = Esta cidade é grande e durona, assim\ncomo eu! O que acha de mim agora? Estou{BE00}\nbombando ao máximo que dá! Não é?
 13 = Britney: Ei, você aí do outro lado!\nVamos ter uma batalha Pokémon comigo!{BE01}\nTraga um monte de Pokémon fofinhos, tá?{BE01}
 14 = Uau, o que foi isso?!{BE01}\nVocê é muito forte!\nNão tem a menor chance de eu acompanhar!
@@ -17,7 +17,7 @@
 17 = Robbie: Na Cidade Preta, meu ritmo\nestá a mil! E na batalha,{BE00}\nnunca vou perder!{BE01}
 18 = Ah, agora estou sem embalo.\nMas vou recuperar meu embalo, então{BE00}\nvamos batalhar de novo qualquer hora!
 19 = Aaah! Acabei caindo na rotina!\nQuero descansar na Floresta Branca!
-20 = Em constante desenvolvimento.\nBlack City muda a cada dia!{BE00}\nAdoro isso neste lugar!
+20 = Em constante desenvolvimento.\nCidade Preta muda a cada dia!{BE00}\nAdoro isso neste lugar!
 21 = Miki: Oi!\nSou fã de começos repentinos!{BE01}\nVamos direto para a batalha Pokémon!{BE01}
 22 = Nossa. Já perdi?\nFinais repentinos, não sou muito fã!
 23 = É movimentado e barulhento demais,\no que deixa alguém lenta como eu{BE00}\ntonta. Quero relaxar na Floresta Branca.
@@ -40,7 +40,7 @@
 40 = A grandiosidade desta cidade\ndá um tempero à minha vida!
 41 = Marie: Respire fundo, bem fundo, antes da\nbatalha. Quando sua mente estiver limpa,{BE00}\na batalha pode começar!{BE01}
 42 = Pensei demais nas coisas e perdi...{BE01}\nÀs vezes, agir só no instinto\npode ser melhor.
-43 = Eu estava trabalhando no meu artigo,\nmas agora estou com bloqueio criativo.{BE01}\nQuem sabe respirar um ar fresco na\nWhite Forest clareie minha mente.
+43 = Eu estava trabalhando no meu artigo,\nmas agora estou com bloqueio criativo.{BE01}\nQuem sabe respirar um ar fresco na\nFloresta Branca clareie minha mente.
 44 = A Cidade Preta é muito empolgante, e\nsempre acontece tanta coisa. Me dá muitas{BE00}\nideias!
 45 = Lena: Desde que comecei minha jornada como\nTreinadora Pokémon, não perdi{BE00}\nmuitas batalhas.{BE01}\nVocê consegue me fazer perder?{BE01}
 46 = Ah. Eu realmente perdi, não foi...?\nÉ estranho. Normalmente sou calma,{BE00}\nmas agora estou um pouco frustrada.
@@ -69,11 +69,11 @@
 69 = Gene: Não consigo lembrar quantos\nPokémon já encontrei...{BE01}\nPor que não testa seus poderes\ncontra alguém como eu?{BE01}
 70 = Hmmm... Ainda tenho um longo caminho a\npercorrer como Treinador.
 71 = Quero conhecer mais Pokémon\nno meu dia a dia.
-72 = Você pode batalhar cada vez mais\ne testar seu poder aqui!{BE00}\nBlack City é uma cidade incrível!
+72 = Você pode batalhar cada vez mais\ne testar seu poder aqui!{BE00}\nCidade Preta é uma cidade incrível!
 73 = Piper: Lute com eficiência e sem\ndesperdício! Esse é o meu lema!{BE01}
 74 = Seu estilo de luta eficiente\né realmente maravilhoso!
 75 = Talvez haja mais na vida\ndo que eficiência...
-76 = Eficiência é tudo nas batalhas\ne nos negócios.{BE01}\nBlack City é eficiente.\nGosto disso num lugar!
+76 = Eficiência é tudo nas batalhas\ne nos negócios.{BE01}\nCidade Preta é eficiente.\nGosto disso num lugar!
 77 = Miho: Eu sou adorável, e meu Pokémon\ntambém! Acha que pode ganhar de nós?{BE01}
 78 = Como podemos perder sendo tão fofos?
 79 = Tenho pensado ultimamente que seria\nmelhor para mim e meu Pokémon voltar{BE00}\npara a natureza...

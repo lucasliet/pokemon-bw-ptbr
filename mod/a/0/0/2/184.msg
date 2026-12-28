@@ -25,7 +25,7 @@
 24 = ...Hihi. Eu confio nos meus cálculos\ne na minha análise.
 25 = Heheh. Exatamente como planejei...\nNão pretendo perder.
 26 = Ohhhh... Cálculos e análises\nnão são páreos para a coincidência...
-27 = Logo teremos uma batalha Pokémon.\nNo mínimo, vamos dizer 'olá'!
+27 = Logo teremos uma batalha Pokémon.\nNo mínimo, vamos dizer ‘olá’!
 28 = Poderia ter sido melhor,\nmas agradeço muito.
 29 = Estou quase chorando de frustração,\nmas agradeço mesmo assim.
 30 = Estudo todo santo dia...\nEntão vou tirar um tempo pra relaxar.
@@ -66,7 +66,7 @@
 65 = Seu gosto para Pokémon é péssimo,\nmas você é um Treinador de primeira!
 66 = Desculpa--eu menti.\nNão sou uma garota rica.
 67 = Todo mundo prestava mais atenção em mim\nquando eu fingia ser rica.
-68 = A verdade é que eu sou apenas filha\nde um Clerk {U+246D}.
+68 = A verdade é que eu sou apenas filha\nde um Funcionário {U+246D}.
 69 = Ahaha...
 70 = Ahahaha...
 71 = Argh...
@@ -97,7 +97,7 @@
 96 = Lalalá... Lalalá...\nEu sou um solitário...
 97 = Lalalá... Lalalá...\nFlutuando como nuvens...
 98 = Lalalá... Lalalá...\nAté eu te ver de novo...
-99 = Eu não sou um Backpacker qualquer,\npois sou recém-casado.
+99 = Eu não sou um Mochileiro qualquer,\npois sou recém-casado.
 100 = Pois minha esposa e eu estamos sem grana,\npegando carona na lua de mel.
 101 = Essa viagem é a nossa lua de mel!\nMas eu me afastei da minha esposa...
 102 = Estou no meio da minha viagem sem grana.\nEla tem seu próprio charme.
@@ -265,8 +265,8 @@
 264 = A diversão acabou.\nHora de acordar!
 265 = O fim sempre chega de surpresa.
 266 = Você está muito enganado se\nacha que pode sonhar para sempre.
-267 = Desisto! Não é bom o bastante.\nUma Bicycle não é desafio suficiente.
-268 = Uma Bicycle não me satisfaz.\nVou me juntar aos Bikers!
+267 = Desisto! Não é bom o bastante.\nUma Bicicleta não é desafio suficiente.
+268 = Uma Bicicleta não me satisfaz.\nVou me juntar aos Motoqueiros!
 269 = Mais rápido!! Eu quero uma velocidade que\nninguém consiga superar!
 270 = Não vou me render a você.\nVocê não passa de um pivete!
 271 = Não perco pra pirralhos!\nVou lutar até o dia da minha morte!
@@ -311,7 +311,7 @@
 310 = Hum... Como Treinador, você está\nno nível de uma criança da pré-escola.
 311 = Hum... Como Treinador, você está\nno nível de um fã de Pokémon.
 312 = Dá para aprender muito com mulheres\nmaduras, como sabedoria e boas maneiras.
-313 = Uhuu! O charme da socialite\nfez você desmaiar?
+313 = Uhuu! O charme da dama da sociedade\nfez você desmaiar?
 314 = Você gostou da batalha comigo?
 315 = Oh-ho! Vamos travar uma batalha\núnica e elegante.
 316 = Ah-ha! Eu não estava confiante,\nmas esta é uma surpresa encantadora.
@@ -439,7 +439,7 @@
 438 = Ei, você! Não mexa comigo,\nou eu destruo seu Pokémon!
 439 = Achei que você me causaria problemas,\nmas que golpe fracote!
 440 = Como perdi pra um golpe tão fraco?\nAh, isso me tira do sério!
-441 = Meu pai e minha mãe são Veteran,\nmas eu sou um fracasso...
+441 = Meu pai e minha mãe são Veteranos,\nmas eu sou um fracasso...
 442 = Será que meus pais ficarão tristes\nao verem que virei um Brigão?
 443 = Não posso ser como meu pai e minha mãe.\nEntão vou viver como um Roughneck.
 444 = Meu parceiro virou poeira,\nmas o Pokémon dele agora é meu Pokémon.
@@ -448,8 +448,8 @@
 447 = Não sei falar direito...\nEntão minha moto fala por mim...
 448 = Zuuuuum! Zum vuuush!\nZuuuuum! Zum zam!
 449 = Vrum! Vrum! Vrum!\nVruuuuuuum! Vrum!
-450 = Certo! Está pronto?\nNão mexa com um Biker!
-451 = Sou um Biker, então sou mais obcecado\npor velocidade do que qualquer um!!
+450 = Certo! Está pronto?\nNão mexa com um Motoqueiro!
+451 = Sou um Motoqueiro, então sou mais obcecado\npor velocidade do que qualquer um!!
 452 = A verdade é que somos bons moços.\nNão conseguimos fazer nada de ruim!
 453 = Como massa crua,\nmeus Pokémon são grudentos!
 454 = Agora você está preso, né?
@@ -464,11 +464,11 @@
 463 = Haaa ha ha! Hã?\nO que foi? Vamos rir!
 464 = Ria de mim, infeliz, que perdi pra\nvocê, tão incrível. Ria e se sinta melhor.
 465 = Acha que pode ganhar de mim?\nTalvez não seja tão fácil quanto pensa.
-466 = Não me subestime só porque\nsou um Harlequin.
+466 = Não me subestime só porque\nsou um Arlequim.
 467 = Não. Isso não pode estar acontecendo.\nVocê não é uma pessoa comum.
 468 = Observe minha bela mágica Pokémon!\nPor favor, preste bastante atenção!
 469 = Sei alguns truques e artimanhas,\nporque isso é mágica.
-470 = Truques e mágica são o meu ganha-pão.\nQualquer Harlequin conhece o seu valor!
+470 = Truques e mágica são o meu ganha-pão.\nQualquer Arlequim conhece o seu valor!
 471 = Conversas tediosas são desnecessárias...\nEu simplesmente vou te quebrar...
 472 = Quê? Você já está quebrado?
 473 = Ugh, estou quebrado...
@@ -514,9 +514,9 @@
 513 = Vruum, vruum, vruum, fuuuush!
 514 = Trim-trim! Dim-dim!
 515 = Bam!
-516 = Este é o último modelo, edição limitada,\numa Bicycle de fibra de carbono.
+516 = Este é o último modelo, edição limitada,\numa Bicicleta de fibra de carbono.
 517 = Quando se tem boas ferramentas,\na gente se sente bem melhor.
-518 = Não! Por favor, não toque na minha Bicycle.\nVocê vai enchê-la de digitais imundas.
+518 = Não! Por favor, não toque na minha Bicicleta.\nVocê vai enchê-la de digitais imundas.
 519 = Velocidade é a chave numa batalha!\nAcelera! Acelera! Acelera!
 520 = Comparando o que eu sinto agora a uma\ncorrida, é como cruzar a linha de chegada!
 521 = Não aguento mais suas bobagens!\nVou voltar para a casa da minha mãe.
@@ -596,7 +596,7 @@
 595 = Viu só? Dominado!!
 596 = Você! Quem é você?!\nSabe quem eu sou?
 597 = Estou no topo do mundo! Sou um homem\nque sempre quer chegar em primeiro.
-598 = Lembre-se disso! Minhas palavras favoritas\nsão "no topo do mundo."
+598 = Lembre-se disso! Minhas palavras favoritas\nsão “no topo do mundo.”
 599 = Você. Muito bem!\nAté a próxima! Vou me lembrar disso!
 600 = Não vou recuar, perder ou fracassar!\nNenhuma derrota para um Funcionário {U+246D}.
 601 = Hã-hã!
@@ -822,7 +822,7 @@
 821 = Tá bom, tá bom, já entendi...\nVamos encerrar por hoje.
 822 = Tudo bem ter rodinhas.\nTudo bem se a minha Bike não acelerar.
 823 = Tudo bem seguir o seu próprio caminho.\nUm dia você vai alcançar o seu objetivo.
-824 = Tudo bem perder.\nTudo bem, porque você tem uma Bicycle.
+824 = Tudo bem perder.\nTudo bem, porque você tem uma Bicicleta.
 825 = Você nem vai chegar a ver\nos golpes dos meus Pokémon.
 826 = Você é lento, né?
 827 = Você é bem rápido!\nAliás, quem é você?

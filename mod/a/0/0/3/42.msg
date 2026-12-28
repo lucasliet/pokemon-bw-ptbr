@@ -1,7 +1,7 @@
-0 = Olá! Gostaria de ir a Unity Tower?
+0 = Olá! Gostaria de ir a Torre União?
 1 = As pessoas são bem diferentes,\ndependendo de onde vivem.{BE01}\nÉ meio surpreendente que regras e\nmodos de pensar mudem só porque{BE00}\nos lugares onde vivemos são diferentes!
 2 = Uma pessoa vai embarcar!\nPor favor, suba a bordo!{BE01}
-3 = Unity Tower é um lugar onde Treinadores\nde todo o mundo se reúnem!{BE01}\nSe tiver amigos que moram longe,\ntalvez possa ter um reencontro feliz!{BE01}
+3 = Torre União é um lugar onde Treinadores\nde todo o mundo se reúnem!{BE01}\nSe tiver amigos que moram longe,\ntalvez possa ter um reencontro feliz!{BE01}
 4 = Volte sempre!
 5 = Sim
 6 = Não

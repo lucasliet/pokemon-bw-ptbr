@@ -16,7 +16,7 @@
 15 = Os Pokémon deste policial não\nconseguiram enfrentá-los!{BE00}\nMaldita Equipe Plasma!
 16 = Fico muito feliz que exista um Treinador\nforte como você por aqui!
 17 = Ultimamente, tenho ficado entediado porque\no número de turistas diminuiu.
-18 = Há duzentos anos, uma família riquíssima\ncomprou esta ilha e a chamou de{BE00}\nLiberty Garden.{BE01}\nEra um lugar onde pessoas e Pokémon\npodiam viver em liberdade.
+18 = Há duzentos anos, uma família riquíssima\ncomprou esta ilha e a chamou de{BE00}\nJardim da Liberdade.{BE01}\nEra um lugar onde pessoas e Pokémon\npodiam viver em liberdade.
 19 = Cais 2 Para embarcar no barco\nde passeio, vá ao Cais 1.
 20 = Este farol brilha com a luz\nda liberdade.{BE01}\nSó pessoas autorizadas podem entrar.
 21 = Meus colegas policiais vieram correndo\npara cá de barco!{BE01}\nGraças a eles, prendemos\nesses bandidos!

@@ -17,7 +17,7 @@
 16 = A Sincronia de Jogo ficou sem energia.\nLevará um dia para recarregá-la.
 17 = Este Pokémon ainda não está sonhando.
 18 = 
-19 = Não há Pokémon no seu PC que possam\nser enviados ao Pokémon Dream World.
+19 = Não há Pokémon no seu PC que possam\nser enviados ao Mundo dos Sonhos Pokémon.
 20 = Este Pokémon está sonhando.
 21 = Você ainda não recebeu os\nRestos de Sonho da última vez.{BE01}\nVocê os perderá se acordar este Pokémon\npara receber novos Restos de Sonho.{BE01}\nTudo bem acordar este Pokémon?
 22 = {0102:0000} ganhou\n{0201:0001} nível(is).
@@ -40,7 +40,7 @@
 39 = Ocorreu um erro no servidor.\nTente novamente.\n\nSe isso não resolver o problema,\nconsulte a seção “Solução de Problemas”\ndo Manual de Instruções.\n\nCódigo de erro: 13210
 40 = O servidor está com alto\nvolume de acessos.\nNão foi possível conectar.\nAguarde um pouco e tente novamente.\n\nCódigo de erro: 13211
 41 = O servidor está em manutenção.\nVocê pode consultar os detalhes\nno site do Pokémon Global Link.\nhttp://www.pokemon-gl.com\n\nCódigo de erro: 13212
-42 = Você pode deixar seu Pokémon brincar\nno Pokémon Dream World pela Internet.
+42 = Você pode deixar seu Pokémon brincar\nno Mundo dos Sonhos Pokémon pela Internet.
 43 = Você precisa ajustar\nas opções da Sincronia de Jogo\npara jogar no Mundo dos Sonhos Pokémon.
 44 = Leia o Manual de Instruções\npara ver as opções da Sincronia de Jogo.
 45 = {0102:0000} acordou!

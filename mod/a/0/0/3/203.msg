@@ -1,7 +1,7 @@
 0 = ...{BE01}\n...Venha.{BE01}
 1 = ...{BE01}\nMeu senhor N, trouxemos quem\nvocê queria.{BE01}
 2 = N: {BE09:0001}Ah, sim.{BE01}\nAquele foi a Tríade das Sombras.\nGhetsis os recrutou para a Equipe Plasma.{BE01}\nAo que parece, foram eles que\nprepararam o ninho de Galvantula{BE00}\nna entrada da caverna.{BE09:0000}{BE01}
-3 = N: {BE09:0001}Chargestone Cave...\nGosto deste lugar.{BE01}\nFórmulas expressam a eletricidade e\nsua conexão com os Pokémon...{BE01}\nSe as pessoas não existissem,\neste seria um lugar ideal.{BE01}\nFalo sério: foi você quem escolheram.\nSurpresa ouvir isso de mim?{BE09:0000}
+3 = N: {BE09:0001}Caverna Eletrorrocha...\nGosto deste lugar.{BE01}\nFórmulas expressam a eletricidade e\nsua conexão com os Pokémon...{BE01}\nSe as pessoas não existissem,\neste seria um lugar ideal.{BE01}\nFalo sério: foi você quem escolheram.\nSurpresa ouvir isso de mim?{BE09:0000}
 4 = {BE09:0001}Claro.\nUma notícia dessas deveria surpreender.{BE09:0000}{BE01}
 5 = {BE09:0001}Hmpf.{BE01}\nSe não entende o que isso\nsignifica, não vai se surpreender.{BE09:0000}{BE01}
 6 = {BE09:0001}Contei a Ghetsis sobre você\ne seus amigos.{BE01}\nDepois disso, ele usou a Tríade das Sombras\npara investigar sobre vocês.{BE01}\nCheren busca o ideal da força.{BE01}\nPobre Bianca, encarou a triste verdade\nde que nem todos ficam mais fortes.{BE01}\nE você não pende para lado nenhum--\numa presença mais neutra.{BE00}\nO que parece ser uma coisa boa.{BE01}\nA Equipe Plasma estará esperando adiante.{BE01}\nGhetsis quer ver que tipo de\nTreinador Pokémon você realmente é.{BE09:0000}{BE01}
@@ -12,7 +12,7 @@
 11 = Professora Juniper: Olá!\nComo vai, {0100:0000}?{BE01}
 12 = Este lugar está sempre carregado com\nmuita eletricidade que os Pokémon adoram!{BE01}\nAs cargas elétricas reagem de uma pedra\npara outra, e é por isso que{BE00}\nalgumas pedras ficam flutuando!{BE01}\nMas nem todas podem ser empurradas.{BE01}
 13 = Meu pai pediu para eu pesquisar Klink,\num Pokémon que parece uma engrenagem,{BE00}\npois estudo a origem dos Pokémon{BE00}\ne a época em que surgiram.{BE01}\nEle sabe conseguir o que quer dos\noutros, mas eu já tinha interesse{BE00}\nnisso mesmo, então é bem divertido!{BE01}\nAh, é! {0100:0000}, isto é pra você!{BE01}
-14 = Professora Juniper: Dar esse Lucky Egg\npara um Pokémon segurar aumenta bastante{BE00}\na quantidade de Pontos de Exp.{BE00}\nrecebidos em batalha!{BE01}\nTer Pokémon fortes facilita muito\npreencher as páginas da sua Pokédex!
+14 = Professora Juniper: Dar esse Ovo da Sorte\npara um Pokémon segurar aumenta bastante{BE00}\na quantidade de Pontos de Exp.{BE00}\nrecebidos em batalha!{BE01}\nTer Pokémon fortes facilita muito\npreencher as páginas da sua Pokédex!
 15 = Professora Juniper: {0100:0000}!\nEstá trabalhando na sua Pokédex?{BE01}\nContinue encontrando vários Pokémon\npara preencher todas essas páginas!
 16 = Bianca: Sou guarda-costas da professora!{BE01}\nBom, acho que nem precisa, mas é bom\nproteger as coisas importantes!
 17 = Professora Juniper: Olá!\nEncontrou alguma coisa?{BE01}\nAcho que já estamos quase\nterminando de coletar dados.{BE01}

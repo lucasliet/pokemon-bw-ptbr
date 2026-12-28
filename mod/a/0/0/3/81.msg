@@ -91,7 +91,7 @@
 90 = Encontrei isto enquanto limpava.\nPode ficar, se quiser.{BE01}
 91 = Ah, não precisa agradecer!\nAfinal, eu só encontrei isso no lixo.{BE01}\nNão entendo. Ultimamente, muita\ngente tem jogado fora{BE00}\ncoisas em perfeito estado.
 92 = Embora eu seja um Zelador, tenho muita\nconfiança nas minhas habilidades!
-93 = Muito bem! Saque suas Poké Balls!\nAgora é hora de batalhar!
+93 = Muito bem! Saque suas Poké Bolas!\nAgora é hora de batalhar!
 94 = Você também gosta de batalhas!
 95 = Não acredito que um Veterano como eu\nfoi se meter numa enrascada dessas.{BE01}\nOnde raios os Treinadores\ndaqui andam treinando?
 96 = Como vai, Treinador?\nO cansaço já está começando a bater?

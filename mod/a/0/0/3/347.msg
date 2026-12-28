@@ -16,7 +16,7 @@
 26 = {0102:0000} lembrou o golpe esquecido\n{0107:0001}!{BE01}
 27 = Desistir de fazer o Pokémon\nlembrar {0107:0001}?
 28 = {0102:0000} não lembrou o\ngolpe {0107:0001}.{BE01}
-29 = {0100:0000} entregou uma\nHeart Scale em troca.
+29 = {0100:0000} entregou uma\nEscama de Coração em troca.
 30 = Tudo bem esquecer o\ngolpe {0107:0000}?
 31 = Me chamam de Lembradora de Golpes.{BE01}\nEu conheço todos os golpes que os Pokémon\naprendem ao subir de nível.{BE01}\nE posso fazer os Pokémon\nlembrarem esses golpes!{BE01}\nSe você me trouxer uma Escama de Coração,\neu faço um Pokémon lembrar de um golpe.{BE01}
 32 = Um golpe deve ser lembrado?

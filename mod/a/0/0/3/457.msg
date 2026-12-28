@@ -16,7 +16,7 @@
 15 = Este vagão é um Trem Múltiplo! Poucos\nvagões deste modelo foram produzidos.
 16 = Este vagão é de um Super Trem Múltiplo!\nÉ o modelo de vagão mais recente!
 17 = Este vagão é um Trem Wi-Fi!\nÉ o trem-bala de longa distância{BE00}\nmais rápido do Metrô de Batalha!
-18 = Como você sabe, este é um trem local para\nAnville Town! Não é uma gracinha?
+18 = Como você sabe, este é um trem local para\nCidade de Anville! Não é uma gracinha?
 19 = Este vagão é do tipo que circulava\nhá muito tempo.
 20 = Este vagão é de um trem novo\nque vai circular no futuro!
 21 = Eu consigo ver!\nConsigo ver direitinho!{BE01}\nEssa curva linda e suave! Ah, queria\npoder esticar a mão e tocar nela!
@@ -31,7 +31,7 @@
 30 = Comparado aos vagões atuais, ele\ntem mais peças, então ouvi dizer que{BE00}\nera difícil de construir.
 31 = Uau! Muito legal! Legal demais!\nO motor mais moderno cospe fogo!
 32 = Consigo ver tão claramente! Mas não posso\ntocar no Trem Hiperveloz!{BE01}\nIsso sim é hipertecnologia!{BE01}\nComo você vê, nós, engenheiros,\nvivemos sonhando com o dia em que{BE00}\nesses sonhos virarão realidade!{BE01}
-33 = Você conhece Tubeline Bridge?{BE01}\nO trem que passa por ela é\neste Trem Individual.{BE01}
+33 = Você conhece Ponte Ferroviária?{BE01}\nO trem que passa por ela é\neste Trem Individual.{BE01}
 34 = Os trens mais novos precisam ser\nconstruídos para serem funcionais e, ao{BE00}\nmesmo tempo, ecologicamente corretos.{BE01}\nComparados aos do passado, eles\nmelhoraram muito.{BE01}
 35 = O número de peças influencia\no orçamento e o tempo de construção.{BE01}\nO design aerodinâmico e bonito\ndo Trem Duplo ainda é valorizado hoje.{BE01}
 36 = Ele usa o mesmo vagão\nde um Super Trem Individual.{BE01}\nA única diferença é a aparência.{BE01}\nÉ um vagão magnífico que entrará\npara a história do Metrô de Batalha!{BE01}

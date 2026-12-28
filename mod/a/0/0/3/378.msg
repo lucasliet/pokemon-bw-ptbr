@@ -1,4 +1,4 @@
-0 = {0102:0000} parece querer sair da\nPoké Ball!{BE01}\nQuer deixá-lo sair?
+0 = {0102:0000} parece querer sair da\nPoké Bola!{BE01}\nQuer deixá-lo sair?
 1 = A Poké Bola parou de se mexer...
 2 = {0102:0000} saiu pulando!{BE01}
 3 = Uau! Esse Pokémon! Não pode ser...{BE01}\nUma juba vermelha brilhante... e uma cauda\nexuberante... e um chifre único e nobre!{BE01}\nÉ exatamente igual à antiga lenda!{BE01}

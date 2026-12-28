@@ -1,3 +1,3 @@
 0 = Ah! Você é o Treinador Pokémon\nque encontrei na entrada!{BE01}\nChegou até aqui. Isso significa\nque deve ser muito forte.{BE01}\nEstá preparado para enfrentar a pessoa\nmais forte deste prédio?{BE01}\nVocê vai mesmo enfrentar o presidente?{BE01}\nEntão, chegou a hora. Sou eu mesmo!\nAceito seu desafio!{BE01}
 1 = Eu me disfarço de faxineiro porque\ngosto de saber que tipos de Treinadores{BE00}\nvêm aqui.{BE01}\nMe diverti muito batalhando com você.{BE01}\nIsto é um símbolo da minha admiração.\nPor favor, aceite!{BE01}
-2 = Um Pokémon segurando uma Exp. Share ganha\nparte dos Pontos de Exp. de cada{BE00}\nbatalha, mesmo sem participar.{BE01}\nIsso mesmo! Pode ser útil\npara criar Pokémon fracos.
+2 = Um Pokémon segurando uma Partilha Exp.\nganha parte dos Pontos de Exp. de cada{BE00}\nbatalha, mesmo sem participar.{BE01}\nIsso mesmo! Pode ser útil para criar\nPokémon fracos.

@@ -56,7 +56,7 @@
 56 = Charme Fofo
 57 = Mais
 58 = Menos
-59 = Previsão
+59 = Previsão Clima
 60 = Viscosidade
 61 = Muda de Pele
 62 = Tenacidade

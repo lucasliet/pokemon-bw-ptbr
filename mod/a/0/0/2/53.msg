@@ -52,7 +52,7 @@
 51 = Aumenta levemente o PP máximo de um\ngolpe selecionado que tenha sido\naprendido pelo Pokémon alvo.
 52 = Uma bebida nutritiva para Pokémon.\nAumenta o status base de Def. Esp.\n(Defesa Especial) de um único Pokémon.
 53 = Aumenta ao máximo o PP máximo de um\ngolpe selecionado que tenha sido\naprendido pelo Pokémon alvo.
-54 = Especialidade oculta do Old Chateau.\nCura todos os problemas de\nstatus de um único Pokémon.
+54 = Especialidade oculta do Antigo Castelo.\nCura todos os problemas de\nstatus de um único Pokémon.
 55 = Um item que impede a redução de\natributos entre os Pokémon da equipe do\nTreinador por cinco turnos após o uso.
 56 = Aumenta muito a chance de acerto\ncrítico. Só pode ser usado uma vez e\nperde o efeito se o Pokémon sair.
 57 = Um item que aumenta o Ataque de um\nPokémon em batalha. O efeito acaba se o\nPokémon for retirado.
@@ -132,7 +132,7 @@
 131 = 
 132 = 
 133 = 
-134 = Chocolate bem doce.  \nRestaura os PS de um Pokémon\npor apenas 20 pontos.
+134 = Chocolate bem doce.\nRestaura os PS de um Pokémon\npor apenas 20 pontos.
 135 = Um orbe que brilha intensamente, para\nDialga segurar. Aumenta o poder\ndos golpes de Dragão e Aço.
 136 = Um orbe que reluz lindamente, para\nPalkia segurar. Aumenta o poder\ndos golpes de Dragão e Água.
 137 = Papel de carta para\nsaudações de apresentação. Deixe\num Pokémon segurá-lo para entregar.
@@ -432,9 +432,9 @@
 431 = Ferramenta que pode procurar Pokémon\nescondidos na grama. Sua bateria é\nrecarregada conforme você anda.
 432 = Um cartão que mostra os Pontos\nde Batalha que você conquistou.\n
 433 = Um caderno que registra o dia a dia\nda sua aventura até agora.\n
-434 = Um estojo para guardar Selos que podem\nser aplicados nas cápsulas\ndas Poké Balls.
+434 = Um estojo para guardar Selos que podem\nser aplicados nas cápsulas\ndas Poké Bolas.
 435 = Estojo lindo para guardar adereços\ncoloridos para Pokémon usar em musical.
-436 = Uma bolsinha que pode guardar dez Selos\npara decorar Poké Balls.
+436 = Uma bolsinha que pode guardar dez Selos\npara decorar Poké Bolas.
 437 = Um bloco de notas prático usado para\nregistrar amigos, Códigos de Amigo,\ne manter um registro das suas partidas.
 438 = Chave grande para operar as portas\ndo Valley Windworks no cânion. Usada\npor um Recruta da Equipe Galáctica.
 439 = Antigo amuleto da sorte feito de ossos\nde Pokémon, para ser levado ao ancião\nde Celestic Town.
@@ -448,7 +448,7 @@
 447 = Vara de pescar incrível e avançada.\nUse-a perto de qualquer corpo d'água\npara pescar Pokémon selvagens da água.
 448 = Um regador em forma de Psyduck.\nAjuda as bagas plantadas em terra\nmacia a crescerem com saúde.
 449 = Um estojo para guardar Poffins\nfeitos de bagas.\n
-450 = Uma Bicycle dobrável que permite\nandar muito mais rápido do que\ncom os Running Shoes.
+450 = Uma Bicicleta dobrável que permite\nandar muito mais rápido do que\ncom os Tênis de Corrida.
 451 = A chave de uma suíte do hotel de\nluxo à beira de um lago. Por algum\nmotivo estranho, costuma sumir.
 452 = Uma carta do Prof. Oak.\nNela está um pedido para você ir\naté a Rota 224.
 453 = Uma pena que brilha como a lua.\nDizem que possui o poder de\ndissipar pesadelos.
@@ -475,7 +475,7 @@
 474 = Um sino antiquado que emite um\ntoque suave.
 475 = Um cartão magnético que abre um\nportão na Radio Tower.
 476 = Uma chave que abre uma porta no\nGoldenrod Tunnel.
-477 = Um frasco usado para regar as\nplantas nos Berry Pots.
+477 = Um frasco usado para regar as\nplantas nos Vasos de Frutas.
 478 = Uma escama do Gyarados vermelho.\nBrilha em vermelho como uma chama.
 479 = O boneco de Mime Jr. que a Copycat\nperdeu.
 480 = O bilhete necessário para andar no\nMagnet Train. Permite viajar quando\ne quanto quiser.
@@ -572,7 +572,7 @@
 571 = Embora seja uma pena bonita, é apenas\numa pena comum e não tem efeito\nnenhum em Pokémon.
 572 = Um fóssil de um Pokémon antigo que\nvivia no mar em tempos remotos.\nParece ser parte de suas costas.
 573 = Um fóssil de um Pokémon antigo que\nvoava pelo céu em tempos remotos.\nParece ser parte de sua asa.
-574 = Passe especial para o Liberty Garden.\nEmbarque no navio na Cidade de Castelia.
+574 = Passe especial para o Jardim da\nLiberdade. Embarque em Castelia.
 575 = Um orbe misterioso com o poder de\nUnova, usado para gerar Poderes\nde Passe.
 576 = Uma Poké Bola especial que surge na\nFloresta Conectárvore. Captura\nqualquer Pokémon.
 577 = Um item que atrai Pokémon. Use-o\npara fugir de qualquer batalha contra\num Pokémon selvagem.

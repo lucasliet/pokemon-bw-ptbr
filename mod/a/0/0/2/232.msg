@@ -7,7 +7,7 @@
 6 = Nenhum ponto de acesso\ncompatível no alcance. Verifique\nas configurações e tente de novo.\n\nPara ajuda, acesse\nsupport.nintendo.com.\nCódigo de erro: {0204:0000}
 7 = Não foi possível conectar ao\nNintendo Wi-Fi USB Connector.\nVerifique as configurações do\nNintendo Wi-Fi Connection.\n\nPara ajuda, acesse\nsupport.nintendo.com.\nCódigo de erro: {0204:0000}
 8 = Não foi possível conectar ao\nNintendo Wi-Fi Connection.\nVerifique as configurações de\nconexão e tente novamente.\n\nPara ajuda, acesse\nsupport.nintendo.com.\nCódigo de erro: {0204:0000}
-9 = Não houve resposta.\n\nOu o jogador foi\ndesconectado, ou você foi\nremovido do Pal Pad\ndesse jogador.\n\nCódigo de erro: {0204:0000}
+9 = Não houve resposta.\n\nOu o jogador foi\ndesconectado, ou você foi\nremovido do Caderno de Amigos\ndesse jogador.\n\nCódigo de erro: {0204:0000}
 10 = Erro de comunicação.\nVocê foi desconectado do\nNintendo Wi-Fi Connection.\n\nPara ajuda, acesse\nsupport.nintendo.com.\n\nCódigo de erro: {0204:0000}
 11 = Erro de comunicação.\n\nPara ajuda, acesse\nsupport.nintendo.com.\n\nCódigo de erro: {0204:0000}
 12 = Falha no download.\n\nPara obter ajuda, visite\nsupport.nintendo.com.\n\nCódigo de erro: {0204:0000}
@@ -20,7 +20,7 @@
 19 = As informações de usuário Wi-Fi\ndeste console foram salvas no Cartucho.\n\nA partir de agora, use este console\npara conectar à Nintendo Wi-Fi Connection.
 20 = Não é possível conectar à\nNintendo Wi-Fi Connection\nporque as informações de usuário\nWi-Fi do console\ne do Cartucho não coincidem.
 21 = Atualizar informações de usuário Wi-Fi\nsalvas nos dados salvos?\nAo atualizar suas informações\nde usuário Wi-Fi, você perderá todos\nos dados usados para se conectar\nà Nintendo Wi-Fi Connection?
-22 = Conectar à Nintendo Wi-Fi Connection\npara atualizar as informações Wi-Fi?\n\nAtenção:\nTodos os amigos cadastrados no Pal Pad\ne os resultados do Modo de Classificação\npara Partida Aleatória serão apagados.
+22 = Conectar à Nintendo Wi-Fi Connection\npara atualizar as informações Wi-Fi?\n\nAtenção:\nOs amigos no Caderno de Amigos\ne os resultados do Modo de Classificação\npara Batalha Aleatória serão apagados.
 23 = Conectando à Nintendo Wi-Fi\nConnection... Aguarde um momento...
 24 = 
 25 = Deseja se desconectar da\nNintendo Wi-Fi Connection?

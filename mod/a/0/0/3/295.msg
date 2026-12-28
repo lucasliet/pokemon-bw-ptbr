@@ -4,5 +4,5 @@
 3 = Vá!{BE01}
 4 = Entendo.
 5 = Não preciso mais de um item para\ncapturar Pokémon...{BE01}
-6 = Poké Balls...{BE01}\nDo meu ponto de vista, são itens\nque mantêm os Pokémon confinados.{BE01}\nMas, para Treinadores como você, são um\njeito de criar laços com os Pokémon...{BE01}\nSe ficar sem Poké Balls,\nvenha me ver. Eu lhe darei uma.
+6 = Poké Bolas...{BE01}\nDo meu ponto de vista, são itens\nque mantêm os Pokémon confinados.{BE01}\nMas, para Treinadores como você, são um\njeito de criar laços com os Pokémon...{BE01}\nSe ficar sem Poké Bolas,\nvenha me ver. Eu lhe darei uma.
 7 = Precisa de uma Poké Bola?\nOK. Pegue esta.{BE01}

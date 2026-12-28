@@ -28,7 +28,7 @@
 28 = Aqueles brutos da Equipe Plasma me\nforçaram a batalhar.{BE01}\nE quando eu perdi, roubaram meu Pokémon!
 29 = Quando eu venco, é graças aos meus\nPokémon. Quando eu perco, a culpa é minha.{BE01}\nÉ assim que eu penso sempre. Se ficar\nconvencido, você relaxa rápido.
 30 = O motivo de eu estar por aqui é\nque eu quero ficar por aqui!{BE01}\nPuxa! Se meu Pokémon só conhecesse o\ngolpe Surfar, eu poderia ir sobre a água!
-31 = Tem umas crianças capturando e treinando\nPokémon perto do Cold Storage.
+31 = Tem umas crianças capturando e treinando\nPokémon perto do Câmara Frigorífica.
 32 = Dizem que os Pokémon dos raios e os\nPokémon do vento vêm e vão{BE00}\ncomo bem entendem.
 33 = Do outro lado do oceano, tem\nmuita gente diferente e muitos{BE00}\nPokémon diferentes, não é?
 34 = O velhinho na Rota 6 está procurando\nPokémon lendários.{BE01}\nSe tiver interesse, vá conversar com ele!

@@ -16,9 +16,9 @@
 15 = Skyla: Nossa!{BE01}\nQuem diria que um cara tão despreocupado\nseria um professor Pokémon de renome{BE00}\nmundial.{BE01}
 16 = Escuta, {0100:0000}.{BE01}\nComo Líder de Ginásio, ficaria feliz em ver\nvocê desafiar o Ginásio, mas tem{BE00}\nalgo que preciso resolver antes.{BE01}
 17 = Escuta, {0100:0000}.{BE01}\nComo Líder de Ginásio, ficaria feliz em ver\nvocê desafiar o Ginásio, mas tem{BE00}\nalgo que preciso resolver antes.{BE01}
-18 = Agora há pouco, enquanto pilotava o\navião de carga, vi algo{BE00}\nno topo da Celestial Tower.{BE01}
-19 = Tenho certeza de que é um Pokémon doente!\nSe for, não posso simplesmente deixá-lo ali!{BE01}\nPreciso investigar isso agora mesmo.{BE01}\nEstou indo para a Celestial Tower da\nRota 7. Se quiser, pode vir junto.{BE01}
-20 = Skyla terminou seu voo de carga.\nDeve ter ido a algum lugar depois.{BE01}\nTalvez para a Celestial Tower, na Rota 7?
+18 = Agora há pouco, enquanto pilotava o\navião de carga, vi algo{BE00}\nno topo da Torre Celestial.{BE01}
+19 = Tenho certeza de que é um Pokémon doente!\nSe for, não posso simplesmente deixá-lo ali!{BE01}\nPreciso investigar isso agora mesmo.{BE01}\nEstou indo para a Torre Celestial da\nRota 7. Se quiser, pode vir junto.{BE01}
+20 = Skyla terminou seu voo de carga.\nDeve ter ido a algum lugar depois.{BE01}\nTalvez para a Torre Celestial, na Rota 7?
 21 = N: {BE09:0001}Dizem que é para nos entendermos\nmelhor, mas o que os Treinadores{BE00}\nquerem com as batalhas é competir...{BE00}\nE machucam os Pokémon uns dos outros!{BE01}\nSou o único que acha isso\nterrivelmente doloroso?{BE01}\nEnfim...\nVou conversar com o seu Pokémon.{BE01}\nEu vivo com Pokémon desde que nasci,\nentão é mais fácil para{BE00}\nmim falar com eles do que com pessoas.{BE01}\n...Porque Pokémon nunca mentem.{BE09:0000}{BE01}
 22 = {BE09:0001}Ei, {0101:0000}.{BE01}\nPode me dizer que tipo de Treinador\n{0100:0001} é?{BE09:0000}{BE01}
 23 = {BE09:0001}Tá bom, tá bom, entendi.{BE01}\nEntão {0100:0001} nasceu na Cidade de Nuvema,\nmora com a mamãe e recebeu a Pokédex para{BE00}\ncomeçar uma jornada e conhecer o mundo.{BE09:0000}{BE01}

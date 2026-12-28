@@ -1,4 +1,4 @@
-0 = Você pode pegar o Metrô de Batalha\nna Gear Station!
+0 = Você pode pegar o Metrô de Batalha\nna Estação Engrenagem!
 1 = O Metrô de Batalha!{BE01}\nComo o nome diz, é o metrô\nonde Treinadores travam batalhas.
 2 = O Metrô de Batalha tem sete linhas\nno total!{BE01}\nMas ouvi dizer que, no começo, só dá\npara pegar os Trens Individuais,{BE00}\nDuplos ou Múltiplos!
 3 = O Metrô de Batalha tem sete linhas\nno total!{BE01}\nMas não dá para pegar os trens chamados\n“Super” sem fazer um grande esforço.

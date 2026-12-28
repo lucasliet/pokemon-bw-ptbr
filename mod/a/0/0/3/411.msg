@@ -1,4 +1,4 @@
-0 = Se você quer curtir a vida tranquila, visite\nWhite Forest.
+0 = Se você quer curtir a vida tranquila, visite\nFloresta Branca.
 1 = Se você quer curtir a agitação de uma\ncidade grande, visite a Cidade Preta.
 2 = Quem sente falta da natureza\ncostuma se mudar para a Floresta Branca.
 3 = Quem anseia pela agitação costuma se mudar\npara a Cidade Preta.

@@ -8,7 +8,7 @@
 10 = Você não pode levar mais desse item.{BE01}
 11 = Cancelar
 13 = {0201:0001} BP
-15 = Você também ganha uma Premier Ball\nde brinde.{BE01}
+15 = Você também ganha uma Bola Presenteada\nde brinde.{BE01}
 16 = Você não tem BP suficiente.{BE01}
 20 = Dinheiro
 22 = {0203:0000} BP

@@ -4,9 +4,9 @@
 3 = Bianca: Na Cidade de Castelia, meu precioso\nPokémon foi roubado pela Equipe Plasma.{BE01}\nEntão eu entendo muito, muito bem!{BE01}\nSe a Equipe Plasma obrigar todo mundo a\nlibertar seus Pokémon,{BE00}\nsó vai sobrar gente triste!{BE01}\n{0100:0000}!\nPare a Equipe Plasma!{BE01}\nNão deixe que Pokémon sejam roubados\nde Treinadores que os amam!{BE01}\nAcho que essa é a verdade, ou o ideal, que\nvocê vem perseguindo, {0100:0000}...{BE01}
 4 = Bianca: Nossa, vim até aqui e acho\nque estou incomodando você{BE00}\njusto quando passa por tanta coisa.{BE01}\nEu só queria ajudar você a relaxar,\n{0100:0000}.{BE01}\nConhecendo você, vai ficar tudo bem!\nCom certeza! Vai ficar tudo bem!{BE01}\nEu garanto!{BE01}\nEnfim, você entende o que eu quero\ndizer... É... Então, tchau-tchau!{BE01}
 5 = Equipe Plasma: Pelo visto, alguns de nós\ntrabalham na Torre Dracoespiral,{BE00}\nque fica perto da Cidade de Icirrus.
-6 = Equipe Plasma: Pelo visto, alguns de nós\ntrabalham no Relic Castle{BE00}\nno Desert Resort.
+6 = Equipe Plasma: Pelo visto, alguns de nós\ntrabalham no Castelo da Relíquia{BE00}\nno Resort do Deserto.
 7 = Equipe Plasma: Pelo visto, alguns de nós\ntrabalham na Torre Dracoespiral,{BE00}\nque fica perto da Cidade de Icirrus!
-8 = Equipe Plasma: Pelo visto, alguns de nós\ntrabalham no Relic Castle{BE00}\nno Desert Resort!
+8 = Equipe Plasma: Pelo visto, alguns de nós\ntrabalham no Castelo da Relíquia{BE00}\nno Resort do Deserto!
 9 = Minha sombrinha está cheia de MTs.\nQuer uma?{BE01}
 10 = Fachada! Fachada! Quando o usuário\nestiver envenenado, paralisado,{BE00}\nou queimado, o ataque dele dobra!
 11 = Isso mesmo.{BE01}\nEu encontro pedras, e aí\neu dou para as pessoas...{BE00}\nEssa é a minha vida simples.{BE00}\nVocê arrasa...{BE01}
@@ -17,4 +17,4 @@
 16 = Tá, tá...{BE01}\nSe você gosta de pedras, volte amanhã...\nApareça em outro horário, se der.{BE00}\nPode contar comigo, eu sou pedra-pomes.
 17 = Rota 8
 19 = Dica de Treinador!{BE01}\n\nAperte SELECT para mudar a posição\ndos itens na Mochila!{BE01}\nPoink!
-20 = Tubeline Bridge\nA famosa ponte ferroviária de Unova
+20 = Ponte Ferroviária\nA famosa ponte ferroviária de Unova

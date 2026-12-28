@@ -1,11 +1,11 @@
 0 = Existem ervas medicinais que restauram\na saúde dos Pokémon.{BE01}
 1 = As ervas medicinais importadas de\noutra região funcionam muito bem!{BE01}\nMas os Pokémon não parecem gostar delas,\nporque têm um gosto meio amargo.
-2 = Boas-vindas! Direto da fazenda!{BE01}\nMoomoo Milk, uma garrafa por $500.\nQuer um pouco para a viagem?
-3 = Aqui está! Seu Moomoo Milk!{BE01}
+2 = Boas-vindas! Direto da fazenda!{BE01}\nLeite Moomoo, uma garrafa por $500.\nQuer um pouco para a viagem?
+3 = Aqui está! Seu Leite Moomoo!{BE01}
 4 = Nossa!\nSua Mochila está cheia!
 5 = Nossa!\nVocê não tem dinheiro suficiente!
-6 = Compre na próxima vez, por favor!{BE01}\nSó para constar, nosso Moomoo Milk\né direto da fazenda.{BE01}\nÉ super fresco!
-7 = Uma dúzia! São 12 garrafas.\nAqui está, seu Moomoo Milk!{BE01}
+6 = Compre na próxima vez, por favor!{BE01}\nSó para constar, nosso Leite Moomoo\né direto da fazenda.{BE01}\nÉ super fresco!
+7 = Uma dúzia! São 12 garrafas.\nAqui está, seu Leite Moomoo!{BE01}
 8 = Uma garrafa
 9 = Uma dúzia
 10 = Não, valeu!

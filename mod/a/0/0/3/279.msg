@@ -7,7 +7,7 @@
 6 = Ghetsis...\nOnde ele arranjou essas coisas?{BE00}\nPara que ele planejava usá-las?{BE00}\nPor que ele deu isso a você?{BE00}\nAgora não tem como saber.{BE01}\nEle está te testando?\nOu... está te usando?{BE01}
 7 = Nós, a Tríade das Sombras, sempre fomos\ne sempre seremos os{BE00}\nservos leais de Ghetsis.{BE01}\nE as ambições de Ghetsis nunca cessarão!{BE01}
 8 = Nunca mais nos encontraremos.{BE01}\nAdeus!{BE01}
-9 = Você vem ver o famoso show do Patrat\nem Marvelous Bridge?
+9 = Você vem ver o famoso show do Patrat\nem Ponte Maravilhosa?
 10 = Beleza!\nVou ficar super animado!{BE01}
 11 = Ah... Tenho certeza de que você vai\nse divertir muito, então volte outra hora!
 12 = Todos os Patrat, prontos!\nTodo mundo se reúna!{BE01}

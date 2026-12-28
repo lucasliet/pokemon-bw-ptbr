@@ -1,2 +1,2 @@
-0 = Acredita-se que sonhos e desejos\nde pessoas e Pokémon em Unova{BE00}\nse juntaram no centro e viraram{BE00}\nPass Power.
+0 = Acredita-se que sonhos e desejos\nde pessoas e Pokémon em Unova{BE00}\nse juntaram no centro e viraram{BE00}\nPoder de Passe.
 1 = Talvez as pessoas do passado tenham\ncriado a paisagem de Unova, que lembra um{BE00}\nredemoinho, para usar o Poder de Passe...

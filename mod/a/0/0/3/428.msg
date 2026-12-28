@@ -40,7 +40,7 @@
 40 = Cheren: Eu te conto depois o que\naconteceu no castelo.{BE01}\nÉ mais importante perguntar o que você\nplaneja fazer agora, Bianca.{BE01}
 41 = Bianca: Sabe de uma coisa? Sabe de\numa coisa! Eu vou para a Floresta Branca!{BE01}
 42 = Bianca: Sabe de uma coisa? Sabe de\numa coisa! Eu vou para a Cidade Preta!{BE01}
-43 = Cheren: É a cidade do outro lado\nda Rota 16 quando se sai de{BE00}\nNimbasa City. Hmm.{BE01}\nSe for por ali, talvez você consiga\nconhecer todo tipo de Pokémon{BE00}\nque nunca viu antes.{BE01}
+43 = Cheren: É a cidade do outro lado\nda Rota 16 quando se sai de{BE00}\nCidade de Nimbasa. Hmm.{BE01}\nSe for por ali, talvez você consiga\nconhecer todo tipo de Pokémon{BE00}\nque nunca viu antes.{BE01}
 44 = Cedric: Oh!\nQue boa hora!{BE00}\nVejo que estão todos aqui!{BE01}
 45 = Há pouco, recebi uns dados\nda Pokédex Nacional de um conhecido.{BE01}\nJá que estão aqui, vamos atualizar\nsuas Pokédex com esses dados.{BE01}\nVão visitar lugares mais\ndistantes. Isso significa{BE00}\nque vão ver mais Pokémon.{BE01}\nDeixe-me ver sua Pokédex um instante!{BE01}
 46 = Aqui está, Bianca!{BE01}
