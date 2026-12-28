@@ -79,6 +79,6 @@
 78 = Dica!\nNão é um Pokémon do tipo Fogo!{BE01}
 79 = Dica!\nEvoluiu de um Pokémon Comedor de Sonhos!{BE01}
 80 = Dica!\nLembra “I wanna, I wanna...”{BE01}
-81 = Dica!\nÉ dos tipos Elétrico e Terrestre!{BE01}
+81 = Dica!\nÉ dos tipos Elétrico e Terra!{BE01}
 82 = Dica!\nParece algo como pegar uma onda!{BE01}
 83 = Dica!\nTem relação com {0100:0000}!{BE01}

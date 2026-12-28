@@ -25,13 +25,16 @@ mod uses it as its base:
   [PokeMiners/pogo_assets](https://github.com/PokeMiners/pogo_assets/tree/master/Texts).
 - The other 311 moves have no name there. Their names were written for this mod with the same vocabulary (Punch = Soco,
   Beam = Raio, Fang = Presa).
-- All 17 type names are the ones in Pokémon GO, and so are terms such as PS (HP), Ataque, Defesa, Ginásio, Insígnia and
-  Supereficaz.
+- 15 of the 17 type names are the ones in Pokémon GO, and so are terms such as PS (HP), Ataque, Defesa, Ginásio,
+  Insígnia and Supereficaz.
+- Poison and Ground differ on purpose: *Terrestre*, the name in Pokémon GO, does not fit eidos's type tag. Ground is
+  *Terra* here, and Poison is *Veneno* instead of *Venenoso* to match it.
 
 Everything else, the story and dialogue included, is this mod's own translation.
 
 *Português: 248 nomes de golpes são os oficiais do Pokémon GO em português do Brasil; os outros 311 foram criados para
-este mod seguindo o mesmo vocabulário.*
+este mod seguindo o mesmo vocabulário. Os tipos Terra e Veneno diferem do GO (Terrestre e Venenoso) porque "Terrestre" não cabe na
+etiqueta de tipo do eidos; Veneno acompanha por consistência.*
 
 ## Needs
 

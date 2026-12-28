@@ -199,7 +199,7 @@
 198 = Atinge o alvo com um osso duro\nde duas a cinco vezes seguidas.
 199 = Mira com precisão no alvo.\nGarante que o próximo ataque não\nfalhe ao atingir o alvo.
 200 = Ataca com fúria por dois a três\nturnos. Depois, porém,\no usuário fica confuso.
-201 = Cria uma tempestade de areia por cinco\nturnos que fere todos, exceto os tipos\nPedra, Terrestre e Aço.
+201 = Cria uma tempestade de areia por cinco\nturnos que fere todos, exceto os tipos\nPedra, Terra e Aço.
 202 = Um ataque que drena nutrientes.\nRecupera PS iguais à metade do dano\nsofrido pelo alvo.
 203 = Suporta qualquer ataque com pelo menos\n1 PS. A chance de falhar aumenta se for\nusado em sequência.
 204 = Olha para o alvo com charme para\nbaixar sua guarda.\nReduz muito o Ataque do alvo.

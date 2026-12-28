@@ -24,7 +24,7 @@
 23 = Impede que o inimigo\nfuja.
 24 = Inflige dano ao atacante\nem caso de contato.
 25 = Só golpes supereficazes\nacertam o Pokémon.
-26 = Dá imunidade a todos os\ngolpes do tipo Terrestre.
+26 = Dá imunidade a todos os\ngolpes do tipo Terra.
 27 = O contato pode envenenar,\nparalisar ou dar sono.
 28 = Passa queimadura, veneno\nou paralisia ao inimigo.
 29 = Impede que outros Pokémon\nreduzam seus atributos.

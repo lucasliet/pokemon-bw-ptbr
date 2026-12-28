@@ -17,8 +17,8 @@
 17 = {0100:0000} atendeu o Xtransceiver.{BE01}
 18 = Alder: Consegui ouvir a voz da Professora\nJuniper daqui, de tão longe!{BE00}\nParece que algo grande está acontecendo.{BE01}\nFico imaginando o que está\nesperando no museu de Nacrene City.{BE00}\nEu vou na frente!{BE01}
 19 = Cheren: Vou dar mais uma olhada por aqui.{BE01}\nEu não quero acreditar no que\naquele Ghetsis diz...{BE01}\nVocê deveria ir para o\nMuseu de Nacrene City.
-20 = Vim até o Desert Resort\npara treinar, mas...{BE01}\nTem tantos Pokémon do tipo Terrestre,\ne eu já estou em frangalhos...
+20 = Vim até o Desert Resort\npara treinar, mas...{BE01}\nTem tantos Pokémon do tipo Terra,\ne eu já estou em frangalhos...
 21 = Você é a primeira pessoa a vir\naté aqui só para falar comigo!{BE01}\nQue emoção!\nEntão, vou te dar isto!{BE01}
-22 = Os golpes do tipo Terrestre ficam mais\nfortes se o Pokémon segurar Soft Sand!
+22 = Se um Pokémon segurar esta Soft Sand, o\npoder dos golpes do tipo Terra aumenta!
 23 = Pelo que eu ouvi, aquele Relic Castle\né a ruína de uma cidade construída{BE00}\npelo herói antigo e pelo Pokémon dragão{BE00}\nque acompanhava o herói.
 25 = Ah! Um mar de areia! Não preciso de\nGo-Goggles aqui!{BE01}\nAh, eu vim de tão longe, lá da\nregião de Hoenn.

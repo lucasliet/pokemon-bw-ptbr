@@ -188,8 +188,8 @@
 187 = Enfraquece um ataque supereficaz do\ntipo Planta contra o portador.
 188 = Enfraquece um ataque supereficaz do\ntipo Gelo contra o portador.
 189 = Enfraquece um ataque supereficaz do\ntipo Lutador contra o portador.
-190 = Enfraquece um ataque supereficaz do\ntipo Venenoso contra o portador.
-191 = Enfraquece um ataque supereficaz do\ntipo Terrestre contra o portador.
+190 = Enfraquece um ataque supereficaz do\ntipo Veneno contra o portador.
+191 = Enfraquece um ataque supereficaz do\ntipo Terra contra o portador.
 192 = Enfraquece um ataque supereficaz do\ntipo Voador contra o portador.
 193 = Enfraquece um ataque supereficaz do\ntipo Psíquico contra o portador.
 194 = Enfraquece um ataque supereficaz do\ntipo Inseto contra o portador.
@@ -235,7 +235,7 @@
 234 = Um item a ser segurado por um Pokémon.\nAs PS do portador são restauradas\nde forma gradual durante a batalha.
 235 = Uma escama grossa e resistente.\nPokémon do tipo Dragão podem estar\nsegurando este item quando capturados.
 236 = Um item a ser segurado por Pikachu.\nÉ uma orbe intrigante que aumenta\no Ataque e o Atq. Esp.
-237 = Um item a ser segurado por um Pokémon.\nÉ uma areia solta e sedosa que aumenta\no poder dos golpes do tipo Terrestre.
+237 = Um item a ser segurado por um Pokémon.\nÉ uma areia solta e sedosa que aumenta\no poder dos golpes do tipo Terra.
 238 = Um item a ser segurado por um Pokémon.\nÉ uma pedra inquebrável que aumenta\no poder dos golpes do tipo Pedra.
 239 = Um item a ser segurado por um Pokémon.\nSemente cheia de vida que aumenta\no poder de golpes do tipo Planta.
 240 = Item para um Pokémon segurar.\nÓculos suspeitos que ampliam\ngolpes do tipo Sombrio.
@@ -243,7 +243,7 @@
 242 = Um item a ser segurado por um Pokémon.\nÉ um ímã poderoso que aumenta o poder\ndos golpes do tipo Elétrico.
 243 = Um item a ser segurado por um Pokémon.\nGema em forma de gota que aumenta\no poder de golpes do tipo Água.
 244 = Um item a ser segurado por um Pokémon.\nÉ um bico longo e afiado que aumenta\no poder dos golpes do tipo Voador.
-245 = Um item a ser segurado por um Pokémon.\nPequena farpa venenosa que aumenta\no poder de golpes do tipo Venenoso.
+245 = Um item a ser segurado por um Pokémon.\nPequena farpa venenosa que aumenta\no poder de golpes do tipo Veneno.
 246 = Um item a ser segurado por um Pokémon.\nPedaço de gelo que repele o\ncalor e reforça golpes do tipo Gelo.
 247 = Item para um Pokémon segurar.\nUma etiqueta sinistra que amplia\ngolpes do tipo Fantasma.
 248 = Item para um Pokémon segurar. É uma\ncolher com poder telecinético que\namplia golpes do tipo Psíquico.
@@ -276,10 +276,10 @@
 275 = Item para um Pokémon segurar.\nCom PS cheios, resiste a um golpe\nque o nocauteia e fica com 1 PS.
 276 = Um item para ser segurado por um\nPokémon. Se quem o segura agir depois\ndo alvo, sua precisão será aumentada.
 277 = Item que fortalece um golpe\nrepetido em sequência. O efeito\nse reinicia ao usar outro golpe.
-278 = Item que reduz a Velocidade.\nDeixa Pokémon Voadores ou que levitam\nvulneráveis a golpes do tipo Terrestre.
+278 = Item que reduz a Velocidade.\nDeixa Pokémon Voadores ou que levitam\nvulneráveis a golpes de Terra.
 279 = Um item a ser segurado por um Pokémon.\nÉ muito pesado e deixa o portador\nmais lento que o normal.
 280 = Cordão longo, fino e vermelho-vivo\npara um Pokémon segurar. Se quem o\nsegura se apaixonar, o inimigo também.
-281 = Item que recupera aos poucos o PS\nde Pokémon do tipo Venenoso.\nCausa dano aos demais tipos.
+281 = Item que recupera aos poucos o PS\nde Pokémon do tipo Veneno.\nCausa dano aos demais tipos.
 282 = Item que prolonga o efeito\ndo golpe Granizo\nquando usado por quem o segura.
 283 = Item segurado por Pokémon que prolonga\na duração do golpe Tempestade de Areia\nusado por quem o segura.
 284 = Item segurado por Pokémon que prolonga\na duração do golpe Dia Ensolarado usado\npor quem o segura.
@@ -302,8 +302,8 @@
 301 = Um item a ser segurado por um Pokémon.\nÉ uma tábua de pedra que aumenta o\npoder de golpes do tipo Planta.
 302 = Um item a ser segurado por um Pokémon.\nÉ uma tábua de pedra que aumenta o\npoder de golpes do tipo Gelo.
 303 = Um item a ser segurado por um Pokémon.\nÉ uma tábua de pedra que aumenta o\npoder de golpes do tipo Lutador.
-304 = Um item a ser segurado por um Pokémon.\nÉ uma tábua de pedra que aumenta o\npoder de golpes do tipo Venenoso.
-305 = Um item a ser segurado por um Pokémon.\nÉ uma tábua de pedra que aumenta o\npoder de golpes do tipo Terrestre.
+304 = Um item a ser segurado por um Pokémon.\nÉ uma tábua de pedra que aumenta o\npoder de golpes do tipo Veneno.
+305 = Um item a ser segurado por um Pokémon.\nÉ uma tábua de pedra que aumenta o\npoder de golpes do tipo Terra.
 306 = Um item a ser segurado por um Pokémon.\nÉ uma tábua de pedra que aumenta o\npoder de golpes do tipo Voador.
 307 = Um item a ser segurado por um Pokémon.\nÉ uma tábua de pedra que aumenta o\npoder de golpes do tipo Psíquico.
 308 = Um item a ser segurado por um Pokémon.\nÉ uma tábua de pedra que aumenta o\npoder de golpes do tipo Inseto.
@@ -362,7 +362,7 @@
 361 = Inunda a área ao redor com uma\nonda gigante de lodo.\nTambém pode envenenar os atingidos.
 362 = O alvo é chamuscado por uma intensa\nrajada de fogo. Também pode deixar\no alvo queimado.
 363 = Lodo imundo é lançado contra o alvo.\nTambém pode envenená-lo.
-364 = Cria uma tempestade de areia por cinco\nturnos que fere todos, exceto os tipos\nPedra, Terrestre e Aço.
+364 = Cria uma tempestade de areia por cinco\nturnos que fere todos, exceto os tipos\nPedra, Terra e Aço.
 365 = O alvo é atacado por uma intensa\nrajada de fogo avassalador. Também\npode deixá-lo queimado.
 366 = Pedregulhos são lançados no alvo.\nIsso também reduz a Velocidade do\nalvo ao impedir seu movimento.
 367 = O usuário confunde o alvo com sua\nvelocidade e o corta.\nO ataque acerta sem falhar.
@@ -552,8 +552,8 @@
 551 = Uma joia com essência da natureza.\nQuando é segurada, fortalece uma única\nvez um golpe do tipo Planta.
 552 = Uma joia com essência de gelo. Quando\né segurada, fortalece uma única vez\num golpe do tipo Gelo.
 553 = Uma joia com essência de combate.\nQuando é segurada, fortalece uma única\nvez um golpe do tipo Lutador.
-554 = Uma joia com essência de veneno.\nQuando é segurada, fortalece uma única\nvez um golpe do tipo Venenoso.
-555 = Uma joia com essência da terra. Quando\né segurada, fortalece uma única vez\num golpe do tipo Terrestre.
+554 = Uma joia com essência de veneno.\nQuando é segurada, fortalece uma única\nvez um golpe do tipo Veneno.
+555 = Uma joia com essência da terra. Quando\né segurada, fortalece uma única vez\num golpe do tipo Terra.
 556 = Uma joia com essência do ar. Quando\né segurada, fortalece uma única vez\num golpe do tipo Voador.
 557 = Uma joia com essência da mente.\nQuando é segurada, fortalece uma única\nvez um golpe do tipo Psíquico.
 558 = Uma joia com essência de inseto.\nQuando é segurada, fortalece uma única\nvez um golpe do tipo Inseto.
