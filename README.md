@@ -10,32 +10,32 @@ do eidos, ou pelo launcher.*
 
 - The story and every field dialogue, battle messages, menus, the Pokédex, descriptions, the credits and the Musical's
   titles.
-- Move names (see [Official sources](#official-sources)).
+- Move names, species articles, Abilities, items, places, Ribbons, Trainer classes, and Easy Chat words (see
+  [Official sources](#official-sources)).
 - eidos's own menus and settings.
 - Pictures with translated text, from Elite dos Quatro Traduções' fan translation.
 
-Species, people, places, Abilities and items keep their English names.
+Pokémon species names and most human character names keep their official English forms, matching Pokémon GO's Brazilian
+Portuguese localization.
 
 ## Official sources
 
 Pokémon Black and White never had an official Brazilian Portuguese version. Where an official Brazilian text exists, the
 mod uses it as its base:
 
-- **Pokémon GO** (Niantic, The Pokémon Company): 248 of the 559 move names are the official Brazilian names, unchanged.
+- **Pokémon GO** (Niantic, The Pokémon Company): 248 of the 559 move names, plus official item, Berry, and type names
+  (*Venenoso*, *Terrestre*, etc.), and terms such as PS (HP), Ataque, Defesa, Ginásio, Insígnia and Supereficaz.
   They were read from the game's own Brazilian Portuguese texts, as archived by
   [PokeMiners/pogo_assets](https://github.com/PokeMiners/pogo_assets/tree/master/Texts).
-- The other 311 moves have no name there. Their names were written for this mod with the same vocabulary (Punch = Soco,
-  Beam = Raio, Fang = Presa).
-- 15 of the 17 type names are the ones in Pokémon GO, and so are terms such as PS (HP), Ataque, Defesa, Ginásio,
-  Insígnia and Supereficaz.
-- Poison and Ground differ on purpose: *Terrestre*, the name in Pokémon GO, does not fit eidos's type tag. Ground is
-  *Terra* here, and Poison is *Veneno* instead of *Venenoso* to match it.
+- The remaining moves, Abilities, items, locations, Ribbons, Easy Chat entries, and UI terms were written for this mod
+  in a consistent Nintendo-style Brazilian Portuguese localization (using *Terrestre* and *Venenoso* in text, keeping
+  *Terra* and *Veneno* only in the compact `2/199` type tag where *Terrestre* does not fit).
 
 Everything else, the story and dialogue included, is this mod's own translation.
 
-*Português: 248 nomes de golpes são os oficiais do Pokémon GO em português do Brasil; os outros 311 foram criados para
-este mod seguindo o mesmo vocabulário. Os tipos Terra e Veneno diferem do GO (Terrestre e Venenoso) porque "Terrestre" não cabe na
-etiqueta de tipo do eidos; Veneno acompanha por consistência.*
+*Português: localização completa em estilo oficial Nintendo para o português do Brasil, usando como base os nomes oficiais
+do Pokémon GO em PT-BR (tipos, golpes, frutas, itens e termos de batalha). Tipos usam Terrestre e Venenoso no texto; apenas
+a etiqueta curta `2/199` mantém Terra e Veneno por limite de largura.*
 
 ## Needs
 
