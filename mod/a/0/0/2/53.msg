@@ -413,7 +413,7 @@
 412 = O usuário devora os sonhos de um\nalvo adormecido. Absorve metade do\ndano causado para curar seus PS.
 413 = O usuário prende o alvo com a grama\ne o derruba. Quanto mais pesado o alvo,\nmaior o dano.
 414 = O usuário enfurece e confunde o alvo.\nNo entanto, também aumenta bastante\no Ataque do alvo.
-415 = O usuário bica o alvo. Se o alvo estiver\nsegurando uma Baga, o usuário\na arranca e obtém seu efeito.
+415 = O usuário bica o alvo. Se o alvo estiver\nsegurando uma Fruta, o usuário\na arranca e obtém seu efeito.
 416 = Após atacar, o usuário volta correndo\npara trocar de lugar com um Pokémon\nda equipe que está esperando.
 417 = O usuário cria uma cópia de si mesmo\nusando parte de seus PS. A cópia serve\ncomo isca do usuário.
 418 = O usuário reúne sua energia luminosa\ne a libera de uma vez. Pode também\nreduzir a Def. Esp. do alvo.

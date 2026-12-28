@@ -501,8 +501,8 @@
 500 = Obrigado por receber esta distribuição!\nVocê já pegou seu presente\ncom o entregador.
 501 = Você já pegou seu presente\ndo entregador.
 502 = Obrigado por jogar o\njogo da série Pokémon Ranger!\nVocê já pegou seu presente\ncom o entregador.
-503 = A Ranger Union pede que você\nproteja um Pokémon.\nVocê já o pegou\ncom o entregador.
-504 = A Ranger Union pediu que você\nproteja um Ovo.\nVocê já o pegou\ncom o entregador.
+503 = A União Ranger pede que você\nproteja um Pokémon.\nVocê já o pegou\ncom o entregador.
+504 = A União Ranger pediu que você\nproteja um Ovo.\nVocê já o pegou\ncom o entregador.
 505 = Agradecemos por jogar no\nMundo dos Sonhos Pokémon!\nVocê já retirou seu presente\ncom o entregador.
 506 = Este é um presente do\nMundo dos Sonhos Pokémon!\nVocê já retirou seu presente\ncom o entregador.
 507 = Agradecemos por jogar no Mundo dos Sonhos!\nVocê já retirou seu presente\ncom o entregador.

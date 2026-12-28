@@ -11,7 +11,7 @@
 10 = Mochila{FF00:0001}>{FF00:0000}Itens
 11 = Mochila{FF00:0001}>{FF00:0000}Remédios
 12 = Mochila{FF00:0001}>{FF00:0000}MTs e MOs
-13 = Mochila{FF00:0001}>{FF00:0000}Bagas
+13 = Mochila{FF00:0001}>{FF00:0000}Frutas
 14 = Mochila{FF00:0001}>{FF00:0000}Itens-chave
 15 = Pokédex{FF00:0001}>{FF00:0000}Lista
 16 = Pokédex{FF00:0001}>{FF00:0000}Busca

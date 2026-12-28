@@ -491,7 +491,7 @@
 490 = O usuário ataca as pernas do alvo\ncom rapidez, reduzindo o atributo\nVelocidade do alvo.
 491 = O usuário cospe um fluido que corrói\no alvo. Isso reduz bruscamente\na Def. Esp. dele.
 492 = O usuário usa o poder do alvo contra\nele. Quanto maior o Ataque do alvo,\nmaior o dano.
-493 = A misteriosa onda psíquica do usuário\nmuda a Habilidade do alvo para Simple.
+493 = A misteriosa onda psíquica do usuário\nmuda a Habilidade do alvo para Simples.
 494 = O usuário dança em um ritmo estranho que\nobriga o alvo a imitá-lo, fazendo a\nHabilidade do alvo ser igual à do usuário.
 495 = O usuário ajuda o alvo e faz com que ele\nuse seu golpe logo após o usuário.
 496 = O usuário ataca o alvo com uma canção.\nOutros podem entrar no Coro e fazer\no ataque causar mais dano.
