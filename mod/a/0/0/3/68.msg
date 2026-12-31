@@ -1,9 +1,9 @@
-0 = A velocidade incrível deixou você tonto?{BE01}\nMeu querido Pokémon vai fazer sua cabeça\ngirar ainda mais!{BE01}
-1 = Ora, ora...\nVocê tem um estilo de batalha encantador.{BE01}\nQuero dizer, é um ótimo Treinador!\nCom licença, eu... ah... Tome!{BE00}\nQuero que fique com isto!{BE01}
+0 = Aquela velocidade toda deixou você tonto?{BE01}\nMeu querido Pokémon vai fazer sua cabeça\ngirar ainda mais!{BE01}
+1 = Ora, ora... Que estilo\nde luta encantador...{BE01}\nQuer dizer, é um ótimo Treinador!\nAhn, com licença... Tome!{BE00}\nQuero que fique com isto!{BE01}
 2 = {0100:0000} recebeu a\nInsígnia Raio de Elesa!{BE01}
-3 = Com quatro Insígnias, incluindo\nesta Insígnia Raio, Pokémon até Nv. 50,{BE00}\ninclusive os trocados, obedecem.{BE01}\nE aqui está este golpe favorito.\nUse se quiser, claro.{BE01}
+3 = Com quatro Insígnias, incluindo\nesta Insígnia Raio, Pokémon até o Nv. 50{BE00}\nobedecem a você, até os de trocas.{BE01}\nE aqui está este golpe favorito.\nUse se quiser, claro.{BE01}
 4 = Troca Elétrica permite que o Pokémon\ntroque de lugar depois de atacar.{BE01}\nÉ claro que, se não tiver outro\nPokémon na equipe, não poderá trocar.{BE01}
-5 = Vai para a Cidade de Driftveil agora?{BE01}\nClaro, afinal há um Ginásio Pokémon lá.\nAh...{BE01}\nAposto que não vai conseguir chegar.\nSabe de uma coisa?{BE01}\nVou resolver isso para você passar.\nEspere por mim na Rota 5.
+5 = Vai para a Cidade de Driftveil agora?{BE01}\nClaro, afinal há um Ginásio Pokémon lá.\nAh...{BE01}\nSó que você não vai conseguir passar.\nQuer saber?{BE01}\nVou resolver isso para você passar.\nEspere por mim na Rota 5.
 6 = O que você quer fazer...\nO que seu Pokémon quer fazer...{BE01}\nNão seria incrível se os desejos\nde vocês combinassem?
 7 = Elesa: Acho que meu verdadeiro eu é\naquele que batalha como Líder de Ginásio.{BE01}\nO trabalho de modelo é fazer a visão\nde outra pessoa parecer realidade.{BE00}\nÉ interessante, mas não é fácil...
 8 = Você encara andar numa montanha-russa?{BE01}
@@ -12,7 +12,7 @@
 11 = Se apertar os interruptores, o trajeto\nda montanha-russa vai mudar.
 12 = Seu desafio ao Ginásio de Nimbasa\nestá chegando ao fim.{BE01}\nMas, se não me derrotar,\nnão vai conhecer a senhorita Elesa.{BE01}
 13 = Também sou Treinador Pokémon e fui\nfortalecido pela senhorita Elesa.{BE01}\nVou mostrar poder e estilo à altura\ndeste Ginásio.{BE01}
-14 = É um prazer batalhar contra um\nTreinador forte e honrado como você!{BE01}
+14 = É um prazer batalhar contra um\nTreinador forte e digno como você!{BE01}
 15 = Se mantiver a calma e não se confundir\ncom os mecanismos deste Ginásio, vai{BE00}\nconseguir derrotar a senhorita Elesa...{BE00}\ne qualquer outro Treinador também!
 16 = {0100:0000} apertou o interruptor.{BE01}\nO trajeto da montanha-russa\nfoi alterado!
 17 = E então? Vejo que ficou surpreso!{BE01}\nVocê imaginaria que este Ginásio\né uma montanha-russa?{BE01}\nCerto, vou explicar...\nE leve isto também!{BE01}

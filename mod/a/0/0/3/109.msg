@@ -1,10 +1,10 @@
 0 = Você acha que todas as pessoas\ndo mundo podem se entender?
 1 = Entendo. Eu também acho!
 2 = Bem... mas você e seus Pokémon\nse entendem.{BE01}\nNão é mesmo?
-3 = Isso aconteceu comigo uma vez, depois de\neu atravessar uma ponte.{BE01}\nQuando eu estava sem saber o que fazer,\nquem me ajudou foi um desconhecido...{BE01}\nNo fim das contas, ajudar uns aos outros é\nimportante na vida.
+3 = Aconteceu comigo uma vez, do outro lado de\numa ponte.{BE01}\nEu não sabia o que fazer, e\nquem me ajudou foi um desconhecido...{BE01}\nNo fim das contas, ajudar uns aos outros é\nimportante na vida.
 4 = O que é uma mente forte?\nO que é bondade?{BE01}\nHá Treinadores e Pokémon\nque possuem essas qualidades?
 5 = Da próxima vez que eu for ao\nConectamundos, quero registrar um Poder{BE00}\nde Passe e fazer todo mundo sorrir!
 6 = {BE09:0002}As pessoas que visitaram o Conectamundos\nesconderam itens em algum lugar...{BE00}\nO Conectamundos é único, não é?{BE09:0000}
-7 = Quero que as outras pessoas gostem\nde mim... E há uma recompensa...{BE01}\nNão tem problema ajudar as pessoas\ncom essas motivações.{BE00}\nPorque ajudar, por si só, já é incrível!
-8 = Viver é usar o tempo que você recebeu.\nVocê não pode recuperar o tempo perdido.{BE01}\nNão se esqueça disso...
+7 = Tem quem ajude para que gostem\ndele... Tem quem ajude pela recompensa...{BE01}\nE tudo bem. Ajudar\nos outros, por si{BE00}\nsó, já é incrível!
+8 = Viver é usar o tempo que nos foi dado.\nVocê não pode recuperar o tempo perdido.{BE01}\nNão se esqueça disso...
 9 = A felicidade está aqui hoje e some amanhã.{BE01}\nNão existe felicidade eterna, então\nnão se deixe levar pela ganância.

@@ -447,7 +447,7 @@
 446 = O usuário arma uma armadilha de pedras\nflutuantes ao redor da equipe oposta.\nEla fere oponentes que entrarem na luta.
 447 = O usuário enrola o alvo numa planta\ne o faz tropeçar. Quanto mais pesado\no alvo, maior o dano.
 448 = O usuário ataca com uma onda sonora\nbaseada nas palavras que aprendeu.\nPode também confundir o alvo.
-449 = O usuário dispara incontáveis tiros de\nluz no alvo. Seu tipo varia conforme\no Plate que o usuário estiver segurando.
+449 = O usuário dispara incontáveis tiros de\nluz no alvo. Seu tipo varia conforme\na Placa que o usuário estiver segurando.
 450 = O usuário morde o alvo. Se ele estiver\nsegurando uma fruta, o usuário a come\ne ganha seu efeito.
 451 = O usuário ataca com uma carga elétrica.\nPode usar a eletricidade restante\npara aumentar seu Atq. Esp.
 452 = O usuário choca seu corpo rústico\ncontra o alvo para atacar.\nO usuário também sofre danos sérios.

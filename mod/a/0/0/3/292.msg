@@ -1,2 +1,2 @@
-0 = Batalhar com o senhor N revelará\nse ele é um verdadeiro herói.{BE01}\nTambém revelará como você se sente\nsobre proteger o mundo atual,{BE00}\nonde pessoas vivem com Pokémon.{BE01}
-1 = Uma batalha entre você e o nosso senhor N\nrevelará se o nosso senhor N é{BE00}\num herói ideal.{BE01}\nEla também revelará como você se sente\nsobre proteger o mundo atual,{BE00}\nonde pessoas vivem com Pokémon.{BE01}
+0 = Batalhar com o senhor N revelará\nse ele é um verdadeiro herói.{BE01}\nE também a sua vontade de\nproteger o mundo de hoje,{BE00}\nonde pessoas vivem com Pokémon.{BE01}
+1 = Batalhar com o senhor N\nrevelará se ele é o{BE00}\nherói ideal.{BE01}\nE também a sua vontade de\nproteger o mundo de hoje,{BE00}\nonde pessoas vivem com Pokémon.{BE01}

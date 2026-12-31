@@ -3,7 +3,7 @@
 2 = Que bom que veio!{BE01}\nSeu {0102:0000} e\n{0102:0001} estão muito bem.{BE01}\nOs dois parecem se dar muito bem!
 3 = Que bom que veio!{BE01}\nSeu {0102:0000} e\n{0102:0001} estão muito bem.{BE01}\nOs dois parecem se dar bem.
 4 = Que bom que veio!{BE01}\nSeu {0102:0000} e\n{0102:0001} estão muito bem.{BE01}\nOs dois não parecem gostar muito\num do outro.
-5 = Que bom que veio!{BE01}\nSeu {0102:0000} e\n{0102:0001} estão muito bem.{BE01}\nOs dois preferem brincar com outros\nPokémon do que um com o outro.
+5 = Que bom que veio!{BE01}\nSeu {0102:0000} e\n{0102:0001} estão muito bem.{BE01}\nOs dois preferem brincar com outros\nPokémon a brincar um com o outro.
 6 = Ah, é você!{BE01}\nEstávamos cuidando dos seus Pokémon,\ne nossa, que surpresa levamos!{BE01}\nSeu Pokémon estava com um Ovo!{BE01}\nNão sabemos como ele foi parar lá,\nmas o seu Pokémon estava com ele.{BE01}\nVocê quer ficar com ele, não quer?
 7 = {0100:0000} recebeu o Ovo do\nSenhor da Creche.
 8 = Cuide bem dele.
@@ -26,7 +26,7 @@
 25 = Você não tem dinheiro suficiente...
 26 = {0100:0001} pegou {0101:0000} de volta\ncom a Senhora da Creche.{BE01}
 27 = Quer levar o outro\ntambém?
-28 = Hein? Ora, ora.{BE01}\nSe deixar esse Pokémon comigo,\nvocê vai ficar com apenas um.{BE01}\nÉ melhor você capturar mais\nalguns, se quer a minha opinião.
+28 = Hein? Ora, ora.{BE01}\nSe deixar esse Pokémon comigo,\nvocê vai ficar com apenas um.{BE01}\nÉ melhor você capturar mais\nalguns, se quer saber a minha opinião.
 30 = Deixar Pokémon
 31 = Pegar de volta
 32 = Cancelar

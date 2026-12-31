@@ -1,4 +1,4 @@
-0 = Ei, jovem! Já capturou um {0101:0000}?{BE01}\nSe sim, gostaria de trocar seu\n{0101:0000} pelo meu {0101:0001}?
+0 = Ei, jovem! Já capturou um {0101:0000}?{BE01}\nSe sim, quer trocar seu\n{0101:0000} pelo meu {0101:0001}?
 1 = Certo! Vamos trocar nossos Pokémon!{BE01}
 2 = Ah! Ah! Que Pokémon fofo! Por favor,\ncuide de {0101:0001} com carinho também.
 3 = Ei! Vamos lá!\nQuero trocar por um {0101:0000}...

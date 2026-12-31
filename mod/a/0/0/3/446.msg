@@ -1,6 +1,6 @@
 0 = Oh, Shaymin!{BE01}\nFalando em Shaymin,\nflores Gracídea são importantes!{BE01}\nTenho muitas flores Gracídea,\nentão vou dividir uma com você.{BE01}
-1 = Desde antigamente em Sinnoh, as pessoas\nfaziam buquês de flores Gracídea{BE00}\npara dar a alguém e demonstrar{BE00}\nsentimentos de gratidão.{BE01}\nNão é interessante?{BE01}\nAo dar um buquê de Gracídea,\nvocê não precisa dizer nada, e a{BE00}\npessoa já sabe da sua gratidão.{BE01}\nUm costume encantador!
-2 = Você conhece as flores Gracídea?{BE01}\nDesde antigamente em Sinnoh, as pessoas\nfaziam buquês de flores Gracídea{BE00}\npara dar a alguém e demonstrar{BE00}\nsentimentos de gratidão.
+1 = Em Sinnoh, desde antigamente, as pessoas\nfazem buquês de flores Gracídea{BE00}\npara dar a alguém e demonstrar{BE00}\nsentimentos de gratidão.{BE01}\nNão é interessante?{BE01}\nAo dar um buquê de Gracídea,\nvocê não precisa dizer nada, e a{BE00}\npessoa já sabe da sua gratidão.{BE01}\nUm costume encantador!
+2 = Você conhece as flores Gracídea?{BE01}\nEm Sinnoh, desde antigamente, as pessoas\nfazem buquês de flores Gracídea{BE00}\npara dar a alguém e demonstrar{BE00}\nsentimentos de gratidão.
 3 = Cada Insígnia de Ginásio conta a história\nde uma vitória suada contra{BE00}\num oponente digno.{BE01}\nEu consigo olhar uma Insígnia de Ginásio\ne contar essa história.{BE01}\nPosso ver uma das suas Insígnias?
 4 = Tudo bem. Não precisa mostrar nada.\nSuas lembranças já bastam, com certeza!
 5 = Qual Insígnia você vai me mostrar?

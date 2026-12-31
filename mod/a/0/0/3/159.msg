@@ -11,7 +11,7 @@
 10 = Boa sorte pra mim!\nBoa sorte pra você!
 11 = Vou assistir a um jogo de beisebol\nneste fim de semana.
 12 = Estou numa batalha chamada trabalho!\nÉ bem difícil. Por isso é tão divertida!
-13 = Hmmm... Talvez seja uma boa ideia\nvestir seu Pokémon.
+13 = Hmmm... Talvez seja uma boa ideia\nfantasiar seu Pokémon.
 14 = Você já teve uma batalha Pokémon\ncom o Líder de Ginásio Burgh?{BE01}\nEle é meio estranho, mas gosta muito\nde Pokémon.
 15 = Faz muito tempo que não viajo com meus\nPokémon. Estou com vontade de viajar...
 16 = Vou à região de Kanto\na negócios.

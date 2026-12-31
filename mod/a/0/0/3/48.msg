@@ -14,9 +14,9 @@
 13 = Fruta Pecha
 14 = Fruta Rawst
 15 = Fruta Aspear
-16 = Um {0109:0000}!\nAgora é todo seu!{BE01}
+16 =  {0109:0000}!\nAgora é sua!{BE01}
 17 = Aaaai, você é demais!\nVolte amanhã também, por favor!
-18 = Enquanto o artista gosta de criar\numa obra, não importa se o{BE00}\nresultado for julgado bom ou ruim.
-19 = Se capturar um Pokémon\ndo tipo {0103:0000}, mostre para mim!{BE00}\nEu dou uma coisinha para você.
+18 = Se o artista se diverte criando,\npouco importa se julgam{BE00}\na obra boa ou ruim.
+19 = Se capturar um Pokémon\ndo tipo {0103:0000}, mostre para mim!{BE00}\nEm troca, dou uma coisinha para você.
 20 = O Pokémon que você escolheu não é\no que eu pedi.{BE01}\nO que quero pintar é um Pokémon\ndo tipo {0103:0000}!
-21 = Oh!\nA forma desse Ovo...{BE01}\nMagnífico! Me arrepia!\nÉ eletrizante! Faz-me tremer!{BE01}\nAh, nem eu consigo dizer de que tipo\né um Ovo!
+21 = Oh!\nA forma desse Ovo...{BE01}\nMagnífica! Me arrepia!\nÉ eletrizante! Chego a tremer!{BE01}\nAh, nem eu consigo dizer de que tipo\né um Ovo!

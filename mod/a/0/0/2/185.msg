@@ -17,7 +17,7 @@
 16 = Uma grande cidade com arranha-céus\nque perfuram as nuvens.
 17 = Ginásio de Castelia
 18 = Centro Pokémon
-19 = Análises de Transeuntes
+19 = Análise de Passantes
 20 = Serviços de Avaliação de Nomes
 21 = Massagem Pokémon
 22 = Royal Unova
@@ -26,8 +26,8 @@
 25 = Centro Pokémon
 26 = Teatro Musical
 27 = Metrô de Batalha
-28 = Grande Estádio
-29 = Pequena Quadra
+28 = Estádio Grande
+29 = Quadra Pequena
 30 = Uma cidade portuária que distribui muitos\nprodutos e dá acesso à região de Unova.
 31 = Ginásio de Driftveil
 32 = Centro Pokémon

@@ -3,4 +3,4 @@
 3 = {BD02}GAME FREAK\n{BD02}Toda a equipe
 4 = JOGADOR: {0100:0000}
 5 = {BD03:0000}GAME FREAK\n{BD03:0000}Toda a equipe
-6 = Este documento certifica\nque você concluiu com sucesso\nseu\nPokédex Nacional.
+6 = Este documento\ncertifica que você\nconcluiu com sucesso\nsua Pokédex Nacional.

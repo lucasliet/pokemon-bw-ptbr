@@ -10,6 +10,6 @@
 9 = Certo, então é Pansage?
 10 = Certo, então é Pansear?
 11 = Certo, então é Panpour?
-12 = Então, qual Pokémon você quer\nevoluir...{BE01}\nPansage, Pansear ou Panpour?
-13 = Sim, é verdade.{BE01}\nÉ difícil escolher um.\nQuando decidir, me avise!
-14 = Estique os polegares e dobre\nos outros dedos.{BE01}\nEssa é a pose de joinha. Significa OK! Em\nalguns lugares, também significa dinheiro!
+12 = Então, qual Pokémon\nvocê quer evoluir?{BE01}\nPansage, Pansear ou Panpour?
+13 = Sim, é verdade.{BE01}\nÉ difícil escolher um só.\nQuando decidir, me avise!
+14 = Estique o polegar e dobre\nos outros dedos.{BE01}\nEssa é a pose de joinha. Significa OK! Em\nalguns lugares, também significa dinheiro!

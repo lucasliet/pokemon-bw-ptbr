@@ -46,7 +46,7 @@
 46 = Informações
 47 = Voltar
 48 = Gostaria de ver ou enviar\nFotos do Musical?
-49 = Com Fotos do Musical, você pode publicar\numa foto tirada no Musical Pokémon em{BE00}\nCidade de Nimbasa usando o Gravador VS.{BE01}\nTambém dá para ver fotos de outros,\nseparadas pelo Pokémon preferido.{BE01}
+49 = Com Fotos do Musical, você pode publicar\numa foto tirada no Musical Pokémon na{BE00}\nCidade de Nimbasa usando o Gravador VS.{BE01}\nTambém dá para ver fotos de outros,\nseparadas pelo Pokémon preferido.{BE01}
 50 = Ver ou enviar
 51 = Informações
 52 = Voltar

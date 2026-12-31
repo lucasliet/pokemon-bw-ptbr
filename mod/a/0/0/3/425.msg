@@ -23,7 +23,7 @@
 23 = É um pedido interessante, mas... Nem\nmesmo eu posso ensinar um golpe a um Ovo.
 24 = Hmm... Parece que este Pokémon\njá conhece {0107:0000}.
 25 = Drayden: O poder do Meteoro do Dragão é\nexcepcional, mas usá-lo reduz{BE00}\no Atq. Esp. de quem usa.
-26 = Sua busca por poder trouxe você\naté aqui...{BE01}\nMuito bem.{BE01}\nVou recompensar sua paixão com alguns\ngolpes absolutamente espantosos.{BE01}\nSão os golpes definitivos!{BE01}\nDevo ensiná-los aos\nseus Pokémon?
+26 = Sua busca por poder trouxe você\naté aqui...{BE01}\nMuito bem.{BE01}\nVou recompensar sua paixão com alguns\ngolpes absolutamente incríveis.{BE01}\nSão os golpes definitivos!{BE01}\nDevo ensiná-los aos\nseus Pokémon?
 28 = Os Pokémon com você não podem\naprender esses golpes!{BE01}\nVá falar com a minha esposa! Keh!!
 29 = Hmm... Bem, tudo bem também.\nVolte se mudar de ideia.
 30 = Pois bem, a qual Pokémon devo ensinar?{BE01}

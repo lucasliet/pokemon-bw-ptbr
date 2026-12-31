@@ -142,7 +142,7 @@
 142 = Invólucro
 143 = Toque Venenoso
 144 = Regenerador
-145 = Bico Grande
+145 = Peito Forte
 146 = Ímpeto de Areia
 147 = Pele Milagrosa
 148 = Analítico

@@ -1,5 +1,5 @@
 0 = Cidade de Lacunosa\nMetódica e organizada
-1 = Boas-vindas à Cidade de Lacunosa.{BE01}\nNesta cidade, as pessoas vivem com tanta\norganização quanto um relógio, o dia todo.{BE01}\nSe você aproveitar bem a luz do sol,\nconseguirá dormir muito bem à noite.
+1 = Boas-vindas à Cidade de Lacunosa.{BE01}\nNesta cidade, as pessoas vivem\no dia todo com a precisão de um relógio.{BE01}\nSe você aproveitar bem a luz do sol,\nconseguirá dormir muito bem à noite.
 2 = Ora, olá, jovem viajante!{BE01}\nQuer ouvir uma velha história\nda Cidade de Lacunosa?{BE01}\nTenha paciência, sou uma senhora que\ngosta de contar histórias à moda antiga!
 3 = Há um buraco enorme\natrás desta cidade.{BE01}\nHá muito tempo, um meteoro gigantesco\ncaiu do céu e abriu esse buraco.{BE01}\nUm monstro muito assustador estava\nescondido dentro do meteoro!{BE01}\nDizem que o monstro vinha à aldeia\nà noite, trazendo um vento gelado, e{BE00}\nlevava pessoas e Pokémon embora...{BE01}\nEntão os moradores ergueram muralhas\ncontra o monstro e criaram uma regra:{BE00}\nninguém podia sair depois de escurecer.{BE01}
 4 = ...É claro que hoje em dia ninguém acredita\nnessas coisas.{BE01}\nMas sabe...{BE01}\nMesmo agora, os moradores desta cidade\nficam em casa depois de escurecer.{BE00}\nNão é estranho?{BE01}\nAcho que histórias e tradições antigas\ninfluenciam um pouco nossa vida atual.

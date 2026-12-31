@@ -211,7 +211,7 @@
 211 = Dispara os espinhos venenosos\ndo corpo em todas as direções.\nSeu formato redondo dificulta nadar.
 212 = Ergue as pinças com marcas que\nparecem olhos para intimidar.\nTambém as abaixa com violência.
 213 = Guarda frutas na concha.\nCom o tempo, elas fermentam\ne viram sucos deliciosos.
-214 = Adora mel doce. Para ficar com\ntodo o mel, afasta rivais usando\nseu chifre favorito.
+214 = Adora mel doce. Para ficar com\ntodo o mel, afasta rivais usando\nseu precioso chifre.
 215 = Um Pokémon esperto e ardiloso.\nDois podem roubar ovos: um deles\ndistraí os pais enquanto o outro age.
 216 = Deixa o mel penetrar nas patas\npara poder lambê-las o tempo todo.\nCada pata tem um sabor único.
 217 = Em seu território, deixa arranhões\nem árvores que dão\nfrutas deliciosas.

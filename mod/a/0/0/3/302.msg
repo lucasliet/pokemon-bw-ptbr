@@ -1,7 +1,7 @@
-0 = Olá, olá!\nEu sou o Avaliador de Apelidos oficial!{BE01}\nQuer que eu avalie os apelidos\ndos seus Pokémon?
+0 = Olá, olá! Eu sou\no Avaliador de Nomes oficial!{BE01}\nQuer que eu avalie os apelidos\ndos seus Pokémon?
 1 = Qual apelido de Pokémon\ndevo avaliar?{BE01}
-2 = Hmmm. {0102:0000}, é isso?{BE01}\nParece bom! É um nome bem “a sua cara”\nmesmo.{BE01}\nMas, se quiser mudar, posso ajudar\nvocê a fazer isso. Que tal?
-3 = Excelente! Qual novo apelido\nvocê gostaria de dar?{BE01}
+2 = Hmmm. {0102:0000}, é isso?{BE01}\nParece bom! É um\nnome bem a sua cara.{BE01}\nMas, se quiser mudar, posso ajudar\nvocê a fazer isso. Que tal?
+3 = Excelente! Que novo apelido\nvocê quer dar?{BE01}
 4 = Feito! A partir de agora, este Pokémon\nserá conhecido como {0102:0000}!{BE01}\nVocê tem razão, esse nome combina mais\ncom ele. Muito bem!
 5 = Tudo bem! Volte a me ver se\nmudar de ideia.
 6 = Feito! A partir de agora, este Pokémon\nserá conhecido como {0102:0000}!{BE01}\nNão parece diferente de antes, mas\nsabemos que este nome é muito superior!{BE00}\nQue sorte a sua!

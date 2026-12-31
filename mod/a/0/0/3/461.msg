@@ -2,7 +2,7 @@
 1 = O mestre voltou! Gostaria de\ndesafiar um Teste de Batalha?
 2 = Me desculpe...{BE01}\nPode ser cedo demais para você desafiar\num Teste de Batalha.{BE01}\nVolte depois de terminar\nsua jornada e ganhar força.
 3 = Até a próxima.
-4 = Qual desafio você gostaria,\nIndividual ou Dupla?
+4 = Qual desafio você quer: Batalha\nIndividual ou Dupla?
 5 = Então, vamos começar.{BE01}\nLembre-se de que, depois de iniciar\no desafio, você enfrentará cinco batalhas{BE00}\nsem nenhuma pausa.{BE01}\nAgora, escolha o Pokémon com que\ngostaria de batalhar.{BE01}
 6 = Salvando...\nNão desligue o console.
 7 = Agora, começa o Teste de Batalha!\nPor favor, entre!{BE01}

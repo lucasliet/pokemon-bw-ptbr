@@ -211,7 +211,7 @@
 211 = Dispara os espinhos venenosos\ndo corpo em todas as direções.\nSeu formato redondo dificulta nadar.
 212 = Ergue as pinças com marcas que\nparecem olhos para intimidar.\nTambém as abaixa com violência.
 213 = Guarda frutas na concha.\nCom o tempo, elas fermentam\ne viram sucos deliciosos.
-214 = Adora mel doce. Para ficar com\ntodo o mel, afasta rivais usando\nseu chifre favorito.
+214 = Adora mel doce. Para ficar com\ntodo o mel, afasta rivais usando\nseu precioso chifre.
 215 = Um Pokémon esperto e ardiloso.\nDois podem roubar ovos: um deles\ndistraí os pais enquanto o outro age.
 216 = Deixa o mel penetrar nas patas\npara poder lambê-las o tempo todo.\nCada pata tem um sabor único.
 217 = Em seu território, deixa arranhões\nem árvores que dão\nfrutas deliciosas.
@@ -587,7 +587,7 @@
 587 = A energia feita nas bolsas elétricas\ndas bochechas é armazenada em sua\nmembrana e liberada ao planar.
 588 = Esses misteriosos Pokémon evoluem\nquando recebem estímulo elétrico\nestando no mesmo lugar que Shelmet.
 589 = Voam em alta velocidade golpeando\ncom lanças pontudas. Mesmo em apuros,\nenfrentam os oponentes com bravura.
-590 = Atrai pessoas com seu padrão de Poké\nBall, soltando esporos venenosos. O\nmotivo do disfarce é um mistério.
+590 = Atrai pessoas com seu padrão de Poké\nBola, soltando esporos venenosos. O\nmotivo do disfarce é um mistério.
 591 = Atrai a presa dançando e balançando\nos chapéus dos braços, que parecem\nPoké Bolas, em movimento de vaivém.
 592 = Envolve o corpo do oponente com os\nbraços finos como um véu e afunda\nno fundo do oceano.
 593 = Navios e tripulações que entram no\nhabitat de Jellicent: todos afundados,\ntodos perdidos, todos desaparecidos.

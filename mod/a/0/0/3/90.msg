@@ -4,6 +4,6 @@
 3 = Fico assistindo ao treino em silêncio.\nÉ que confio nos atletas!
 4 = Hum-hum! Posso copiar essa jogada no\nmeu próximo jogo.
 5 = Você viu?\nQue jogada de força incrível!{BE01}\nForça e garra!
-6 = Nossa! Esse pode ser o jogo da vida!\nTalvez eu testemunhe a história!
+6 = Nossa! Esse pode ser o jogo da vida!\nTalvez eu veja a história acontecer!
 7 = Uauuu! Que legaaal!\nUm dia quero estar naquela quadra!
-8 = Acredito em ganhar muito dinheiro! ...Não,\nquero dizer que vou conquistar a glória!
+8 = Vou ganhar uma bolada! ...Quer\ndizer, vou conquistar a glória!

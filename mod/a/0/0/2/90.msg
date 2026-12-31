@@ -63,7 +63,7 @@
 62 = Domingo Pokémon
 63 = Praça do Desafio
 64 = Desafio de Batalha
-65 = Quadra de Treinadores
+65 = Quadra dos Treinadores
 66 = Tour de Batalha
 67 = Concerto
 68 = Presente Wi-Fi
@@ -93,4 +93,4 @@
 93 = Festa Pokémon 18
 94 = Festa Pokémon 19
 95 = Festa Pokémon 20
-108 = um evento de site
+108 = um local de evento

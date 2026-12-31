@@ -1,12 +1,12 @@
-0 = Olá! Gostaria de ir a Torre União?
-1 = As pessoas são bem diferentes,\ndependendo de onde vivem.{BE01}\nÉ meio surpreendente que regras e\nmodos de pensar mudem só porque{BE00}\nos lugares onde vivemos são diferentes!
-2 = Uma pessoa vai embarcar!\nPor favor, suba a bordo!{BE01}
-3 = Torre União é um lugar onde Treinadores\nde todo o mundo se reúnem!{BE01}\nSe tiver amigos que moram longe,\ntalvez possa ter um reencontro feliz!{BE01}
+0 = Olá! Gostaria de ir à Torre União?
+1 = As pessoas são bem diferentes,\ndependendo de onde vivem.{BE01}\nChega a ser surpreendente como\nas regras e o jeito de pensar{BE00}\nmudam de um lugar para outro!
+2 = Uma pessoa vai embarcar!\nPode subir a bordo!{BE01}
+3 = A Torre União é um lugar onde Treinadores\nde todo o mundo se reúnem!{BE01}\nSe tiver amigos que moram longe,\ntalvez role um feliz reencontro!{BE01}
 4 = Volte sempre!
 5 = Sim
 6 = Não
 7 = O que foi?
-8 = Tanto Pokémon quanto pessoas encontrarão\nseu parceiro destinado algum dia!{BE01}\nAcredito nisso porque minha irmã,\nque se casou, me disse!
+8 = Um dia, tanto os Pokémon quanto\nas pessoas encontram sua alma gêmea!{BE01}\nAcredito nisso porque foi minha irmã\ncasada quem me disse!
 9 = Vim à Cidade de Castelia para ter\numa aula de dança!
 10 = O que você quer?{BE01}\nAh! O grupo de dança! Você vai\nme apresentar ao grupo!{BE01}\nAh! Então, antes disso, vamos fazer\numa batalha Pokémon!
 11 = Eu era ótima nas aulas de Pokémon!{BE01}

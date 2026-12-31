@@ -1,8 +1,8 @@
 0 = O seu favorito é {0101:0000}, não é?
-1 = O seu favorito é aquele Ovo, não é?
+1 = O seu favorito é esse Ovo, não é?
 2 = Isso! Acertei! Eu sabia!
 3 = O quê? O seu favorito não é {0101:0000}?!
-4 = ...Ah? Então o seu favorito\né mesmo aquele Ovo, não é?
+4 = ...Ah? Então o seu favorito\né mesmo esse Ovo, não é?
 5 = Quero saber\no Pokémon favorito de todo mundo!
 6 = Quando bater o cansaço, descanse!\nIsso vale para pessoas e Pokémon.
 7 = Quer curar seus Pokémon?\nAh, foi maaaal!{BE01}

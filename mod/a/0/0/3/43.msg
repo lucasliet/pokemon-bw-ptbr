@@ -1,14 +1,14 @@
 0 = Burgh: Vamos! Por aqui!{BE01}
 1 = Burgh: A Equipe Plasma...\nEles levaram o Pokémon desta moça.{BE01}
-2 = Bianca: {0100:0000}, será que\npodemos fazer algo? Meu Munna...{BE01}\nA Equipe Plasma levou ele...{BE01}
+2 = Bianca: {0100:0000}, o que\neu faço? A minha Munna...{BE01}\nA Equipe Plasma levou ela...{BE01}
 3 = ???: Ouvi o grito desta moça e corri\natrás do ladrão o mais rápido que pude.{BE01}\nMas esta cidade é tão grande e cheia...\nAcho que perdi ele de vista.{BE01}
 4 = Burgh: Iris...\nVocê fez tudo o que pôde.{BE01}
-5 = Iris: Mas isso é horrível!{BE01}\nLevar Pokémon dos outros é maldade!{BE01}\nPorque é muito bom quando\npessoas e Pokémon estão juntos!{BE01}\nCada um tem algo que o outro\nnão tem, e um ajuda o outro!{BE01}
+5 = Iris: Mas isso é horrível!{BE01}\nLevar Pokémon dos outros é maldade!{BE01}\nÉ tão bom quando\npessoas e Pokémon estão juntos!{BE01}\nCada um tem algo que o outro\nnão tem, e um ajuda o outro!{BE01}
 6 = Bianca: Iris...{BE01}
-7 = Burgh: Exato!\nNão tema! Vamos recuperar esse Pokémon.{BE01}
+7 = Burgh: Exato! Não se preocupe!\nVamos recuperar esse Pokémon.{BE01}
 8 = Certo, {0100:0000}?{BE01}
 9 = Certo, {0100:0000}?{BE01}
-10 = Dito isso, encontrar uma pessoa ou um\nPokémon aqui na Cidade de Castelia será{BE00}\ncomo procurar uma agulha num palheiro.{BE01}
+10 = Só que encontrar uma pessoa ou um\nPokémon aqui na Cidade de Castelia é{BE00}\ncomo procurar uma agulha num palheiro.{BE01}
 11 = Equipe Plasma: Ora, um Líder de Ginásio?!{BE01}\nDa última vez deu tão certo que pensei\nem pegar outro Pokémon...{BE00}\nPensando melhor...{BE00}\nPreciso cair fora daqui!{BE01}
 12 = Burgh: {0100:0000}, vamos!{BE01}\nIris! Fique ao lado daquela moça.{BE01}
 13 = Burgh: {0100:0000}, vamos!{BE01}\nIris! Fique ao lado daquela moça.{BE01}
@@ -16,6 +16,6 @@
 15 = Iris: Vou ser a guarda-costas da Bianca.{BE01}\nEntão vá atrás daqueles bandidos, tá bom?
 16 = Iris: Vou ser a guarda-costas da Bianca.{BE01}\nEntão vá atrás daqueles bandidos, tá bom?{BE01}
 17 = Iris: Vou ser a guarda-costas da Bianca.{BE01}\nEntão vá atrás daqueles bandidos, tá bom?
-18 = Bianca: Ah, Munna, não acredito.{BE01}\nEu sou Treinadora e nem consigo proteger\nmeu próprio Pokémon... Desculpa...
+18 = Bianca: Ah, Munna, coitadinha...{BE01}\nEu sou Treinadora e nem consigo proteger\nmeu próprio Pokémon... Desculpa...
 19 = Quando alguém estiver te irritando\ne der vontade de gritar com a pessoa,{BE00}\ngrite para o mar!{BE01}\n...Sem ninguém por perto, claro.
 20 = Aquele barco preto...\nO que será?

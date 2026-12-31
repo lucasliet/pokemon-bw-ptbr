@@ -6,7 +6,7 @@
 5 = Como assim? Isso é um Ovo.\nNenhum Ovo deveria conhecer golpe algum.{BE01}
 6 = Tudo bem, então.\nQual golpe deve ser esquecido?{BE01}
 7 = Hum! O golpe {0107:0000}?\nEsse golpe deve ser esquecido?
-8 = Funcionou perfeitamente!{BE01}\nSeu Pokémon esqueceu completamente\no golpe {0107:0000}.
+8 = Deu tudo certo!{BE01}\nSeu Pokémon esqueceu completamente\no golpe {0107:0000}.
 20 = Qual golpe\n{0102:0000} deve lembrar?{BE01}
 21 = Lembrar o golpe\n{0107:0001}?
 22 = Desistir de tentar fazer \n{0102:0000} lembrar um golpe?

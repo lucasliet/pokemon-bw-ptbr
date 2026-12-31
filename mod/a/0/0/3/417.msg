@@ -1,10 +1,10 @@
-0 = Sabe, existem pessoas no mundo\ncom valores muito diferentes.{BE01}
-1 = Algumas pessoas curtem coisas que\nvocê talvez não ache divertidas...{BE01}\nTer muitos valores diferentes no\nmundo torna o lugar mais rico.{BE00}\nPelo menos é o que eu penso.{BE01}
+0 = Sabe, existem pessoas no mundo\ncom os valores mais diversos.{BE01}
+1 = Algumas pessoas curtem coisas que\nvocê talvez não ache divertidas...{BE01}\nEssa diversidade deixa o\nmundo mais rico.{BE00}\nPelo menos é o que eu penso.{BE01}
 2 = Eu gosto muito de viajar pelo mundo\ne conversar com pessoas diferentes, mas{BE00}\na mulher que mora aqui parece achar que{BE00}\nviver tranquilamente sozinha é importante.{BE01}
 3 = Growwwwf!
 4 = Então esta era a casa do Zoroark!{BE01}
-5 = O Zoroark usava sua ilusão para\nenganar pessoas e Pokémon. Ele queria{BE00}\nmanter as pessoas longe de seu covil.{BE01}\nOuvi dizer que este lugar era suspeito\ne vim dar uma olhada, mas parece que{BE00}\neu caí na mesma armadilha.{BE01}
-6 = O Zoroark reagiu muito forte ao\nPokémon que você está carregando...{BE01}\nDeve haver alguma história ali.\nUma briga, ou algo assim.{BE01}
+5 = O Zoroark usava sua ilusão para\nenganar pessoas e Pokémon. Ele queria{BE00}\nmanter as pessoas longe de seu covil.{BE01}\nDisseram que este lugar era suspeito,\ne vim dar uma olhada, mas parece que{BE00}\ntambém caí na armadilha.{BE01}
+6 = O Zoroark reagiu muito forte ao\nPokémon que está com você...{BE01}\nDeve haver alguma história ali.\nUma briga, ou algo assim.{BE01}
 7 = Um campo tão bonito, em um lugar\ncomo este...{BE01}\nÉ quase como se essa paisagem encantadora\nfosse a ilusão!{BE01}
 8 = A mulher suspeita atacou!{BE01}
 9 = O Pokémon desapareceu bem fundo\nna floresta...

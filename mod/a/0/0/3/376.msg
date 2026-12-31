@@ -1,5 +1,5 @@
 0 = Estou fazendo uma sopa deliciosa com\nlegumes bem cozidinhos.
-1 = Ela para de tagarelar enquanto cozinha,\no que já é uma bela vantagem para mim.
+1 = Enquanto cozinha, ela para de tagarelar,\no que para mim já é uma bela vantagem.
 2 = Mesmo jovem, você pode pegar um resfriado\nao se molhar nessa chuva fria.{BE01}\nSente-se e tome uma sopinha,\nque tal?
 3 = Isso mesmo. Você é jovem,\nnão precisa ter vergonha.{BE01}
 4 = Vamos, coma só um pouquinho.\nFaz bem para você.{BE01}\nQuer ouvir a história desta velhinha\npor um instante?{BE01}
@@ -12,7 +12,7 @@
 11 = Em um só dia, ele dá a volta\nna região de Unova inteira.{BE01}\nDe manhã, está no sul,\ne, à noite, está no norte.{BE01}\nEle aparece aqui à noite!
 12 = Parece que alguém em algum lugar deu uma\nlição naquele Pokémon das tempestades.{BE01}\nSerá que foi...?
 13 = Há muito tempo, eu era um belo rapaz,\ne minha esposa era uma moça liiinda.{BE00}\nEsta é uma história daqueles tempos.{BE01}\nBem aqui perto, um certo Pokémon\ndeu uma lição em Thundurus, que vivia{BE00}\ncausando problemas com seus raios.{BE01}\nPor uns 30 anos depois disso,\nThundurus ficou calmo e se escondeu{BE00}\nem algum lugar por aqui.
-14 = Há muito tempo, eu era um belo rapaz,\ne minha esposa era uma moça liiinda.{BE00}\nEsta é uma história daqueles tempos.{BE01}\nBem aqui perto, um certo Pokémon\ndeu uma lição em Tornadus, que vivia{BE00}\ncausando problemas com suas tempestades.{BE01}\nPor uns 30 anos depois disso,\nTornadus ficou calmo e se escondeu{BE00}\nem algum lugar por aqui.
+14 = Há muito tempo, eu era um belo rapaz,\ne minha esposa era uma moça liiinda.{BE00}\nEsta é uma história daqueles tempos.{BE01}\nBem aqui perto, um certo Pokémon\ndeu uma lição em Tornadus, que vivia{BE00}\ncausando problemas com suas ventanias.{BE01}\nPor uns 30 anos depois disso,\nTornadus ficou calmo e se escondeu{BE00}\nem algum lugar por aqui.
 15 = Se você entrar na grama alta durante\numa tempestade, ele pode aparecer.
 16 = Há um Pokémon que\nacalmou Thundurus.{BE01}\nLembro de ter ouvido que construíram um\nsantuário em homenagem a esse Pokémon{BE00}\nem algum lugar da Rota 14.
 17 = Há um Pokémon que\nacalmou Tornadus.{BE01}\nLembro de ter ouvido que construíram um\nsantuário em homenagem a esse Pokémon{BE00}\nem algum lugar da Rota 14.

@@ -10,7 +10,7 @@
 9 = Me diverti muito!{BE01}\nTroquei meu Pokémon pelo seu e,\npara completar, batalhamos.{BE01}\nFico tão feliz com os Pokémon!
 10 = Ora, que Treinador encantador!\nQue Pokémon você tem?{BE01}\nAh, seu {0101:0000}...{BE01}
 11 = Ele é muito apegado a você!\nDeve estar feliz ao seu lado.
-12 = Ele gosta um pouquinho de você...\nÉ mais ou menos isso.
+12 = Ele gosta de você...\nmais ou menos.
 13 = Hmm...\nTalvez ainda leve um tempo.
 14 = Fshh, fshh!
 15 = Puf...

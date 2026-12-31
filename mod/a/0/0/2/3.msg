@@ -55,7 +55,7 @@
 54 = Descartou {0202:0001} {0109:0000}.
 55 = Descartar\n{0202:0001} {0109:0000}?
 56 = As palavras da Juniper ecoaram...\n{0100:0000}! Há hora e lugar{BE00}\npara tudo! Mas não agora.
-57 = Você não pode descer da Bike aqui.
+57 = Você não pode descer da Bicicleta aqui.
 58 = As palavras da Juniper ecoaram...\n{0100:0000}! Há hora e lugar{BE00}\npara tudo! Mas não agora.
 59 = 
 60 = Usou uma MT.

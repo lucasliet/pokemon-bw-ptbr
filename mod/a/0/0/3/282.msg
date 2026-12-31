@@ -1,9 +1,9 @@
-0 = Trocar Pokémon ajuda você a se conectar\ncom o mundo!{BE00}\nO mundo vai ficar maior!{BE01}\nSe trocar Pokémon com muita gente,\nvai ficar feliz!{BE01}\nPorque vou dar algo bom para você!{BE01}\nEntão, Treinador, você já trocou Pokémon\ncom muita gente?
+0 = Trocar Pokémon ajuda você a se conectar\ncom o mundo!{BE00}\nO mundo vai ficar maior!{BE01}\nSe trocar Pokémon com muita gente,\nvai ficar feliz!{BE01}\nPorque eu vou dar um presentão!{BE01}\nEntão, Treinador, você já trocou Pokémon\ncom muita gente?
 1 = Olá, Treinador!{BE01}\nVocê já trocou Pokémon\ncom muita gente?
 2 = Ah, que ótimo.{BE01}\nEntão, deixe-me conferir com quantas\npessoas você trocou Pokémon.{BE01}
 4 = Troque Pokémon com bastante gente!{BE01}\nVou dar um presente se fizer isso.\nAlém do mais, é divertido!
-5 = Você trocou Pokémon com {0200:0000}?\nO mundo é bem maior que isso!{BE01}\nTroque com seus amigos ou use\na Estação de Trocas Global!
-6 = Zero? Você não trocou com ninguém?!\nMas o mundo é tão grande!{BE01}\nTroque com seus amigos ou use\na Estação de Trocas Global!
+5 = Você trocou Pokémon com {0200:0000}?\nO mundo é bem maior que isso!{BE01}\nTroque com seus amigos ou use\na Estação de Troca Global!
+6 = Zero? Você não trocou com ninguém?!\nMas o mundo é tão grande!{BE01}\nTroque com seus amigos ou use\na Estação de Troca Global!
 7 = Uau!\nVocê trocou com {0200:0000} pessoas!{BE01}
 8 = Uau! Muito bom!\nVocê trocou com {0201:0000} pessoas!{BE01}
 9 = Uau! Impressionante!\nVocê trocou com {0201:0000} pessoas!{BE01}

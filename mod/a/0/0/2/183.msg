@@ -63,10 +63,10 @@
 62 = Aumenta o Ataque se tiver\num problema de status.
 63 = Aumenta a Defesa se tiver\num problema de status.
 64 = Fere atacantes que usam\nqualquer golpe de dreno.
-65 = Fortalece golpes de tipo\nPlanta em apuros.
-66 = Fortalece golpes de tipo\nFogo em apuros.
-67 = Fortalece golpes de tipo\nÁgua em apuros.
-68 = Fortalece golpes de tipo\nInseto em apuros.
+65 = Fortalece golpes do tipo\nPlanta em apuros.
+66 = Fortalece golpes do tipo\nFogo em apuros.
+67 = Fortalece golpes do tipo\nÁgua em apuros.
+68 = Fortalece golpes do tipo\nInseto em apuros.
 69 = Protege o Pokémon do\ndano de recuo.
 70 = Intensifica a luz do sol\nse estiver em batalha.
 71 = Impede que o\ninimigo fuja.
@@ -119,7 +119,7 @@
 118 = O Pokémon pode coletar\nHoney de algum lugar.
 119 = O Pokémon pode ver o item\nsegurado pelo inimigo.
 120 = Fortalece golpes que\ncausam dano de recuo.
-121 = Muda de tipo conforme a\nPlate que está segurando.
+121 = Muda de tipo conforme a\nPlaca que está segurando.
 122 = Fortalece os Pokémon da\nequipe quando faz sol.
 123 = Reduz os PS do oponente\nenquanto ele dorme.
 124 = Rouba o item se atingido\npor outro Pokémon.

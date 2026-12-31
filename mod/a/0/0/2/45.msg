@@ -71,8 +71,8 @@
 70 = VOLTAR
 71 = 
 72 = 
-73 = Você checou sua Entrada.
-74 = Você checou a\nEntrada de {0100:0000}.
+73 = Você checou sua Conectárvore.
+74 = Você checou a\nConectárvore de {0100:0000}.
 75 = 
 76 = 
 77 = 
