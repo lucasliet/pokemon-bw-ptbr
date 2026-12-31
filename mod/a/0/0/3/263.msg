@@ -2,7 +2,7 @@
 1 = Não parece haver nada aqui...
 2 = O aroma adocicado\nse dissipou...
 3 = Pescou um Pokémon!{BE01}
-4 = Nem uma mordida...{BE01}
+4 = Nem uma beliscada...{BE01}
 5 = Recolheu a linha rápido demais!{BE01}
 6 = Recolheu a linha tarde demais!{BE01}
 7 = {0100:0000} foi levado para o Conectamundos!{BE01}

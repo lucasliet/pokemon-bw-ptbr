@@ -104,14 +104,14 @@
 103 = Cancelar a troca?
 104 = Aguardando o outro jogador terminar...
 105 = Ovo
-106 = A Carta que o Pokémon estava segurando\nfoi enviado ao seu PC.
+106 = A Carta que o Pokémon estava segurando\nfoi enviada ao seu PC.
 107 = 
 108 = 
 109 = 
 110 = 
 111 = O outro Treinador não pode\nreceber Carta. A troca será cancelada.
 112 = 
-113 = Escolha o Pokémon que quer oferecer.\nVocê pode selecionar até três Pokémon.
+113 = Escolha os Pokémon que quer oferecer.\nVocê pode selecionar até três Pokémon.
 114 = {BD03:0000}Selecionando...
 115 = {BD03:0000}Selecionado
 116 = {BD03:0000}Aguardando...
@@ -132,7 +132,7 @@
 131 = {0102:0001} voltou\nde {0100:0000}!
 132 = Boas-vindas de volta, {0102:0001}!
 133 = TROCA DESEJADA
-134 = Escolha o Pokémon que quer oferecer.\nVocê pode selecionar até três Pokémon.
+134 = Escolha os Pokémon que quer oferecer.\nVocê pode selecionar até três Pokémon.
 135 = Sua seleção está boa?
 136 = Aguardando a decisão do seu amigo.\nPor favor, espere...
 137 = Tudo bem selecionar um de cada\nentre os Pokémon escolhidos?

@@ -73,7 +73,7 @@
 73 = Piper: Lute com eficiência e sem\ndesperdício! Esse é o meu lema!{BE01}
 74 = Seu estilo de luta eficiente\né realmente maravilhoso!
 75 = Talvez haja mais na vida\ndo que eficiência...
-76 = Eficiência é tudo nas batalhas\ne nos negócios.{BE01}\nA Cidade Preta é eficiente.\nGosto disso num lugar!
+76 = Eficiência é tudo nas batalhas\ne nos negócios.{BE01}\nA A Cidade Preta é eficiente.\nGosto disso num lugar!
 77 = Miho: Eu sou adorável, e meu Pokémon\ntambém! Acha que pode ganhar de nós?{BE01}
 78 = Como a gente perdeu, sendo tão fofos?
 79 = Tenho pensado ultimamente que seria\nmelhor se meu Pokémon e eu voltássemos{BE00}\npara a natureza...

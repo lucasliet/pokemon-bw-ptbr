@@ -11,7 +11,7 @@
 10 = Não, valeu!
 11 = Ah, desculpe. Acabou tudo.{BE01}\nAquele tal de Charles comprou\ntudo o que eu tinha.
 12 = Você! Que bom que veio!\nQuer uma coisa boa?
-13 = Então me mostre um Pokémon de Nv. 30!{BE01}
+13 = Então me mostre um Pokémon Nv. 30 ou mais!{BE01}
 14 = Ah! Forte!{BE01}\nVocê, muito bom!\nPegue isto!{BE01}
 15 = Ah! Você, ainda não bom!{BE01}\nTreinar Pokémon\ne depois voltar aqui!
 16 = Você, que modéstia!\nPode querer coisa boa!

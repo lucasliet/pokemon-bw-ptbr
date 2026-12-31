@@ -20,10 +20,10 @@
 19 = Din din din!{BE01}\nResposta certa!\nAgora, a próxima pergunta.{BE01}
 20 = O item que cura paralisia é o\nCura Paralisia, mas...{BE01}\nQual dos seguintes itens\nacorda um Pokémon adormecido?
 21 = Din din din! Você acertou!\nResposta fantástica!{BE01}\nJá que você sabe tanto sobre condições\nde status, vou te dar isto!{BE01}
-22 = O Cura Total faz o que o nome sugere:\ncura todas as condições de status!
+22 = O O Cura Total faz o que o nome sugere:\ncura todas as condições de status!
 23 = Venha falar comigo se quiser\nfazer um quiz.
 24 = Bzzzzz!{BE01}\nQue pena... Resposta errada.\nTente de novo outra hora!
-25 = O quadro-negro explica as mudanças\nde status dos Pokémon em batalha.{BE01}
+25 = O quadro-negro explica as mudanças\nde atributos dos Pokémon em batalha.{BE01}
 26 = Sobre o que você quer ler?
 27 = Se envenenado, um Pokémon perde\nPS aos poucos durante a batalha.{BE01}\nO veneno continua após a batalha.\nPara curá-lo, use um Antídoto.{BE01}
 28 = A paralisia reduz a Velocidade\ne pode impedir o Pokémon de se mover.{BE01}\nEla continua após a batalha, então use um\nCura Paralisia.{BE01}

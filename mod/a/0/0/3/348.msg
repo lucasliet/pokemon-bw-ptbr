@@ -5,7 +5,7 @@
 4 = Esperamos sua próxima visita.
 5 = {0100:0000} recebeu\n{0101:0001}!
 6 = Sua equipe está cheia. Abra espaço\npara receber o presente.
-7 = {0100:0000} recebeu\no {FF00:0002}{0109:0001}{FF00:0000}!
+7 = {0100:0000} recebeu\n{FF00:0002}{0109:0001}{FF00:0000}!
 8 = Outro {0109:0000}? Você já\ntem muitos para aceitar mais.
 9 = {0100:0000} recebeu\n{0110:0001}!
 10 = {0100:0000} já\nconhece {0110:0001}.

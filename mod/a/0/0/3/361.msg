@@ -12,7 +12,7 @@
 11 = Alder: Hm. Viajar com um objetivo em mente\né algo louvável.{BE01}\nE o que pretende fazer\ndepois de se tornar Campeão?{BE01}
 12 = Cheren: O que mais existe além de\nlutar para se tornar mais forte?{BE01}\nO Treinador mais forte:\nesse é o Campeão.{BE01}
 13 = Alder: Hmm. Ficar mais forte...\nFicar mais forte, você diz...{BE00}\nSó isso basta como objetivo? Hmmm.{BE01}\nNão que eu esteja dizendo\nque seu modo de pensar está errado...{BE01}
-14 = Em minhas viagens, ajudei muita gente\na aprender a amar Pokémon. Acho isso{BE00}\nimportante também.{BE01}\nSe brincarem com aquelas crianças,\npoderão entender melhor.{BE01}\nVocês dois teriam uma batalha Pokémon\ncom aqueles dois?{BE01}
+14 = Em minhas viagens, ajudei muita gente\na aprender a amar Pokémon. Acho isso{BE00}\nimportante também.{BE01}\nSe brincarem com aquelas crianças,\npoderão entender melhor.{BE01}\nVocês dois topam uma batalha Pokémon\ncom aqueles dois?{BE01}
 15 = Ei, vocês dois. Venham\naqui um instante.{BE01}
 16 = Cheren: ...Entendido.{BE01}\nMas, antes disso...{BE01}
 17 = Cheren curou totalmente \nos Pokémon de {0100:0000}!
@@ -34,7 +34,7 @@
 33 = A ponte está levantada agora para deixar\nos navios passarem. Não podem atravessar.{BE01}\nSe pedissem ao Clay, o Líder de Ginásio\nde Driftveil, ele talvez... Bem, mas não{BE00}\nsei como falar com ele daqui...{BE01}\nSe falarem com a Líder de Nimbasa,\nElesa, ela talvez ajude.
 34 = A ponte está levantada agora para deixar\nos navios passarem. Não podem atravessar.{BE01}\nSe pedissem ao Clay, o Líder de Ginásio\nde Driftveil, ele talvez... Bem, mas não{BE00}\nsei como falar com ele daqui...{BE01}\nSe falarem com a Líder de Nimbasa,\nElesa, ela talvez ajude.{BE01}
 35 = Uma ponte não teria sentido\nse ninguém a atravessasse.{BE01}\nPontes conectam o mundo...\nNão há símbolo mais sólido do que esse.
-36 = Zumbe com força! É meu grito de batalha!\nBatalhe com força! Meus Pokémon!{BE01}
+36 = Soe com força! Minha canção de batalha!\nLutem com força! Meus Pokémon!{BE01}
 37 = Depois de batalhar contra você, entendi...{BE01}\nVocê é o melhor!\nToma! Isto é para você!{BE01}
 40 = Se quiser que seu Pokémon use\nesta Guitarra Elétrica,{BE00}\nvá ao Teatro Musical!{BE00}\nÉ estilo que não acaba mais!
 41 = Cheren: Só a força importa neste mundo.\nPelo menos era nisso que eu acreditava...{BE01}\nAté conhecer Alder aqui.{BE01}

@@ -37,7 +37,7 @@
 36 = BUSCAR POR INSTALAÇÃO
 37 = BUSCAR POKÉMON
 38 = BUSCAR SUA LOCALIZAÇÃO
-39 = BATALHAS LINK
+39 = BATALHAS CONEXÃO
 40 = METRÔ DE BATALHA
 41 = ENVIAR FOTO
 42 = VER FOTOS
@@ -86,7 +86,7 @@
 85 = VER VÍDEO\nDE BATALHA
 86 = 
 87 = OS 30 VÍDEOS DE BATALHA MAIS RECENTES
-88 = MELHORES VÍDEOS DE BATALHA\nBATALHA LINK
+88 = MELHORES VÍDEOS DE BATALHA\nBATALHA POR CONEXÃO
 89 = MELHORES VÍDEOS DE BATALHA\nMETRÔ DE BATALHA
 90 = LISTA DE VÍDEOS DE BATALHA\nDOS RESULTADOS DA BUSCA
 91 = 
@@ -161,7 +161,7 @@
 160 = {BD02}NÃO
 161 = SIM
 162 = NÃO
-163 = Tudo bem desconectar\nda Nintendo Wi-Fi Connection?
+163 = Tudo bem desconectar\nda Conexão Nintendo Wi-Fi?
 164 = Coliseu Individual,\nSem Restrições
 165 = Coliseu Individual,\nRegras Niveladas
 166 = Coliseu Individual,\nSem Restrições, Lançador Ativado
@@ -227,7 +227,7 @@
 226 = 22: Arcade de Batalha\nDupla
 227 = 23: Arcade de Batalha\nMúltipla
 228 = {BD02}TOQUE AQUI!
-229 = Tudo bem desconectar\nda Nintendo Wi-Fi Connection?
+229 = Tudo bem desconectar\nda Conexão Nintendo Wi-Fi?
 230 = 
 231 = Erro de autenticação.\nNão foi possível conectar.
 232 = Estes dados já estão registrados.\nToque na Tela de Toque para continuar.

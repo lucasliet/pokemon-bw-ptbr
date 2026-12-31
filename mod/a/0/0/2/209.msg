@@ -64,8 +64,8 @@
 63 = Batalha Rotativa
 64 = Sem Restrições
 65 = Regra Nivelada
-66 = Lançador Wonder Ativado
-67 = Lançador Wonder Desativado
+66 = Lançador Maravilha Ativado
+67 = Lançador Maravilha Desativado
 68 = Seu amigo encerrou\na batalha de comunicação.
 69 = Comunicando. Aguarde...
 70 = 
@@ -107,10 +107,10 @@
 106 = Quer fazer uma Batalha Dupla\nsem restrições?
 107 = Quer fazer uma Batalha Tripla\nsem restrições?
 108 = Quer fazer uma Batalha Rotativa\nsem restrições?
-109 = Quer fazer uma Batalha Individual\ncom regras de nível?
-110 = Quer fazer uma Batalha Dupla\ncom regras de nível?
-111 = Quer fazer uma Batalha Tripla\ncom regras de nível?
-112 = Quer fazer uma Batalha Rotativa\ncom regras de nível?
+109 = Quer fazer uma Batalha Individual\ncom regras niveladas?
+110 = Quer fazer uma Batalha Dupla\ncom regras niveladas?
+111 = Quer fazer uma Batalha Tripla\ncom regras niveladas?
+112 = Quer fazer uma Batalha Rotativa\ncom regras niveladas?
 113 = Escolha se quer usar os Pokémon\nda sua equipe ou da Caixa de Batalha.
 114 = Você recusou a oferta.
 115 = Parece que seu amigo\nnão pode participar.
@@ -135,8 +135,8 @@
 134 = Formato de Batalha{BD05:0078}: {FF00:0002}Rotativa{FF00:0000}
 135 = Regra de Batalha{BD05:0078}: {FF00:0002}Sem restrições{FF00:0000}
 136 = Regra de Batalha{BD05:0078}: {FF00:0002}Regras de nível{FF00:0000}
-137 = Lançador Wonder{BD05:0078}: {FF00:0002}Ligado{FF00:0000}
-138 = Lançador Wonder{BD05:0078}: {FF00:0002}Desligado{FF00:0000}
+137 = Lançador Maravilha{BD05:0078}: {FF00:0002}Ligado{FF00:0000}
+138 = Lançador Maravilha{BD05:0078}: {FF00:0002}Desligado{FF00:0000}
 139 = 
 140 = Parece que você não pode falar agora.
 141 = Individual

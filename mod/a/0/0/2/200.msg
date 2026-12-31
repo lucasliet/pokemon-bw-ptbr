@@ -82,12 +82,12 @@
 81 = Ah, sinto muito.\nTenho muito o que fazer agora.{BE00}\nVamos desenhar outra hora, tá?
 82 = A última letra do seu desenho\ntem que ser a primeira do meu?
 83 = Uau!\nVocê é muito bom!
-84 = Para de fazer caretas!\nDoi de tanto rir!
+84 = Para de fazer caretas!\nDói de tanto rir!
 85 = Ahaha!\nO que é isso?!
 86 = Uau, você é bom!\nVou tentar te imitar!
 87 = Adoro desenhar!\nPosso desenhar sem parar!
 88 = ...Aham... O que é isso?\nEra pra ser eu?
-89 = Oops!\nNão consigo ficar dentro das linhas!
+89 = Opa! Não consigo\nficar dentro das linhas!
 90 = Uma batalha? Claro, mas preciso\nde um tempo para me preparar.
 91 = Uma batalha? Claro, mas preciso\nde um tempo para me preparar.
 92 = Obrigado por esperar!\nVamos começar a batalha!{BE02:003C}
@@ -113,7 +113,7 @@
 112 = Mandou bem!\nIsso abriu meus olhos!
 113 = Incrível!\nNunca vi esse estilo de batalha!
 114 = Ah! Como você pôde usar aquele\nPokémon nessa situação?
-115 = Seu timing para trocar de\nPokémon é impecável!
+115 = Você troca de\nPokémon na hora exata!
 116 = Você quer trocar, né?\nClaro, espere só um pouquinho.
 117 = Uma troca? Claro, mas preciso de\num tempinho para me preparar.
 118 = 
@@ -250,8 +250,8 @@
 249 = 
 250 = Sem Restrições
 251 = Batalha Nivelada
-252 = Lançador Wonder ligado
-253 = Lançador Wonder desligado
+252 = Lançador Maravilha ligado
+253 = Lançador Maravilha desligado
 254 = Cancelar
 255 = Formato de Batalha{BD05:0073}: {FF00:0002}Batalha Individual{FF00:0000}
 256 = Formato de Batalha{BD05:0073}: {FF00:0002}Batalha Dupla{FF00:0000}
@@ -260,8 +260,8 @@
 259 = Formato de Batalha{BD05:0073}: Batalha Múltipla
 260 = Regras de Batalha{BD05:0073}: {FF00:0002}Sem Restrições{FF00:0000}
 261 = Regras de Batalha{BD05:0073}: {FF00:0002}Batalha Nivelada{FF00:0000}
-262 = Lançador Wonder{BD05:0073}: {FF00:0002}Ativado{FF00:0000}
-263 = Lançador Wonder{BD05:0073}: {FF00:0002}Desativado{FF00:0000}
+262 = Lançador Maravilha{BD05:0073}: {FF00:0002}Ativado{FF00:0000}
+263 = Lançador Maravilha{BD05:0073}: {FF00:0002}Desativado{FF00:0000}
 264 = 
 265 = 
 266 = 

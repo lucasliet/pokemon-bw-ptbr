@@ -57,7 +57,7 @@
 56 = ◇ Antigamente, o oceano ao redor da Cidade de Driftveil era cheio de veleiros que aproveitavam as correntes de vento.
 57 = ◇ Driftveil se desenvolveu como porto de cargas e pesca.
 58 = ◇ O mercado está repleto de produtos vindos de todo o mundo.
-59 = ◇ Os telhados laranjas da cidade realçam a beleza do pôr do sol.
+59 = ◇ Os telhados laranja da cidade realçam a beleza do pôr do sol.
 60 = ◇ A vista espetacular da imponente Ponte Charizard é imperdível.
 61 = ◇ O porto conta com uma enorme área de armazenamento frigorífico, repleta de contêineres refrigerados.
 62 = ◇ Pokémon podem ser encontrados na área de armazenamento frigorífico.
@@ -187,9 +187,9 @@
 186 = Nevasca
 187 = Granizo
 188 = Nebuloso
-189 = Está acontecendo um pó de diamante muito incomum!
-190 = Está acontecendo uma tempestade de raios muito incomum!
-191 = Está acontecendo uma tempestade forte muito incomum!
+189 = Está caindo um pó de diamante muito raro!
+190 = Está caindo uma tempestade de raios muito incomum!
+191 = Está caindo uma tempestade forte muito incomum!
 192 = {0105:0000}: {0100:0001}
 193 = {0100:0000}
 194 = {0100:0000}  {0100:0001}

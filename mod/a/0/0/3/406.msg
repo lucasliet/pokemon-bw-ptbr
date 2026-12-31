@@ -7,7 +7,7 @@
 6 = Giallo: A lenda de Unova fala de\nPokémon e pessoas trabalhando juntos{BE00}\npara construir um mundo novo!{BE01}\nA mensagem é tão simples\nquanto poderosa.{BE01}\nSe mudar o mundo faz de alguém um herói,\nentão qualquer pessoa pode virar herói.{BE01}\nQuando cada um de nós muda o que está\nem nosso poder mudar, o próprio mundo{BE00}\ntambém muda.{BE01}
 7 = Looker: A respeito da Equipe Plasma...{BE01}\nSou um oficial da Polícia Internacional,\ne você deve fornecer as{BE00}\ninformações que eu solicitar!{BE01}
 8 = Giallo: De fato, assim farei.{BE01}\nA Equipe Plasma me mudou, mas não\nmudou o mundo. Quero ver{BE00}\ncomo vocês vão se sair.{BE01}
-9 = Looker: Aceite meus agradecimentos!{BE01}\nAgora, sem contar\nGhetsis, o número de Sete{BE00}\nSábios ainda foragidos é {0200:0000}.{BE01}\nNo que eles estão pensando?\nO que eles desejam?{BE01}\nTenho enorme interesse em descobrir\nisso. Devo partir já!{BE01}
+9 = Looker: Aceite meus agradecimentos!{BE01}\nAgora, sem contar\nGhetsis, o número de{BE00}\nSábios ainda foragidos é {0200:0000}.{BE01}\nNo que eles estão pensando?\nO que eles desejam?{BE01}\nTenho enorme interesse em descobrir\nisso. Devo partir já!{BE01}
 10 = Looker: Agradeço-lhe imensamente!{BE01}\nCuriosamente, {0100:0000}... Há um assunto\nsobre o qual devemos conversar.{BE01}\nChegou aos meus ouvidos o relato de alguém\nmuito distante daqui. Essa pessoa avistou{BE00}\nalguém parecido com N e um...{BE00}\nPokémon do tipo Dragão.{BE01}\nParto para verificar a veracidade\ndesta informação.{BE00}\nAté a próxima, eu lhe desejo tudo de bom!{BE01}
 11 = Rota 14
 12 = Dicas de Treinador!{BE01}\n\nO número máximo de Caixas agora é 24!{BE01}\nEm outras palavras, você pode armazenar\n720 Pokémon!

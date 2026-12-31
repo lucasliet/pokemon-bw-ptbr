@@ -6,7 +6,7 @@
 5 = Vitória em uma\nbatalha de {011C:0000}!
 6 = Oba, {011C:0000}!\n{011C:0001}!
 7 = Desculpa, é {011C:0000}\n{011C:0001}.
-8 = {011C:0000}!\nObrigado!
+8 = {011C:0000}!\nValeu!
 9 = Neste momento, me sinto\n{011C:0000}!
 10 = {011C:0000} com certeza é\n{011C:0001}!
 11 = Tudo graças a\n{011C:0000}.

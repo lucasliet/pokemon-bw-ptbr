@@ -429,7 +429,7 @@
 449 = {BD01}uma {FF00:00FF}Caixa de Poffins
 450 = {BD01}uma {FF00:00FF}Bicicleta
 451 = {BD01}uma {FF00:00FF}Chave da Suíte
-452 = Carta do Carvalho
+452 = Carta de Oak
 453 = {BD01}uma {FF00:00FF}Pluma Lunar
 454 = {BD01}um {FF00:00FF}Cartão de Sócio
 455 = {BD01}uma {FF00:00FF}Flauta Celeste

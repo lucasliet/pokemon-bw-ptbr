@@ -1,7 +1,7 @@
 0 = No momento, exibimos obras com o tema\ndas lendas da região de Unova.
 1 = Se quiser ver as pinturas de Burgh,\nvá ao Ginásio Pokémon!
 2 = Título “Ideais e Verdade”
-3 = Título “Dragão Branco que Paira”
+3 = Título “Dragão Branco nas Alturas”
 4 = Título “Chama Branca”
 5 = Título “Dragão Negro que Pousa”
 6 = Título “Relâmpago Negro”

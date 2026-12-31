@@ -7,7 +7,7 @@
 6 = É isso aí! Que passos maneiros!{BE01}\nMas ficaria ainda mais legal\ncom uma equipe.{BE01}
 7 = Ei, você!\nPode falar com os outros Dançarinos?{BE01}\nSe chamar os dois, nós três\npodemos arrasar juntos em equipe!
 8 = Roupa igual à minha!\nAquele cara é um Dançarino!{BE01}
-9 = É na rua que tudo rola...{BE01}\nQuem é que dança numa rua sem saída?\nQuem é que dança no porto?{BE01}\nQuem dá pra encontrar? Pergunta na rua!{BE01}
+9 = Dizem na rua que...{BE01}\nQuem é que dança numa rua sem saída?\nQuem é que dança no porto?{BE01}\nQuem dá pra encontrar? Pergunta na rua!{BE01}
 10 = Valeu por falar com ele!\nJá estamos trocando uns passos!{BE01}
 11 = Sério? Eu até mostraria uns\npassos maneiros se tivesse uma equipe.
 12 = Tenho o que precisava pra encontrar\nminha dança! Uma equipe! Fantástico!

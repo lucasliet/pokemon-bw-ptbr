@@ -1,6 +1,6 @@
 0 = Vou julgar as suas batalhas em um\nTeste de Batalha!{BE01}\nO que você gostaria de fazer?
-1 = O mestre voltou! Gostaria de\ndesafiar um Teste de Batalha?
-2 = Me desculpe...{BE01}\nPode ser cedo demais para você desafiar\num Teste de Batalha.{BE01}\nVolte depois de terminar\nsua jornada e ganhar força.
+1 = O mestre voltou! Gostaria de\nencarar um Teste de Batalha?
+2 = Me desculpe...{BE01}\nPode ser cedo demais para você encarar\num Teste de Batalha.{BE01}\nVolte depois de terminar\nsua jornada e ganhar força.
 3 = Até a próxima.
 4 = Qual desafio você quer: Batalha\nIndividual ou Dupla?
 5 = Então, vamos começar.{BE01}\nLembre-se de que, depois de iniciar\no desafio, você enfrentará cinco batalhas{BE00}\nsem nenhuma pausa.{BE01}\nAgora, escolha o Pokémon com que\ngostaria de batalhar.{BE01}
@@ -14,7 +14,7 @@
 13 = O resultado é Rank Normal.\nSua força é mediana.
 14 = O resultado é Rank Novato.\nVocê poderia se esforçar um pouco mais.
 15 = O resultado é Rank Iniciante. Talvez\nseja bom aprender o básico primeiro.
-16 = Estava esperando por você!{BE01}\nGostaria de desafiar o\nTeste de Batalha Individual baixado?
+16 = Estava esperando por você!{BE01}\nGostaria de encarar o\nTeste de Batalha Individual baixado?
 17 = Gostaria de baixar\num Teste de Batalha especial?
 18 = Hmm... Não vejo nada\npara baixar...{BE01}\nO que você gostaria de fazer?
 19 = Baixei um Teste de Batalha\nIndividual especial!{BE01}\nVocê só tem uma chance de desafiar,\nentão batalhe até o fim{BE00}\nsem desligar o console.{BE01}
@@ -23,7 +23,7 @@
 22 = Tudo bem. Até mais.\nEstava esperando por você!
 23 = Você fará um Teste de Batalha usando\ntrês Pokémon nas Batalhas Individuais{BE00}\ne quatro Pokémon nas Batalhas Duplas.{BE01}\nNão é permitido usar Pokémon repetidos nem\nitens segurados.{BE01}\nNessas batalhas, todos os Pokémon serão\najustados para o Nv. 50.{BE01}\nVocê enfrentará cinco Treinadores em\nsequência, e eu serei o juiz.{BE01}\nO que você gostaria de fazer?
 24 = Você vai enfrentar o inimigo Nº {0200:0000}.\nBoa sorte!{BE01}
-25 = Estava esperando por você.{BE01}\nGostaria de desafiar o\nTeste de Batalha Dupla baixado?
+25 = Estava esperando por você.{BE01}\nGostaria de encarar o\nTeste de Batalha Dupla baixado?
 26 = Parece que você já fez todos os\nTestes de Batalha disponíveis.{BE01}\nO que você gostaria de fazer?
 27 = Sem resultado de teste para exibir.
 28 = Qual resultado de teste quer ver?

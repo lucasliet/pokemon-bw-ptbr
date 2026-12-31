@@ -14,12 +14,12 @@
 13 = Filme Pokémon 20
 14 = um Centro Pokémon
 15 = anime de Pokémon
-16 = PC de Tóquio
-17 = PC de Osaka
-18 = PC de Fukuoka
-19 = PC de Nagoya
-20 = PC de Sapporo
-21 = PC de Yokohama
+16 = CP de Tóquio
+17 = CP de Osaka
+18 = CP de Fukuoka
+19 = CP de Nagoya
+20 = CP de Sapporo
+21 = CP de Yokohama
 22 = um Campeonato Mundial
 23 = Camp. Mundial 2010
 24 = Camp. Mundial 2011
@@ -60,7 +60,7 @@
 59 = Competição de Batalha
 60 = um evento de jogo
 61 = Fã-Clube Pokémon
-62 = Domingo Pokémon
+62 =  Pokémon Sunday
 63 = Praça do Desafio
 64 = Desafio de Batalha
 65 = Quadra dos Treinadores

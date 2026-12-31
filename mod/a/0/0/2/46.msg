@@ -6,10 +6,10 @@
 5 = BAT. INDIVIDUAL
 6 = BATALHA DUPLA
 7 = BATALHA TRIPLA
-8 = Faça uma conexão infravermelha\ncom seu(s) oponente(s).
-9 = Faça uma conexão infravermelha\ncom seu parceiro.
+8 = Faça uma Conexão Infravermelha\ncom seu(s) oponente(s).
+9 = Faça uma Conexão Infravermelha\ncom seu parceiro.
 10 = 
-11 = Faça uma conexão infravermelha\ncom o líder dos oponentes.
+11 = Faça uma Conexão Infravermelha\ncom o líder dos oponentes.
 12 = Aguarde um momento.
 13 = CÓDIGO DE AMIGO
 14 = TESTE DE\nAFINIDADE
@@ -30,11 +30,11 @@
 29 = A troca será iniciada...\nAguarde um momento.
 30 = A batalha será iniciada...\nAguarde um momento.
 31 = BAT. ROTATIVA
-32 = Use a conexão infravermelha com\num amigo para trocar Códigos de Amigo.
+32 = Use a Conexão Infravermelha com\num amigo para trocar Códigos de Amigo.
 33 = Sua lista de amigos está cheia.\nVocê não pode registrar um novo amigo.
 34 = {BD02}Amigos registrados\n{BD02}{0201:0000}/32
 35 = CONFIRMAR
-36 = O número de membros está OK?
+36 = O número de membros está certo?
 37 = Faça uma Conexão Infravermelha\ncom todos os participantes.
 38 = Faça uma Conexão Infravermelha com o\nlíder que escolheu o programa.
 39 = Comunicando com {0200:0000} pessoas.\nCONFIRMAR: Prosseguir

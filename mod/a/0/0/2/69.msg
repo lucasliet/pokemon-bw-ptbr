@@ -6,8 +6,8 @@
 5 = Nível Total da CONECTÁRVORE: {0202:0000}
 6 = 
 7 = 
-8 = ◆Nv. White: {0203:0000}
-9 = ◇Nv. Black: {0203:0000}
+8 = ◆Nv. Branco: {0203:0000}
+9 = ◇Nv. Preto: {0203:0000}
 10 = Poderes de Passe disponíveis: {0203:0000}
 11 = Tempo gasto no Conectamundos: {0201:0000}:{0201:0001}
 12 = Missões concluídas: {0204:0000}
@@ -39,5 +39,5 @@
 38 = PODER DE PASSE ATUAL
 39 = Nenhum Poder de Passe foi recebido.
 40 = Orbes necessários: {0203:0000}
-41 = {BD02}◆Nível White para receber: {0202:0000}◆\n\nNíveis atuais\n◇Nv. Black: {0202:0002}   ◆Nv. White: {0202:0001}
-42 = {BD02}◆Nível Black para receber: {0202:0000}◆\n\nNíveis atuais\n◇Nv. Black: {0202:0002}   ◆Nv. White: {0202:0001}
+41 = {BD02}◆Nível Branco para receber: {0202:0000}◆\n\nNíveis atuais\n◇Nv. Preto: {0202:0002}   ◆Nv. Branco: {0202:0001}
+42 = {BD02}◆Nível Preto para receber: {0202:0000}◆\n\nNíveis atuais\n◇Nv. Preto: {0202:0002}   ◆Nv. Branco: {0202:0001}

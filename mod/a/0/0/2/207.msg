@@ -1,6 +1,6 @@
 0 = Boas-vindas ao Geonet, o globo\nde alta tecnologia!{BE01}
 1 = O que você gostaria de fazer?
-2 = Você pode registrar sua localização.\nEssas informações podem ser{BE00}\nenviadas a amigos e desconhecidos{BE00}\npela comunicação sem fio do DS{BE00}\nou pela Nintendo Wi-Fi Connection.{BE01}\nDeseja registrar sua localização\nagora?
+2 = Você pode registrar sua localização.\nEssas informações podem ser{BE00}\nenviadas a amigos e desconhecidos{BE00}\npela comunicação sem fio do DS{BE00}\nou pela Conexão Nintendo Wi-Fi.{BE01}\nDeseja registrar sua localização\nagora?
 3 = Selecione o local\nem que você mora.
 4 = Selecione a área\nonde você mora.
 5 = Não é possível alterar seus dados\nde localização após registrá-los.{BE01}\nDeseja registrar esta localização?

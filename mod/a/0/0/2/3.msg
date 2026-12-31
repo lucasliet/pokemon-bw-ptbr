@@ -77,7 +77,7 @@
 76 = 
 77 = {0109:0000}? Ah, não.\nNão posso comprar isso.
 78 = {0109:0000}?\nQuantas unidades vai vender?
-79 = Posso pagar ${0206:0000}.\nEstá OK?
+79 = Posso pagar ${0206:0000}.\nTudo bem?
 80 = Entregou {0109:0000}\ne recebeu ${0206:0001}.
 81 = Dinheiro
 82 = ${0206:0000}

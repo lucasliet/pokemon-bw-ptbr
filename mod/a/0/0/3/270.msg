@@ -9,7 +9,7 @@
 8 = Você pode ter a Pedra, mas não há\na menor chance de o Pokémon lendário{BE00}\naceitar você como o herói.{BE01}\nEntão, se não quiser\nentregar seus queridos{BE00}\nPokémon, sugiro que{BE00}\nse prepare para o pior!{BE01}
 9 = Fiquei apostando corrida com\nos trens e acabei{BE00}\ntodo suado. Ufa!{BE01}\nEnfim, pegue isto!{BE01}
 10 = Esta MT contém Ataque de Chamas!\nSe acertar, quem o usa fica mais{BE00}\nrápido! Você vai deixar todos para trás!
-11 = Ei, você!{BE01}\nÉ só a minha opinião, mas é melhor\nevitar esta área nas noites de sábado.{BE01}\nOs moleques que moram por aqui\nvivem aprontando besteira.
+11 = Ei, você!{BE01}\nÉ só a minha opinião, mas é melhor evitar\nesta área nas noites de fim de semana.{BE01}\nOs moleques que moram por aqui\nvivem aprontando besteira.
 12 = Ei! Quem deixou você passar por aqui?{BE01}\nNas noites de sexta-feira, este lugar\npertence a nós, os Black {0101:0000}!{BE00}\nÉ tipo o nosso Ginásio, moleque!{BE01}\nEntão caia fora! Volte pra casa da mamãe,\nseu certinho!
 13 = O que foi que cê disse, seu verme?{BE01}\nVou te ensinar a levar os Black\n{0101:0000} a sério!{BE01}\nVou socar seus Pokémon bonitinhos\naté eles beijarem o chão! E com gosto!{BE01}
 14 = Ha! Tá bom! Moleques como você,\ncom um futuro brilhante...{BE01}\nTêm mais é que voltar pra casa e obedecer\naos pais. Não esqueça sua mamadeira!

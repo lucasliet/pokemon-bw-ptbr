@@ -8,7 +8,7 @@
 7 = Agradecemos a espera.{BE01}\nSeus Pokémon estão novinhos\nem folha.{BE01}
 8 = Esperamos ver você de novo!
 9 = Olá! Boas-vindas ao\nCentro Pokémon.{BE01}\nAqui recuperamos toda\na energia dos seus Pokémon.{BE01}\nGostaria de...{BE01}
-10 = Es-esse Cartão de Treinador!\nQue tom maravilhoso! Que brilho!{BE01}\nJá vi vários Treinadores com\nCartões de Treinador Prata...{BE01}\nMas você é o primeiro a superar todos com\neste Cartão de Treinador impressionante.{BE01}\nAh, {0100:0000}, posso curar\nseus Pokémon, por favor?
+10 = E-esse Cartão de Treinador!\nQue tom maravilhoso! Que brilho!{BE01}\nJá vi vários Treinadores com\nCartões de Treinador Prata...{BE01}\nMas você é o primeiro a superar todos com\neste Cartão de Treinador impressionante.{BE01}\nAh, {0100:0000}, posso curar\nseus Pokémon, por favor?
 11 = Que bom ver você, {0100:0000}!\nVocê quer o de sempre, né?
 12 = Ah... Parece que seus Pokémon podem estar\ninfectados pelo Pokérus.{BE01}\nPouco se sabe sobre o Pokérus,\nalém de ser uma forma de vida microscópica{BE00}\nque se prende aos Pokémon.{BE01}\nDizem que os Pokémon infectados\ncrescem excepcionalmente bem.
 13 = Boas-vindas à Sala de União do\nClube Sem Fio Pokémon.{BE01}\nAqui você pode interagir diretamente com\nmuitos Treinadores.{BE01}\nGostaria de entrar na sala?

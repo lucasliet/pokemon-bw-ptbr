@@ -32,7 +32,7 @@
 31 = Então você veio me mostrar como está\nindo sua Pokédex, certo?
 32 = Entendi!{BE01}\nEntão você capturou {0202:0000} Pokémon...
 33 = Ah, é mesmo...{BE01}\nSe quiser que eu dê uma olhada na\nsua Pokédex, volte aqui!
-34 = No total nacional, há mais de\n600 Pokémon!{BE01}\nVocê vai precisar ser persistente e\ncapturá-los no seu próprio ritmo.
+34 = Na Pokédex Nacional, há mais de\n600 Pokémon!{BE01}\nVocê vai precisar ser persistente e\ncapturá-los no seu próprio ritmo.
 35 = Primeiro, talvez seja bom revisitar lugares\nonde você já esteve.{BE01}\nRefaça seus passos pela região de Unova\ne veja quais Pokémon novos aparecem!
 36 = Lembre da Regra Nº 1! Para capturar\nPokémon, primeiro reduza os PS dele.{BE01}\nVocê já está muito bem nisso,\nmas não esqueça o básico!
 37 = Você vai à Creche Pokémon?{BE01}\nOuvi dizer que alguns Pokémon só podem ser\ncapturados se nascerem de Ovos.
@@ -40,7 +40,7 @@
 39 = Você conhece Golpe Falso?{BE01}\nGolpe Falso sempre deixa um pouquinho de\nPS do Pokémon alvo.{BE01}\nÉ ótimo para capturar, porque ele\nnão faz o Pokémon desmaiar!
 40 = Você conhece o golpe Olhar Maligno?{BE01}\nSe usar Olhar Maligno em um Pokémon,\nele não consegue fugir!
 41 = Há várias maneiras de um Pokémon\nevoluir. Alguns até evoluem{BE00}\npor amizade!
-42 = Já ouviu falar de surtos em massa?{BE01}\nGrandes grupos de Pokémon aparecem\ndurante um surto em massa. É uma ótima{BE00}\nchance de capturá-los!
+42 = Já ouviu falar de aparições em massa?{BE01}\nGrandes grupos de Pokémon aparecem\ndurante uma aparição em massa. É uma ótima{BE00}\nchance de capturá-los!
 43 = Você capturou mais de 400\nPokémon diferentes?!{BE01}\nQue incrível!\nVocê é um Treinador e tanto!
 44 = Parece que alguns Pokémon\nevoluem ao subir de nível{BE00}\nnum lugar específico.
 45 = Você capturou 500 Pokémon diferentes...{BE01}\nNossa, a variedade desses seres chamados\nPokémon é mesmo surpreendente!{BE01}\nE você ter capturado tantos tipos\ndiferentes... Isso também é bem{BE00}\nsurpreendente!

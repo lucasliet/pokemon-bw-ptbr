@@ -33,7 +33,7 @@
 32 = De qual estação do ano você mais gosta?
 33 = De que tipo de comida você mais gosta?
 34 = De que tipo de pessoa você mais gosta?
-35 = O que você mais gosta nos Pokémon?
+35 = Do que você mais gosta nos Pokémon?
 36 = De qual matéria você mais gosta?
 37 = De qual matéria você menos gosta?
 38 = O que você quer ser?
@@ -61,7 +61,7 @@
 60 = Pesquisa sobre “Dias de aula”
 61 = Pesquisa sobre “Pessoas importantes”
 62 = Pesquisa sobre “Estações do ano”
-63 = Pesquisa: “Comida”
+63 = Pesquisa “Comida”
 64 = Pesquisa sobre “Pessoas populares”
 65 = Pesquisa sobre “O melhor dos Pokémon”
 66 = Pesquisa sobre “Matéria favorita”
@@ -74,7 +74,7 @@
 73 = Pesquisa “Esportes”
 74 = Pesquisa “Cores”
 75 = Pesquisa “Hobbies”
-76 = Pesquisa: “Profissões”
+76 = Pesquisa “Profissões”
 77 = Pesquisa “Líderes de Ginásio”
 78 = Pesquisa “Tipos de Pokémon”
 79 = Pesquisa “Tempo de Jogo”

@@ -1,4 +1,4 @@
-1 = Você só tem um Pokémon?\nE ainda se chama Treinador?{BE01}\nBem, é perigoso demais para\ncontinuar por aqui!{BE01}
+1 = Você só tem um Pokémon?\nE ainda se diz Treinador?{BE01}\nBem, é perigoso demais para\ncontinuar por aqui!{BE01}
 2 = Vamos unir nossas forças e dar o\nnosso melhor, então se prepare!{BE01}
 3 = Humm...\nUm mais um é dois, né?{BE01}
 4 = Talvez eu tivesse vencido se tivesse usado\numa Poção em algum momento.

@@ -23,7 +23,7 @@
 27 = Amanita: Deixa eu te explicar rapidinho!{BE01}\nSe você costuma usar um Pokémon em\nsuas batalhas, pode registrá-lo na{BE00}\nCaixa de Batalha!
 28 = Amanita: Por favor, use a Caixa de Batalha.{BE01}\nVocê também pode registrar Pokémon\nno PC ali!
 29 = Amanita: Ah, Treinador! Muito obrigada\npor ajudar a Fennel!{BE01}\nIsto é um presente meu. Pode pegar.\nNão precisa ficar sem graça.{BE01}
-30 = Você pode registrar seus amigos no\nCaderno de Amigos.{BE01}\nDepois de registrá-los, você pode se\nconectar com esses amigos pela Nintendo{BE00}\nWi-Fi Connection e fazer várias coisas!{BE01}\nDá para trocar Pokémon, desafiar\nseus amigos para batalhas e muito mais.{BE01}\nDeixa eu te explicar rapidinho como\nregistrar seus amigos.{BE01}\nVocê pode inserir o código do seu amigo\ndiretamente usando o Caderno de Amigos...{BE01}\nOu usar a Conexão Infravermelha\ndo C-Gear.{BE01}\nAssim, você registra seu amigo!{BE01}
+30 = Você pode registrar seus amigos no\nCaderno de Amigos.{BE01}\nDepois de registrá-los, você pode se\nconectar com esses amigos pela Conexão{BE00}\nNintendo Wi-Fi e fazer várias coisas!{BE01}\nDá para trocar Pokémon, desafiar\nseus amigos para batalhas e muito mais.{BE01}\nDeixa eu te explicar rapidinho como\nregistrar seus amigos.{BE01}\nVocê pode inserir o código do seu amigo\ndiretamente usando o Caderno de Amigos...{BE01}\nOu usar a Conexão Infravermelha\ndo C-Gear.{BE01}\nAssim, você registra seu amigo!{BE01}
 31 = Amanita: Quer me perguntar\nalguma coisa?
 32 = Na Caixa de Batalha, você pode registrar\naté seis Pokémon que usa com frequência{BE00}\nem batalhas.{BE01}\nAo batalhar pela Conexão\nInfravermelha, você pode escolher lutar{BE00}\ncom os Pokémon da sua equipe ou com{BE00}\nos Pokémon da Caixa de Batalha!
 33 = Para registrar seu amigo\nno Caderno de Amigos...{BE01}\nVocê pode inserir o código dele\ndiretamente usando o Caderno de Amigos...{BE01}\nOu usar a Conexão Infravermelha\ndo C-Gear.{BE01}\nAssim, você registra seu amigo!
@@ -33,7 +33,7 @@
 37 = Cancelar
 38 = Treinador! Você usa o PC de um\nCentro Pokémon?{BE01}\nSou eu quem administra o\nsistema de Caixas.{BE01}\nConhece a Caixa de Batalha?
 39 = Ajuda do C-Gear{BE01}\nSe tiver dificuldade para usá-lo, toque no\nícone “?” da tela!
-40 = O que é o Sistema de Caixas Pokémon?{BE01}\nQuem desenvolveu o Sistema de\nArmazenamento Pokémon para a conexão{BE00}\ncom o PC foi Bill, da região de Kanto.
+40 = O que é o Sistema de Caixas Pokémon?{BE01}\nQuem desenvolveu o Sistema de\nCaixas Pokémon para a conexão{BE00}\ncom o PC foi Bill, da região de Kanto.
 42 = O monitor do PC não\nmostra nada...
 43 = Memo da Fennel{BE01}
 44 = Qual tópico você quer ler?

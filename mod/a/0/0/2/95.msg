@@ -8,7 +8,7 @@
 7 = É muito {011C:0000}\ne {011C:0001}!
 8 = Vamos {011C:0000} em breve!
 9 = Obrigado por dedicar um tempo\na {011C:0000}.
-10 = Foi tão {011C:0000}.\nFiquei emocionado!
+10 = Foi tão {011C:0000}.\nQue emoção!
 11 = O que você acha\nde {011C:0000}?
 12 = É {011C:0000},\nse me perguntar.
 13 = Isso nos incomoda, não é?\nEstou falando de {011C:0000}.
@@ -17,5 +17,5 @@
 16 = {011C:0000} é realmente incrível.\nVocê devia experimentar!
 17 = Obrigado por dedicar um tempo\na {011C:0000}.
 18 = {011C:0000} é\n{011C:0001}, não acha?
-19 = Isso quer dizer {011C:0000}.\nObrigado!
+19 = Isso quer dizer {011C:0000}.\nValeu!
 20 = A gente devia {011C:0000} junto\nde novo. {011C:0001}!

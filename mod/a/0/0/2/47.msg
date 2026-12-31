@@ -1,10 +1,10 @@
-0 = Encoste levemente o dedão esquerdo\nno contorno.
+0 = Encoste levemente o polegar esquerdo\nno contorno.
 1 = Verificando o quanto você está\nsincronizado com {0100:0000}...
-2 = Mantenha o dedão esquerdo parado\ne coloque o dedão direito no contorno.
+2 = Mantenha o polegar esquerdo parado\ne coloque o polegar direito no contorno.
 3 = Verificação concluída. Faça uma Conexão\nInfravermelha com o outro Treinador.
 4 = Verificando...\nMantenha a Conexão Infravermelha.
 5 = Conexão Infravermelha estabelecida!
-6 = A conexão foi interrompida.\nCrie uma nova conexão por infravermelho.
+6 = A conexão foi interrompida.\nCrie uma nova Conexão Infravermelha.
 7 = 
 8 = 
 9 = 

@@ -125,7 +125,7 @@
 124 = Pokémon Forma Humana
 125 = Pokémon Elétrico
 126 = Pokémon Cospe-Fogo
-127 = Pokémon Vaca-Loura
+127 = Pokémon Besouro
 128 = Pokémon Touro Bravo
 129 = Pokémon Peixe
 130 = Pokémon Atroz
@@ -332,7 +332,7 @@
 331 = Pokémon Cacto
 332 = Pokémon Espantalho
 333 = Pokémon Ave-Algodão
-334 = Pokémon Zumbido
+334 = Pokémon Canto
 335 = Pokémon Gato-Furão
 336 = Pokémon Cobra-Presa
 337 = Pokémon Meteorito
@@ -378,8 +378,8 @@
 377 = Pokémon Pico de Pedra
 378 = Pokémon Iceberg
 379 = Pokémon Ferro
-380 = Pokémon Eón
-381 = Pokémon Eón
+380 = Pokémon Éon
+381 = Pokémon Éon
 382 = Pokémon Bacia Marinha
 383 = Pokémon Continente
 384 = Pokémon Lá do Alto

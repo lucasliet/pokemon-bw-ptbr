@@ -1,8 +1,8 @@
 0 = Boas-vindas ao Terminal Global!{BE01}
-1 = Gostaria de usar\na Nintendo Wi-Fi Connection?
+1 = Gostaria de usar\na Conexão Nintendo Wi-Fi?
 2 = Volte sempre.
 4 = Por aqui, por favor.{BE01}
-5 = No Terminal Global, você pode batalhar ou\ntrocar Pokémon com fãs de Pokémon{BE00}\ndo mundo todo conectando-se à{BE00}\nNintendo Wi-Fi Connection.{BE01}\nPara saber mais, ouça a explicação\nem cada instalação.{BE01}
+5 = No Terminal Global, você pode batalhar ou\ntrocar Pokémon com fãs de Pokémon{BE00}\ndo mundo todo conectando-se à Conexão{BE00}\nNintendo Wi-Fi.{BE01}\nPara saber mais, ouça a explicação\nem cada instalação.{BE01}
 6 = Desculpe, estamos preparando tudo.\nVolte mais tarde, por favor.
 7 = Você tem pelo menos um Pokémon\nque não pode ser levado.
 8 = Erro de comunicação.
@@ -54,14 +54,14 @@
 54 = Desafio
 55 = Informações
 56 = Voltar
-57 = Uma Batalha Aleatória é uma batalha com\nfãs de Pokémon do mundo todo.{BE01}\nHá cinco tipos de Batalha Aleatória:\nIndividual, Dupla, Tripla, Rotativa e com{BE00}\nLançador.{BE01}\nAlém disso, há dois modos: Modo Livre e\nModo de Classificação.{BE01}\nNo Modo Livre, todos podem participar\nlivremente das batalhas.{BE01}\nNo Modo de Classificação, você pode\nbatalhar depois de configurar a Sincronia{BE00}\nde Jogo, acessar o site Pokémon Global{BE00}\nLink pelo computador e registrar seu ID{BE00}\nda Sincronia de Jogo.{BE01}\nhttp://www.pokemon-gl.com/ (Pokémon\nGlobal Link){BE01}
+57 = Uma Batalha Aleatória é uma batalha com\nfãs de Pokémon do mundo todo.{BE01}\nHá cinco tipos de Batalha Aleatória:\nIndividual, Dupla, Tripla, Rotativa e com{BE00}\nLançador.{BE01}\nAlém disso, há dois modos: Modo Livre e\nModo Ranqueado.{BE01}\nNo Modo Livre, todos podem participar\nlivremente das batalhas.{BE01}\nNo Modo Ranqueado, você pode\nbatalhar depois de configurar a Sincronia{BE00}\nde Jogo, acessar o site Pokémon Global{BE00}\nLink pelo computador e registrar seu ID{BE00}\nda Sincronia de Jogo.{BE01}\nhttp://www.pokemon-gl.com/ (Pokémon\nGlobal Link){BE01}
 58 = Gostaria de saber mais detalhes?
 59 = Modo Livre
-60 = Modo de Classificação
+60 = Modo Ranqueado
 61 = Regras Especiais
 62 = Entendi
 63 = O Modo Livre é para batalhas casuais\ncontra fãs de Pokémon do mundo todo.{BE01}\nSinta-se à vontade para participar!{BE01}
-64 = O Modo de Classificação é recomendado para\nquem quer dominar as batalhas.{BE01}\nQuando a conexão for estabelecida, você\nprovavelmente batalhará contra alguém com{BE00}\numa classificação parecida.{BE01}\nSua classificação começa em 1500. Quando\nvencer, ela sobe. Quando perder, cai.{BE01}\nQuanto maior sua classificação,\nmais forte você é como Treinador!{BE01}\nHá uma coisa com que tomar cuidado\nno Modo de Classificação.{BE01}\nSeu histórico e sua classificação serão\napagados se você se conectar à Nintendo{BE00}\nWi-Fi Connection com outro Nintendo DS.{BE01}\nEntão, tenha cuidado ao trocar de console!{BE01}
+64 = O Modo Ranqueado é recomendado para\nquem quer dominar as batalhas.{BE01}\nQuando a conexão for estabelecida, você\nprovavelmente batalhará contra alguém com{BE00}\numa classificação parecida.{BE01}\nSua classificação começa em 1500. Quando\nvencer, ela sobe. Quando perder, cai.{BE01}\nQuanto maior sua classificação,\nmais forte você é como Treinador!{BE01}\nHá uma coisa com que tomar cuidado\nno Modo Ranqueado.{BE01}\nSeu histórico e sua classificação serão\napagados se você se conectar à Conexão{BE00}\nNintendo Wi-Fi com outro Nintendo DS.{BE01}\nEntão, tenha cuidado ao trocar de console!{BE01}
 65 = Há várias regras especiais\npara as Batalhas Aleatórias.{BE01}\nPokémon acima do Nv. 50 terão esse nível\nreduzido para a batalha.{BE01}\nOs apelidos dos Pokémon não serão usados.{BE01}\nVocê tem um tempo limitado para escolher\nPokémon para a batalha e dar ordens a eles{BE00}\ndurante a batalha.{BE01}\nNão ultrapasse o limite de tempo,\nou os Pokémon e seus golpes{BE00}\nserão escolhidos para você!{BE01}\nA batalha também tem um limite de tempo.{BE01}\nQuando o tempo acabar, será declarado um\nvencedor, mesmo que ambos ainda tenham{BE00}\nPokémon de pé.{BE01}
 66 = Qual batalha você gostaria\nde escolher?
 67 = Batalha Individual
@@ -82,7 +82,7 @@
 82 = Para uma Batalha Dupla, você precisa ter\nde quatro a seis Pokémon.{BE01}\nAntes da batalha, você e o inimigo\nmostram seus Pokémon um ao outro, depois{BE00}\nescolhem quatro Pokémon e batalham.{BE01}\nNão pode haver Pokémon\nnem itens equipados repetidos.{BE01}\nAlém disso, não pode levar Pokémon\nespeciais nem Ovos para a batalha.{BE01}
 83 = Para uma Batalha Tripla, você precisa ter\nseis Pokémon.{BE01}\nAntes da batalha, você e o inimigo\nmostram seus Pokémon um ao outro,{BE00}\ndepois decidem a ordem e batalham.{BE01}\nNão pode haver Pokémon\nnem itens equipados repetidos.{BE01}\nAlém disso, não pode levar Pokémon\nespeciais nem Ovos para a batalha.{BE01}
 84 = Numa Batalha Rotativa, você precisa ter\nde quatro a seis Pokémon.{BE01}\nAntes da batalha, você e o inimigo\nmostram seus Pokémon um ao outro, depois{BE00}\nescolhem quatro Pokémon e batalham.{BE01}\nNão pode haver Pokémon\nnem itens equipados repetidos.{BE01}\nAlém disso, não pode levar Pokémon\nespeciais nem Ovos para a batalha.{BE01}
-85 = Numa Batalha com Lançador, você faz\numa Batalha Tripla com o Lançador Wonder.{BE00}\nVocê precisa ter seis Pokémon.{BE01}\nAntes da batalha, você e o inimigo\nmostram seus Pokémon um ao outro,{BE00}\ndepois decidem a ordem e batalham.{BE01}\nNão pode haver Pokémon\nnem itens equipados repetidos.{BE01}\nAlém disso, não pode levar Pokémon\nespeciais nem Ovos para a batalha.{BE01}
+85 = Numa Batalha com Lançador, você faz\numa Batalha Tripla com o Lançador{BE00}\nMaravilha. Você precisa ter seis Pokémon.{BE01}\nAntes da batalha, você e o inimigo\nmostram seus Pokémon um ao outro,{BE00}\ndepois decidem a ordem e batalham.{BE01}\nNão pode haver Pokémon\nnem itens equipados repetidos.{BE01}\nAlém disso, não pode levar Pokémon\nespeciais nem Ovos para a batalha.{BE01}
 94 = Ah, não!{BE01}\nSinto muito, mas sua equipe e todas as\nCaixas do PC estão cheias.{BE01}\nPara usar a GTS, você precisa ter\nespaço na equipe ou numa Caixa do PC.{BE01}
 95 = Ah, não!{BE01}\nVocê precisa ter pelo menos dois Pokémon\nna equipe para usar a GTS.{BE01}
 96 = Ah, não!{BE01}\nVocê precisa ter pelo menos dois Pokémon\nna equipe para usar as Negociações GTS.{BE01}

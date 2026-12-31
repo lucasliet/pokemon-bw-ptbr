@@ -16,7 +16,7 @@
 17 = No Trem Múltiplo, você e um amigo formam\ndupla contra outra dupla de{BE00}\nTreinadores. Cada um usa dois Pokémon.{BE01}\nA dupla não pode ter Pokémon repetidos,\ne os dois Pokémon de um Treinador{BE00}\nnão podem segurar o mesmo item.{BE01}\nTodos os Pokémon ficam temporariamente\nno Nv. 50 para essas batalhas.{BE01}\nO Trem Múltiplo tem sete vagões, então\nvocês enfrentam sete duplas.{BE01}
 18 = Se derrotar as sete duplas,\nvocê chega a uma estação e ganha seus{BE00}\nPontos de Batalha (BP).{BE00}\nBoa sorte!{BE01}\nSe precisar pausar o desafio,\nlembre-se de salvar o jogo!{BE01}\nSe não salvar, terá que recomeçar\no desafio desde o início.{BE00}\nFique ciente disso!{BE01}
 19 = No Trem Wi-Fi, você batalha\nusando três Pokémon.{BE01}\nNão pode haver Pokémon repetidos\nnem itens segurados iguais.{BE01}\nTodos os Pokémon ficam temporariamente\nno Nv. 50 para essas batalhas.{BE01}\nO Trem Wi-Fi tem sete vagões, então\nvocê enfrenta sete Treinadores.{BE01}
-20 = Seus adversários virão do mundo todo\npela Nintendo Wi-Fi Connection.{BE01}\nSe conseguir derrotar os sete,\nvocê chega a uma estação e ganha{BE00}\nPontos de Batalha (BP).{BE00}\nBoa sorte!{BE01}\nO Trem Wi-Fi tem um sistema de Rank.{BE01}\nSe continuar vencendo, seu Rank sobe,\ne se perder, ele cai.{BE01}\nVença sempre para enfrentar\nadversários cada vez mais fortes.{BE01}\nSe precisar pausar o desafio,\nlembre-se de salvar o jogo!{BE01}\nSe não salvar, terá que recomeçar\no desafio desde o início.{BE00}\nFique ciente disso!{BE01}
+20 = Seus adversários virão do mundo todo\npela Conexão Nintendo Wi-Fi.{BE01}\nSe conseguir derrotar os sete,\nvocê chega a uma estação e ganha{BE00}\nPontos de Batalha (BP).{BE00}\nBoa sorte!{BE01}\nO Trem Wi-Fi tem um sistema de Rank.{BE01}\nSe continuar vencendo, seu Rank sobe,\ne se perder, ele cai.{BE01}\nVença sempre para enfrentar\nadversários cada vez mais fortes.{BE01}\nSe precisar pausar o desafio,\nlembre-se de salvar o jogo!{BE01}\nSe não salvar, terá que recomeçar\no desafio desde o início.{BE00}\nFique ciente disso!{BE01}
 21 = Quer embarcar\nno Trem Individual?
 22 = Quer embarcar\nno Trem Duplo?
 23 = Quer embarcar\nno Trem Múltiplo?
@@ -51,8 +51,8 @@
 55 = Cancelar
 56 = Quer se conectar com um amigo\ne encarar este desafio juntos?
 57 = O Rank atual de {0100:0000} é {0201:0001}.{BE01}
-58 = Que bom ver você de volta.{BE01}\nSeus resultados anteriores não foram\nenviados pela Nintendo Wi-Fi Connection.{BE00}\nQuer enviá-los agora?
-59 = Seus resultados foram enviados pela\nNintendo Wi-Fi Connection!{BE01}
+58 = Que bom ver você de volta.{BE01}\nSeus resultados anteriores não foram\nenviados pela Conexão Nintendo Wi-Fi.{BE00}\nQuer enviá-los agora?
+59 = Seus resultados foram enviados\npela Conexão Nintendo Wi-Fi!{BE01}
 60 = Os recordes seguidos do\nRank {0201:0000}, Trem Nº {0202:0001}, foram baixados.{BE01}\nConfira no Monitor de Desempenho\nfora desta plataforma.{BE01}
 61 = Decidam quem de vocês dois\nvai ser o líder.{BE01}\nO outro jogador deve escolher\n“Entrar no grupo”.
 62 = Os dois Treinadores escolheram o\nPokémon {0101:0000}.{BE01}\nConverse com o outro Treinador\ne escolham Pokémon diferentes.{BE01}

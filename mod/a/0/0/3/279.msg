@@ -10,7 +10,7 @@
 9 = Você vem ver o famoso show do Patrat\nna Ponte Maravilhosa?
 10 = Beleza! Vou\nficar superanimado!{BE01}
 11 = Ah... Tenho certeza de que você vai\nse divertir muito, então volte outra hora!
-12 = Todos os Patrat, prontos!\nTodo mundo se reúna!{BE01}
+12 = Todos os Patrat, prontos!\nReúnam-se!{BE01}
 13 = O Patrat que eu quero que você siga\nhoje é...{BE01}
 14 = Este aqui... o pequenino Patrat com\no sorriso mais radiante!{BE01}\nEle está com {0109:0000}!\nPreparar, apontar, já!{BE01}
 15 = Este aqui... o pequenino Patrat com as\ncovinhas mais fofas!{BE01}\nEle está com {0109:0000}!\nPreparar, apontar, já!{BE01}
@@ -18,12 +18,12 @@
 17 = Este aqui... o pequenino Patrat com a\nmaior barriga!{BE01}\nEle está com {0109:0000}!\nPreparar, apontar, já!{BE01}
 18 = Beleza! Encontre o Patrat que\neu pedi para você seguir!
 19 = Esse Patrat está com\n{0109:0000}, né?
-20 = E a resposta\nestá...{BE00}\n... ...{BE00}\n...{BE00}\ncertíssima!{BE01}\nReceba seu prêmio, {0109:0000},\ndaquele Patrat!{BE01}
+20 = E a resposta\nestá...{BE00}\n... ...{BE00}\n...{BE00}\ncertíssima!{BE01}\nReceba daquele Patrat o seu\nprêmio: {0109:0000}!{BE01}
 21 = E a resposta\nestá...{BE00}\n... ... ...{BE00}\nerradíssima!{BE00}\nSinto muito...{BE01}
 22 = E assim termina o\nnosso show do Patrat!{BE00}\nObrigado a todos!{BE01}
 23 = Quer ver o Patrat de novo?{BE01}\nTem muitos preparativos e\ncoisas para fazer, então volte amanhã!
 24 = Skreeet?
-25 = Homem: Filho! Tenho uma oferta\npara VOCÊ! E só para você.{BE01}\nEsta é sua chance. Vou vender para você o\nPokémon Magikarp secreto...{BE00}\nPor incríveis $500!{BE01}\nQue tal? Interessado?
+25 = Homem: Rapaz! Tenho uma oferta\npara VOCÊ! E só para você.{BE01}\nEsta é sua chance. Vou vender para você o\nPokémon Magikarp secreto...{BE00}\nPor incríveis $500!{BE01}\nQue tal? Interessado?
 26 = Homem: Moça! Tenho uma oferta\npara VOCÊ! E só para você.{BE01}\nEsta é sua chance. Vou vender para você o\nPokémon Magikarp secreto...{BE00}\nPor incríveis $500!{BE01}\nQue tal? Interessada?
 27 = {0100:0000} comprou o Magikarp\npor $500.
 28 = Quer dar um apelido\npara este Magikarp?

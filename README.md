@@ -49,7 +49,7 @@ Este projeto **não é uma cópia** da [Pokémon Versão Preta](https://github.c
 ## Como instalar
 
 - **Pelo gerenciador de mods / launcher:** instale ou atualize diretamente pelo catálogo.
-- **Manualmente:** baixe `pokemon-bw-ptbr-v1.1.0.zip` na página de [Releases](https://github.com/lucasliet/pokemon-bw-ptbr/releases) e extraia a pasta `ptbr` dentro de `profiles/Black/mods/` (ou `profiles/White/mods/`).
+- **Manualmente:** baixe `pokemon-bw-ptbr-v1.2.0.zip` na página de [Releases](https://github.com/lucasliet/pokemon-bw-ptbr/releases) e extraia a pasta `ptbr` dentro de `profiles/Black/mods/` (ou `profiles/White/mods/`).
 - Se você já tinha instalado uma pasta `ptbr` manualmente antes, apague a versão antiga antes de copiar a nova para não carregar a tradução em duplicidade.
 
 ## Limitações conhecidas

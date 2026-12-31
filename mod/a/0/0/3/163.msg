@@ -36,7 +36,7 @@
 35 = Lenora: {0100:0000}, muito obrigada.{BE01}\nCom um Treinador gentil como você\ncuidando deles, os Pokémon{BE00}\nque estão com você devem estar felizes.{BE01}\nAqui está um sinal da minha gratidão.\nPor favor, use com cuidado!{BE01}
 36 = Lenora: Esta é uma Pedra da Lua!{BE01}\nAlguns Pokémon evoluem quando você\nusa este item neles.{BE01}\nAgora, preciso devolver o Crânio de Dragão\npara o museu!{BE01}\nAté mais! Cuide-se!{BE01}
 37 = Eu corro todo dia!\nMeu objetivo é ser o campeão de maratona{BE00}\nda região de Unova!
-38 = As árvores cortadas aqui vão da\nCidade de Driftveil para o mundo todo.
+38 = As árvores cortadas aqui são levadas da\nCidade de Driftveil para o mundo todo.
 39 = Você já ouviu falar em fitoncidas?{BE01}\nNão entendo muito bem, mas dizem\nque é por causa delas que a gente{BE00}\nse sente tão bem na floresta!
 40 = Hmm... Eu consigo sentir...\nA presença de Pokémon ferozes.
 41 = A superfície está coberta de musgo.\nÉ gostoso passar a mão nela.

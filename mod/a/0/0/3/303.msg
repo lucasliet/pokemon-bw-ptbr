@@ -27,7 +27,7 @@
 30 = A Floresta Conectárvore conecta sonhos\ne realidade.{BE01}\nDizem que os sonhos se realizam aqui.{BE01}
 31 = Há algo que você gostaria de saber\nsobre a Floresta Conectárvore?
 32 = A Floresta Conectárvore é um lugar onde\nos sonhos se realizam.{BE01}\nQuando um Pokémon que está\nsonhando acordar na Sincronia de Jogo, seu{BE00}\nsonho se realizará nesta floresta.{BE01}
-33 = Os Pokémon que o seu Pokémon conheceu no\nsonho aparecem no Conectamundos,{BE00}\nem uma Clareira da Floresta.{BE01}\nOs Pokémon das Clareiras com certeza vão\nquerer ser seus amigos!{BE01}\nSe você os levar até a Clareira Mais\nProfunda, eles esperarão por você lá.{BE01}
+33 = Os Pokémon que o seu Pokémon conheceu no\nsonho aparecem no Conectamundos,{BE00}\nem uma Clareira da Floresta.{BE01}\nOs Pokémon das Clareiras com certeza vão\nquerer ser seus amigos!{BE01}\nSe você os levar até a Clareira\nProfunda, eles esperarão por você lá.{BE01}
 34 = Quando o seu Pokémon acordar de um\nsonho, venha a esta floresta.
 35 = Floresta Conectárvore
 36 = Clareira da Floresta e Clareira Profunda

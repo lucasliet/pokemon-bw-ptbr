@@ -2,7 +2,7 @@
 1 = Por favor, escutem todos.{BE01}\nTemos algo importante para falar\ncom vocês. Esperem aqui um momento.
 2 = Pedimos desculpas...\nAinda estamos nos preparando.{BE01}\nSe puderem continuar com paciência...
 3 = Pedimos desculpas...\nAinda estamos nos preparando.{BE01}\nSe puderem continuar com paciência...{BE01}
-5 = Cheren: Aquele não era o professor\nesperando na frente do Centro Pokémon?{BE01}\nEu já conheço o Centro Pokémon.\nDe qualquer forma, quero batalhar logo!{BE01}\nBatalhas de verdade são a melhor\nforma de se tornar mais forte, sabe!
+5 = Cheren: Aquela não era a professora\nesperando na frente do Centro Pokémon?{BE01}\nEu já conheço o Centro Pokémon.\nDe qualquer forma, quero batalhar logo!{BE01}\nBatalhas de verdade são a melhor\nforma de se tornar mais forte, sabe!
 6 = Parece que tem algo acontecendo\nna praça!{BE01}
 7 = Bom, vamos dar uma olhadinha.{BE01}
 8 = Cheren: {0100:0000}, vem aqui um segundo.{BE01}

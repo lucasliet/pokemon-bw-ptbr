@@ -1,4 +1,4 @@
-0 = Aqui é o Laboratório das Estações.{BE01}\nO Monte Twist, logo além de Mistralton,\ntem neve, dependendo da estação.
+0 = Aqui é o Laboratório das Estações.{BE01}\nA Montanha Twist, logo além de Mistralton,\ntem neve, dependendo da estação.
 1 = Alguns Pokémon mudam de aparência\ndependendo da estação.{BE01}\nSerá que isso também é\num tipo de evolução?
 2 = Pesquisamos as mudanças na natureza\nque ocorrem por causa das estações.{BE01}\nPense no Pokémon chamado {0101:0000},\nque vive nesta floresta.{BE01}\nDizem que sua aparência muda\nde acordo com a estação.{BE01}\nEssa característica é\nde grande interesse para nós.{BE01}\nQueremos pesquisar este Pokémon\ne observar suas mudanças sazonais.{BE01}\nPor isso criamos um sistema\nmaravilhoso que supera as estações{BE00}\ne nos deixa ajustar livremente{BE00}\ntemperatura e umidade!{BE01}
 3 = Até agora, tudo correu\nbem... mas andamos tão ocupados que quase{BE00}\nnão conseguimos capturar{BE00}\n{0101:0000} para estudar.{BE01}\nEntão, gostaríamos de pedir um favor.\nPrimeiro, capture um {0101:0000}.{BE01}\nDepois, quando a aparência dele mudar,\npode trazê-lo ao laboratório?{BE01}\nAo confirmar a mudança\nno {0101:0000} trazido, vamos atrás{BE00}\ndo {0101:0000} dessa estação.{BE01}
@@ -11,7 +11,7 @@
 10 = Ah, entendo.{BE01}\nFicaríamos muito gratos se pudesse nos\najudar em nossa pesquisa, mas se{BE00}\nnão tiver tempo...
 11 = Ah! É você!{BE01}\nGraças a você, capturamos todas\nas Formas de {0101:0000}.{BE01}\nAgora podemos estudar a fundo a\nrelação entre Pokémon, estações{BE00}\ne clima.{BE01}\nMuito obrigado.\nNão é muito, mas por favor aceite isto.{BE01}
 12 = Este é o único lugar do mundo onde\né possível ver as quatro Formas sazonais{BE00}\ndo {0101:0000} ao mesmo tempo.{BE01}\nEles meio que viraram nossos mascotes!
-13 = Sinto dizer, mas aquele Pokémon não é\no {0101:0000} que estamos procurando.
+13 = Sinto dizer, mas esse Pokémon não é\no {0101:0000} que estamos procurando.
 14 = Dreee!
 15 = Dreee! Dree dree!
 16 = Dreen! Droooon!

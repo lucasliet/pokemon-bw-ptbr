@@ -10,9 +10,9 @@
 9 = Sobre “Radar de Pesquisa”
 10 = Sobre “Personalização”
 11 = “LIGA/DESLIGA”
-12 = Com infravermelho, você pode batalhar\ne trocar com um amigo à sua frente.\nVocê também pode usar o Teste de Sentimentos\nque mostra o quanto vocês combinam,\ne trocar Códigos de Amigo.
-13 = Ao apertar o botão Sincronia de Jogo,\nvocê pode escolher um Pokémon\npara adormecer e enviar os dados salvos\npela Conexão Wi-Fi da Nintendo.
-14 = Não é possível se conectar à Nintendo\nWi-Fi Connection sem as configurações\ncorretas do sistema, mesmo quando você\nconseguir receber o sinal da Nintendo\nWi-Fi Connection.
+12 = Com infravermelho, você pode batalhar\ne trocar com um amigo à sua frente.\nVocê também pode usar o Teste de Afinidade\nque mostra o quanto vocês combinam,\ne trocar Códigos de Amigo.
+13 = Ao apertar o botão Sincronia de Jogo,\nvocê pode escolher um Pokémon\npara adormecer e enviar os dados salvos\npela Conexão Nintendo Wi-Fi.
+14 = Não é possível se conectar à Conexão\nNintendo Wi-Fi sem as configurações\ncorretas do sistema, mesmo\nquando você conseguir receber\no sinal da Conexão Nintendo Wi-Fi.
 15 = As comunicações sem fio do DS\npermitem usar os recursos abaixo\ncom seus amigos próximos.\n- Comunicador X\n- Conectamundos
 16 = O Comunicador X permite se conectar com\namigos com quem você jogou no\nClube Wi-Fi ou com quem trocou\nCódigos de Amigo usando o C-Gear.
 17 = Aperte o botão para ir ao\nConectamundos imediatamente.

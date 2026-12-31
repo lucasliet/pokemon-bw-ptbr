@@ -35,7 +35,7 @@
 36 = Este navio deslumbrante combina très bien\ncom uma pessoa rica como eu. Não acha?
 37 = O apito toca cinco vezes!\nMesmo que eu finja não ouvir,{BE00}\nquando toca cinco vezes, é o fim...
 38 = Vou mostrar a você uma batalha graciosa\nneste navio elegante!{BE01}
-39 = Mesmo que eu perca a batalha,\nnão perderei a minha elegância.{BE00}\nÉ assim que um Ricaço se comporta.
+39 = Mesmo que eu perca a batalha,\nnão perderei a minha elegância.{BE00}\nÉ assim que um Garoto Rico se comporta.
 40 = Ah, o serviço de quarto deles?{BE01}\nProvei a especialidade, o chá Royal Unova.\nEstava maravilhoso!
 41 = A bela paisagem vista da janela é perfeita,\nmas também adoro a atmosfera{BE00}\nrégia dentro da cabine.
 42 = Com alguns passos de valsa, vou\ncoreografar uma batalha Pokémon régia!{BE01}
