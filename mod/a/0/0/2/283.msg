@@ -39,7 +39,7 @@
 38 = uma ⒆⒇ Treinadora
 39 = Equipe Plasma
 40 = um ⒆⒇ Treinador
-41 = um Ricaço
+41 = um Garoto Rico
 42 = uma Dama
 43 = um Piloto
 44 = um Operário

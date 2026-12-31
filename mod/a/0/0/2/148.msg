@@ -4,7 +4,7 @@
 3 = 絵_BOA SORTE!
 4 = 絵_É DIVERTIDO!
 5 = 絵_FELIZ!
-6 = 絵_OBRIGADO!
+6 = 絵_VALEU!
 7 = 絵_SUPER! ♪
 8 = 絵_DESCULPA...
 9 = 絵_TCHAU!

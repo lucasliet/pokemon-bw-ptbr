@@ -7,7 +7,7 @@
 6 = Veja o poder de {011C:0000}\nacabar com {011C:0001}!
 7 = Agora começa\n{011C:0000}!
 8 = Vou mostrar minha\nestratégia de {011C:0000}!
-9 = Vou te dar um choque com\n{011C:0000}!
+9 = Vou te surpreender com\n{011C:0000}!
 10 = {011C:0000}, entendi...\nVai, {011C:0001}!
 11 = Tcharã!\nLá vem {011C:0000}!
 12 = Acho que nunca vou\nperder para {011C:0000}!

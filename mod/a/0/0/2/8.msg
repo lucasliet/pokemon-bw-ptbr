@@ -1,6 +1,6 @@
 0 = {0201:0000} aqui
 1 = Total geral: {0204:0000} 
-2 = Quem você quer agradecer?
+2 = A quem você quer agradecer?
 3 = Você agradeceu a {0100:0000}!
 4 = Quer usar {0111:0001}?\n{0202:0002} necessários/{0202:0003} em posse
 5 = Quer usar {0111:0001}\nque {0100:0000} ativou?

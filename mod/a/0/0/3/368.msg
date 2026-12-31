@@ -2,6 +2,6 @@
 1 = Já está na época de ir à\nTorre Celestial, na Rota 7.{BE01}\nPreciso tocar o sino pelo\nmeu Cottonee...
 2 = Moço!\nTome, é para você!{BE01}
 3 = Moça!\nTome, é para você!{BE01}
-4 = Sabe de uma coisa? Quando dei uma Shiny\nStone ao meu Minccino, ele evoluiu{BE00}\ne virou um Pokémon diferente!
+4 = Sabe de uma coisa? Quando dei uma Pedra\nBrilhante ao meu Minccino, ele evoluiu{BE00}\ne virou um Pokémon diferente!
 5 = Ora! Seus Pokémon parecem estar\ncheios de energia!
 6 = Ora, ora! Seus Pokémon...\nParece que eles não estão muito bem.{BE01}\nVocê devia descansar aqui\num pouquinho. Não dá para sair{BE00}\npor aí com eles nesse estado.{BE01}

@@ -51,7 +51,7 @@
 50 = CÓDIGO DE AMIGO DE {0100:0000}
 51 = 
 52 = 
-53 = Ao trocar Códigos de Amigo\ncom outros jogadores, você pode\ntrocar e batalhar com eles\npela Conexão Wi-Fi Nintendo.
+53 = Ao trocar Códigos de Amigo\ncom outros jogadores, você pode\ntrocar e batalhar com eles\npela Conexão Nintendo Wi-Fi.
 54 = Para obter seu Código de Amigo,\nentre na Nintendo WFC.
 55 = {0203:0001} {0203:0002} {0203:0003}\nserá registrado como {0100:0000}.
 56 = O Código de Amigo está errado.\n{0203:0001} {0203:0002} {0203:0003}

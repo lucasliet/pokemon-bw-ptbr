@@ -1,12 +1,12 @@
 0 = Um Ginásio Pokémon onde uma Líder espera\ndesafiantes nos fundos de um museu...{BE00}\nO clima é ótimo, não acha?{BE01}\nEntão... vou lhe dar isto!{BE01}
-1 = Todos os Treinadores deste Ginásio usam\nPokémon do tipo Normal.{BE01}\nIsso fica só entre nós...{BE01}\nPokémon do tipo Normal são fracos contra\nPokémon do tipo Lutador.{BE01}\nPor aqui, Pokémon do tipo Lutador\naparecem perto da Floresta Pinwheel.{BE01}\nAgora vou explicar como funciona o Ginásio!{BE01}\nNeste Ginásio Pokémon, você avança\nrespondendo a perguntas{BE00}\nescondidas nos livros, se acertar.{BE01}\nA propósito, o primeiro livro se chama\n“Prazer em Conhecer, Pokémon”.{BE01}\nSe não souber onde está o livro,\né só perguntar a alguém!{BE01}
-2 = Todos os Treinadores deste Ginásio usam\nPokémon do tipo Normal.{BE01}\nIsso fica só entre nós...{BE01}\nPokémon do tipo Normal são fracos contra\nPokémon do tipo Lutador.{BE01}\nPor aqui, Pokémon do tipo Lutador\naparecem perto da Floresta Pinwheel.{BE01}\nAgora vou explicar como funciona o Ginásio!{BE01}\nNeste Ginásio Pokémon, você avança\nrespondendo a perguntas{BE00}\nescondidas nos livros, se acertar.{BE01}\nA propósito, o primeiro livro se chama\n“Prazer em Conhecer, Pokémon”.{BE01}\nSe não souber onde está o livro,\né só perguntar a alguém!
+1 = Todos os Treinadores deste Ginásio usam\nPokémon do tipo Normal.{BE01}\nIsso fica só entre nós...{BE01}\nPokémon do tipo Normal são fracos contra\nPokémon do tipo Lutador.{BE01}\nPor aqui, Pokémon do tipo Lutador\naparecem perto da Floresta Pinwheel.{BE01}\nAgora vou explicar como funciona o Ginásio!{BE01}\nNeste Ginásio Pokémon, você avança\nse responder às perguntas{BE00}\nescondidas nos livros.{BE01}\nA propósito, o primeiro livro se chama\n“Prazer em Conhecer, Pokémon”.{BE01}\nSe não souber onde está o livro,\né só perguntar a alguém!{BE01}
+2 = Todos os Treinadores deste Ginásio usam\nPokémon do tipo Normal.{BE01}\nIsso fica só entre nós...{BE01}\nPokémon do tipo Normal são fracos contra\nPokémon do tipo Lutador.{BE01}\nPor aqui, Pokémon do tipo Lutador\naparecem perto da Floresta Pinwheel.{BE01}\nAgora vou explicar como funciona o Ginásio!{BE01}\nNeste Ginásio Pokémon, você avança\nse responder às perguntas{BE00}\nescondidas nos livros.{BE01}\nA propósito, o primeiro livro se chama\n“Prazer em Conhecer, Pokémon”.{BE01}\nSe não souber onde está o livro,\né só perguntar a alguém!
 3 = Adoro comparar a expressão de quem\nchega aqui pela primeira vez com a de{BE00}\nquem conquista a Insígnia do Ginásio.
 4 = Ouviu? Umas pessoas estranhas\ninvadiram o museu...{BE01}\nAh! A Insígnia do Ginásio! Parabéns!{BE01}\nEntão, o museu!\nAi, não. O que vamos fazer?!
 5 = Ginásio Pokémon de Nacrene{BE01}\nLíder de Ginásio: Lenora\nTreinadores certificados:
 6 = Ginásio Pokémon de Nacrene{BE01}\nLíder de Ginásio: Lenora\nTreinadores certificados:{BE00}\n{0100:0000}
 7 = Ginásio Pokémon de Nacrene{BE01}\nLíder de Ginásio: Lenora\nTreinadores certificados:{BE00}\n{0100:0000}{BE00}\nCheren{BE00}\nBianca
-8 = Ah?\nEstá procurando um livro?{BE01}\n...Acho que “Prazer em Conhecer, Pokémon”\nfica numa estante perto da entrada.{BE01}
+8 = Ah?\nEstá procurando um livro?{BE01}\n...Acho que “Muito Prazer, Pokémon”\nfica numa estante perto da entrada.{BE01}
 9 = Olá, Treinador!{BE01}\nJá encontrou um bilhete e agora procura\num livro sobre Pokémon?{BE01}\nHehe! Na verdade, também estou lendo\num livro sobre Pokémon. É sobre Tepig.{BE01}\nSerá que o primeiro Pokémon que você\nencontrou neste Ginásio foi Tepig?
 10 = Hehe! Que pena!{BE01}\nO primeiro Pokémon que você encontrou\nneste Ginásio não foi Tepig!{BE01}\nTente lembrar do Pokémon que enfrentou\nna entrada do Ginásio.{BE01}\nHá uma pista na estante\nà esquerda!{BE01}
 11 = Hehe! Então vamos lá!{BE01}\nQue Pokémon você enfrentou\nna entrada do Ginásio?{BE01}\nHá uma pista na estante\nà esquerda!{BE01}
@@ -28,7 +28,7 @@
 27 = ...Hmhm. Entendi.{BE01}\nAh! O livro que estou lendo se chama\n“A Estrutura de uma Locomotiva”.{BE01}\nSe quiser ler este livro,\né só me avisar.{BE01}
 28 = ...Hmhm. Entendi.{BE01}\nAh! Encontrou o bilhete e veio procurar\neste livro?{BE01}\nO que diz o bilhete?{BE01}\n“Uma chama arde em seu corpo e sai fumaça\nda cabeça enquanto corre.”{BE01}\nEstou lendo um livro chamado\n“A Estrutura de uma Locomotiva”.{BE01}\nSerá que este livro é a resposta certa?
 29 = Oh!\nIsso mesmo!{BE01}\n“Uma chama arde em seu corpo e sai\nfumaça da cabeça enquanto corre.”{BE01}\nÉ igualzinho a uma locomotiva!\nBem, pode ler este livro.{BE01}\nMas antes...{BE01}\nSeria ótimo para minha pesquisa\nse batalhássemos com Pokémon.{BE01}
-30 = Hmm... Que pena!{BE01}\n“Uma chama arde em seu corpo\ne sai fumaça da cabeça enquanto corre.”{BE01}\nÉ exatamente assim\nque uma locomotiva funciona!{BE01}\n...Bem, como prêmio especial,\nvou deixar você ler este livro.{BE01}\nMas antes...{BE01}\nSeria ótimo para minha pesquisa\nse batalhássemos com Pokémon.{BE01}
+30 = Hmm... Que pena!{BE01}\n“Uma chama arde em seu corpo\ne sai fumaça da cabeça enquanto corre.”{BE01}\nÉ igualzinho a\numa locomotiva!{BE01}\n...Bem, como prêmio especial,\nvou deixar você ler este livro.{BE01}\nMas antes...{BE01}\nSeria ótimo para minha pesquisa\nse batalhássemos com Pokémon.{BE01}
 31 = Depois de ler, devolva o livro à estante...\nEssa é a regra para quem lê um livro.{BE01}
 32 = Depois de ler, devolva o livro à estante...\nEssa é a regra para quem lê um livro.
 33 = Esta é a estante de\n“Conhecimentos Gerais”.{BE01}
@@ -43,7 +43,7 @@
 42 = “A Biologia de Oshawott”\nQuer ler este livro?
 43 = “A Biologia de Tepig”\nQuer ler este livro?
 44 = “Ligue os Pontos e Desenhe Pokémon”\nQuer ler este livro?
-45 = “Prazer em Conhecer, Pokémon!”\nQuer ler este livro?
+45 = “Muito Prazer, Pokémon!”\nQuer ler este livro?
 46 = “Aventura na Rota 3”\nQuer ler este livro?
 47 = “Doces para Pokémon”\nQuer ler este livro?
 48 = Explica a composição e o uso\ncorreto de Poções.{BE01}\nTambém ensina truques para usar Poções\nem Pokémon teimosos.

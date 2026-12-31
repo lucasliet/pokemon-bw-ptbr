@@ -3,7 +3,7 @@
 2 = PC de alguém
 3 = PC da Amanita
 4 = PC de {0100:0000}
-5 = PC do Professor
+5 = PC da Professora
 6 = Registros
 7 = Ajuda
 8 = Desligar

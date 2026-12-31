@@ -24,7 +24,7 @@
 26 = Cheren: Ei, por que você pode escolher\no meu Pokémon?{BE01}\nAh, deixa pra lá. Eu queria {0101:0001}\ndesde o começo, mesmo.{BE01}
 27 = Bianca: Todo mundo já escolheu um Pokémon!\n...Então é isso!{BE01}\nEi, já sei!\nVamos fazer uma batalha Pokémon!{BE01}
 28 = Cheren: Francamente, Bianca...{BE01}\nMesmo que eles ainda sejam Pokémon fracos,\nvocê não devia fazer batalhas Pokémon{BE00}\ndentro de casa.{BE01}
-29 = Bianca: Para de se preocupar!\nEsses pequeninos são fracos, como disse.{BE01}\nDeixe-os batalhar para crescerem.\nEstá decidido, {0100:0000}!{BE00}\nPrepare-se para uma batalha Pokémon!{BE01}
+29 = Bianca: Para de se preocupar! Esses\npequeninos são fracos, como você disse.{BE01}\nDeixe-os batalhar para crescerem.\nEstá decidido, {0100:0000}!{BE00}\nPrepare-se para uma batalha Pokémon!{BE01}
 31 = ...A caixa está vazia.
 37 = Bianca: Uau...{BE01}\n{0100:0000}, tenho certeza de que\nvocê ainda vai arrasar treinando Pokémon!{BE01}\nSem dúvida!{BE01}
 38 = Bianca: O quê...?{BE01}\nEu me concentrei tanto em usar\nos golpes que venci sem nem perceber...{BE01}

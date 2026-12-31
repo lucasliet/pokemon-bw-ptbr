@@ -4,7 +4,7 @@
 3 = Ah, que ótimo!\nAh, mas...{BE01}\nParece que você não tem nenhum\nPokémon que possa aprender esse golpe.
 4 = Que ótimo! Qual Pokémon vai\naprender esse golpe?{BE01}
 5 = Hmm... Desculpa... Esse Pokémon\nnão pode aprender esse golpe!
-6 = O quê?{BE01}\nVocê quer que eu ensine o golpe a um Ovo?\nTá bom, vou tentar o meu melhor!{BE01}\n...\n...{BE01}\nDesculpa!\nAcho que é impossível!
+6 = O quê?{BE01}\nVocê quer que eu ensine o golpe a um Ovo?\nTá bom, vou fazer o meu melhor!{BE01}\n...\n...{BE01}\nDesculpa!\nAcho que é impossível!
 7 = Esse aqui?{BE01}\nHmm, mas... parece que esse Pokémon\njá conhece {0107:0000}.
 8 = Iris: O poder do Meteoro do Dragão é\nincrível demais!{BE01}\nMas depois de usá-lo, o seu Atq. Esp.\ndiminui.
 10 = {0102:0000} aprendeu\n{0107:0001}!

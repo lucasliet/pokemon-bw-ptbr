@@ -1,8 +1,8 @@
 0 = Boas-vindas à Competição de Batalha!
-1 = Há dois tipos de Competição de Batalha.\nUma é a Competição Wi-Fi, feita{BE00}\npela Nintendo Wi-Fi Connection; a{BE00}\noutra é a Competição ao Vivo, em{BE00}\neventos específicos.{BE01}\nSó Pokémon registrados na sua\nCaixa de Batalha podem participar.{BE01}\nApós o registro, não dá para mover\nPokémon de ou para a{BE00}\nCaixa de Batalha.{BE01}\nAo competir, seu ID de Jogador\nDigital será atualizado.{BE00}\nConfira-o.{BE01}
+1 = Há dois tipos de Competição de Batalha.\nUma é a Competição Wi-Fi, feita{BE00}\npela Conexão Nintendo Wi-Fi; a{BE00}\noutra é a Competição ao Vivo, em{BE00}\neventos específicos.{BE01}\nSó Pokémon registrados na sua\nCaixa de Batalha podem participar.{BE01}\nApós o registro, não dá para mover\nPokémon de ou para a{BE00}\nCaixa de Batalha.{BE01}\nAo competir, seu ID\nDigital de Jogador será{BE00}\natualizado. Confira-o.{BE01}
 2 = Para a Competição Wi-Fi
 3 = Para a Competição ao Vivo
-4 = Ver ID de Jogador Digital
+4 = Ver ID Digital de Jogador
 5 = Informações
 6 = Voltar
 7 = Participar

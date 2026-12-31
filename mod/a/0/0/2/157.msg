@@ -20,7 +20,7 @@
 19 = O que fazer com\num item?
 20 = 
 21 = Restaurar\nqual golpe?
-22 = Aumentar o PP\nde qual golpe?
+22 = Aumentar PP\nde qual golpe?
 23 = Enviar a Carta removida para\nseu PC?
 24 = 
 25 = 
@@ -60,7 +60,7 @@
 59 = 
 60 = 
 61 = {0102:0000} não está segurando\nnada.
-62 = Recebeu o {0109:0001}\nde {0102:0000}.
+62 = Recebeu {0109:0001}\nde {0102:0000}.
 63 = Mochila cheia.
 64 = O {0109:0001} foi retirado e\nsubstituído pelo {0109:0002}.
 65 = 
@@ -84,7 +84,7 @@
 83 = {0102:0000} ficou mais amigável.{BE01}\nNo entanto, seu {010D:0001} base caiu!
 84 = {0102:0000} adora você!{BE01}\nSeu {010D:0001} base caiu!
 85 = {0102:0000} ficou mais amigável.{BE01}\nSeu {010D:0001} base não pode cair mais.
-86 = {0102:0000} recebeu o\n{0109:0001} para segurar.
+86 = {0102:0000} recebeu\n{0109:0001} para segurar.
 87 = Escolha um Pokémon.
 88 = São necessários dois Pokémon.
 89 = São necessários três Pokémon.
@@ -96,7 +96,7 @@
 95 = Só podem entrar três\nPokémon, no máximo.
 96 = Só podem entrar quatro\nPokémon, no máximo.
 97 = Só podem entrar cinco\nPokémon, no máximo.
-98 = A Carta foi transferida da\nCaixa de Correio.
+98 = A Carta foi transferida da\nCaixa de Cartas.
 99 = Este Pokémon está segurando um item.\nNão pode segurar Carta.
 100 = Não dá para usar isso\nnesse Pokémon.
 101 = 

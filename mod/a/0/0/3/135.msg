@@ -2,8 +2,8 @@
 1 = Ouvi dizer que, em outro mundo, existe\noutra Cidade de Opelucid com um visual bem{BE00}\nfuturista.{BE01}\nSe houver um Pokémon daquele mundo que\nsaiba o golpe Carregar, a máquina pode{BE00}\nfuncionar.{BE01}\nSe puder, você me emprestaria um Pokémon\nassim?
 2 = Entendo... Que pena.\nSe mudar de ideia, volte aqui.
 3 = M-muito obrigado!\nAgora minha máquina vai funcionar!{BE01}
-4 = Agradeço a intenção, mas... você\nnão tem um Pokémon com as{BE00}\ncaracterísticas de que preciso.
-5 = Agradeço a intenção, mas,\nseu Pokémon até sabe Carregar,{BE00}\nmas não é daquele outro mundo...
+4 = Agradeço a intenção, mas... você\nnão tem um Pokémon com as{BE00}\ncaracterísticas que eu procuro.
+5 = Agradeço a intenção. Seu\nPokémon até sabe Carregar,{BE00}\nmas não é daquele outro mundo...
 6 = Agora, por favor, mostre-me o futuro!{BE01}
 7 = Zuuuum, zuuuum, zuuuum...{BE01}
 8 = Ah! Então o futuro é assim!{BE01}\nMeu querido Thyme está se tornando\num garoto tão bom!{BE01}
@@ -16,7 +16,7 @@
 15 = Ah... Que pena.\nNão há outro jeito...
 16 = Isso!\nAgora a máquina vai funcionar.{BE01}
 17 = Foi gentil da sua parte, mas você\nnão tem um Pokémon com as{BE00}\ncaracterísticas de que preciso.
-18 = Foi gentil da sua parte, mas,\nseu Pokémon até sabe Carregar,{BE00}\nmas não é daquele outro mundo...
+18 = Foi gentil da sua parte. Seu\nPokémon até sabe Carregar,{BE00}\nmas não é daquele outro mundo...
 19 = Agora podemos nos conectar com o passado!{BE01}
 20 = Conseguimos nos conectar com o passado!{BE01}\nPai! Sou eu, Thyme!\nEu queria te pedir desculpas...{BE01}
 21 = Voltou ao normal...\nParece que a eletricidade acabou.{BE01}\nEu me conectei com o passado... mas acho\nque meu presente não vai mudar.{BE01}

@@ -12,7 +12,7 @@
 11 = O que foi?
 12 = Burgh: Uma coisa que todos temos em\ncomum é que nos importamos muito{BE00}\ncom os Pokémon.{BE01}\nAté pessoas que acabaram de se conhecer\npodem conversar sobre Pokémon.{BE00}\nConversar, batalhar ou trocar...{BE01}
 13 = Lembra do seu discurso na Cidade de\nAccumula?{BE01}\nVocê foi responsável por me fazer\nrepensar minha relação com os Pokémon.{BE00}\nPor isso, eu te agradeço.{BE01}\nNaquela época, fiz uma promessa...{BE01}\nJurei a mim mesmo que me dedicaria ainda\nmais aos Pokémon!{BE01}\nO que vocês estão fazendo não acaba\nfortalecendo ainda mais o vínculo entre{BE00}\npessoas e Pokémon?{BE01}
-14 = Ghetsis: Myah-ha-ha-ha!{BE01}\nVocê é bem difícil de decifrar, um pouco\nmais inteligente do que eu esperava.{BE01}\nEu gosto de pessoas inteligentes, sabe.\nVocê vai gostar de ouvir isto...{BE01}\nDe todos os cantos do mundo,\nreuni pessoas sábias{BE00}\npara o benefício do nosso rei.{BE01}\nNós nos chamamos de Sete Sábios.{BE01}\nMuito bem! Em respeito à sua\nsabedoria, vamos nos retirar.{BE01}
+14 = Ghetsis: Myah-ha-ha-ha!{BE01}\nVocê é bem difícil de decifrar, um pouco\nmais inteligente do que eu esperava.{BE01}\nEu gosto de pessoas inteligentes, sabe.\nVocê vai gostar de ouvir isto...{BE01}\nDe todos os cantos do mundo,\nreuni pessoas sábias{BE00}\npara o benefício do nosso rei.{BE01}\nPode chamá-los de Sete Sábios.{BE01}\nMuito bem! Em respeito à sua\nsabedoria, vamos nos retirar.{BE01}
 15 = Devolvam o Pokémon\ndaquela garota!{BE01}
 16 = Bianca: O-obrigada!{BE01}\nMunna, que alegria ver você de novo!{BE01}
 17 = Iris: Bianca!{BE01}\nPor que você está agradecendo a eles?\nEles roubam os Pokémon das pessoas!{BE01}

@@ -1,6 +1,6 @@
 0 = Queima, baby, queima!
 1 = Que chocante!!
-2 = Parece que tem algo se debatendo\nno topo da torre!
+2 = Parece que tem algo causando estragos\nno topo da torre!
 3 = Giallo: Chegou a hora.\nNosso senhor N vai se tornar o herói!{BE01}
 4 = O quê?!\nAlguém conseguiu chegar até aqui em cima?!{BE01}\nVamos! Parem esse Treinador!\nPor nosso senhor N!{BE01}
 5 = Giallo: Todo mundo que não faz\nparte da Equipe Plasma é inimigo!{BE00}\nUse todo o seu poder para derrubá-los!{BE01}

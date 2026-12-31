@@ -56,5 +56,5 @@
 55 = Gorm: O sonho de meu senhor N...\nFoi você quem pôs fim a ele.{BE00}\nPor favor, jamais se esqueça disso.{BE01}
 56 = Looker: Ah... E agora,\nsobre a Equipe Plasma...{BE01}\nSou um agente da Polícia\nInternacional, e há tantas coisas{BE00}\nque você precisa me contar imediatamente!{BE01}
 57 = Gorm: Dizem que Musharna aparece aqui.{BE01}\nA Névoa dos Sonhos dela faz você ver\nsonhos, mas eles não passam de ilusões.{BE01}\nSonhos de verdade são os que\nrealizamos com as próprias mãos.{BE01}
-58 = Looker: Aceite meus agradecimentos!{BE01}\nSem contar Ghetsis,\no número de Sete{BE00}\nSábios ainda foragidos é {0200:0000}.{BE01}\nO que pensam, o que\ndesejam: são essas{BE00}\nas informações que busco.{BE00}\nAté nosso próximo encontro!{BE01}
+58 = Looker: Aceite meus agradecimentos!{BE01}\nSem contar Ghetsis,\no número de Sábios{BE00}\nainda foragidos é {0200:0000}.{BE01}\nO que pensam, o que\ndesejam: são essas{BE00}\nas informações que busco.{BE00}\nAté nosso próximo encontro!{BE01}
 59 = Looker: Mil agradecimentos!{BE01}\nOra, {0100:0000}... Tenho um assunto\na tratar com você.{BE01}\nRecebi um relatório de alguém\nmuito distante, que viu{BE00}\nalguém como N e... um Pokémon Dragão.{BE01}\nEstou a caminho para verificar\na veracidade dessa informação.{BE00}\nNos encontraremos novamente um dia!{BE01}

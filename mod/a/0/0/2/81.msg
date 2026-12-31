@@ -3,11 +3,11 @@
 2 = Nome da caixa?
 3 = Qual é o nome do seu rival?
 4 = Qual é o nome do seu amigo?
-5 = Como você cumprimenta os passantes?
+5 = Como você cumprimenta quem passa?
 6 = Como você agradece às pessoas que passam?
 7 = Qual é a sua mensagem\npara as pessoas que passam?
 8 = Por favor, digite o nome.
-9 = Os números podem ter\napenas até quatro dígitos.
+9 = Os números podem ter\nno máximo quatro dígitos.
 10 = 
 11 = 
 12 = 

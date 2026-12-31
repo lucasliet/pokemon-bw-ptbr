@@ -1,4 +1,4 @@
-27 = Existem muitas pessoas no mundo,\ne existem tantas outras{BE00}\ncaracterísticas e ideias diferentes.{BE01}\nEu ficaria muito feliz se pudesse\nconhecer bastante gente e ver essas{BE00}\ndiferenças de perto!
+27 = Existem muitas pessoas\nno mundo, e outras tantas{BE00}\ncaracterísticas e ideias diferentes.{BE01}\nEu ficaria muito feliz se pudesse\nconhecer bastante gente e ver essas{BE00}\ndiferenças de perto!
 28 = A mamãe diz que um monstro assustador\nsai do buraco enorme à noite,{BE00}\nentão temos que ficar em casa e obedecer!{BE01}\nMas esse monstro deve ser um Pokémon.\nNé? Então eu nem tenho medo!
 29 = Seguindo a estrada à frente, tem um\nlitoral que os fãs de pesca adoram.{BE01}\nEstou sem tempo para pescar à noite,\nmas pode ter peixes grandes lá!
 30 = Minha avó adora contar histórias antigas\ne vive me fazendo ouvir aquelas{BE00}\nhistórias enormes dela.{BE01}\nÀs vezes dá vontade de sair por aí\ne cair na farra!

@@ -5,7 +5,7 @@
 4 = Você procura ou oferece um Pokémon?
 5 = O que fazer com este {0102:0000}?
 6 = Aceita este {0102:0000}?
-7 = Tudo bem desconectar\nda Nintendo Wi-Fi Connection?
+7 = Tudo bem desconectar\nda Conexão Nintendo Wi-Fi?
 8 = Qual Pokémon você procura?
 9 = Escolha o Pokémon que você deseja.
 10 = Escolha o gênero dele.
@@ -22,7 +22,7 @@
 21 = Escolha o Pokémon que deseja oferecer.
 22 = Oferecer {0102:0000}?
 23 = Essas condições estão certas?
-24 = Verificando o status da GTS...
+24 = Verificando o status do GTS...
 25 = A Cápsula de Poké Bolas será removida.\nEstá certo?
 26 = Esse Pokémon não pode ser oferecido\npara troca!{BE01}
 27 = Esse Pokémon não pode ser oferecido\npara troca (13266)!{BE01}

@@ -4,7 +4,7 @@
 3 = Skyla: Vamos, não precisa ter vergonha!
 4 = Que som bonito.{BE01}\n{0100:0000}, você é\numa pessoa gentil e forte.{BE00}\nÉ isso que esse som revela.{BE01}
 5 = Que som bonito.{BE01}\n{0100:0000}, você é\numa pessoa gentil e forte.{BE00}\nÉ isso que esse som revela.{BE01}
-6 = Deixe-me me apresentar de novo!{BE01}\nEu sou Skyla, a Líder do\nGinásio Pokémon de Mistralton.{BE00}\nUso Pokémon do tipo Voador.{BE01}\nQuando estiver com tudo pronto,\napareça no Ginásio.{BE00}\nVou receber você de braços abertos!{BE01}
+6 = Deixe que eu me apresente de novo!{BE01}\nEu sou Skyla, a Líder do\nGinásio Pokémon de Mistralton.{BE00}\nUso Pokémon do tipo Voador.{BE01}\nQuando estiver com tudo pronto,\napareça no Ginásio.{BE00}\nVou receber você de braços abertos!{BE01}
 7 = É o sino da Torre Celestial...\nQuer tocar o sino?
 8 = {0100:0000} tocou o sino...
 9 = O som do sino\nreverbera pelos arredores...

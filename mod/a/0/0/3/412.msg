@@ -1,7 +1,7 @@
 0 = Decidi encontrar um novo parceiro Pokémon\nperto da Rota 13.
-1 = A Ponte Maravilhosa é impressionante!\nPor isso vou descansar um pouco!
+1 = A A Ponte Maravilhosa é impressionante!\nPor isso vou descansar um pouco!
 2 = Sabia que, antes de a Ponte Maravilhosa\nser construída, uma garota sempre{BE00}\nbrincava com um Abra por aqui?{BE01}\nEla era cheia de energia...
-3 = O que as pessoas compram na\nmáquina de venda?{BE01}\nEu vivo de olho nisso...\nEssa é a minha vida.
+3 = O que as pessoas compram na\nmáquina de vendas?{BE01}\nEu vivo de olho nisso...\nEssa é a minha vida.
 4 = Ei, você!\nNão quer tentar uma Batalha Tripla?
 5 = Batalhas Triplas são batalhas com\ntrês Pokémon!{BE01}\nPrepare três Pokémon\npara batalhar, por favor!
 6 = Você é um Treinador e mesmo assim não está\npreparado para uma batalha?

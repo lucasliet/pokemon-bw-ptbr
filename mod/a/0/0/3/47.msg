@@ -215,7 +215,7 @@
 218 = Resultado da pesquisa\n“O que as pessoas mais querem ser?”{BE00}\nrelatado ao líder!{BE01}
 219 = Resultado da pesquisa\n“Líder de Ginásio mais popular?”{BE00}\nrelatado ao líder!{BE01}
 220 = Resultado da pesquisa\n“Parte mais divertida de Pokémon?”{BE00}\nrelatado ao líder!{BE01}
-221 = Hmm... Entendi...{BE01}\nSobre Pokémon Preto e\nPokémon Branco, mais pessoas{BE00}\nescolheram a versão {0113:0000}.{BE01}\nIsso ajuda bastante.{BE01}\nParece divertido jogar qualquer versão.\nAgora ficou mais difícil escolher!{BE01}
+221 = Hmm... Entendi...{BE01}\nEntre Pokémon Preto e\nPokémon Branco, mais pessoas{BE00}\ntêm a versão {0113:0000}.{BE01}\nIsso ajuda bastante.{BE01}\nParece divertido jogar qualquer versão.\nAgora ficou mais difícil escolher!{BE01}
 222 = Hmm... Entendi...{BE01}\n“{0113:0000}” parece ser o\nPokémon inicial mais escolhido.{BE01}\nIsso me surpreendeu.\nÉ por isso que a pesquisa é interessante!{BE01}
 223 = Hmm... Entendi...{BE01}\n“{0113:0000}” parece ser\no tempo de jogo mais comum.{BE01}\nFico feliz que as pessoas curtam o jogo\npor tantas horas!{BE01}
 224 = Hmm... Entendi...{BE01}\nEntre mulheres e homens,\na maioria de quem joga Pokémon{BE00}\né “{0113:0000}”.{BE01}\nQualquer pessoa pode curtir Pokémon!\nQuero que todos aproveitem.{BE01}
@@ -234,7 +234,7 @@
 237 = Hmm... Entendi...{BE01}\n“{0113:0000}” parece ser\na época favorita na escola.{BE01}\nEscola... Que saudade.{BE01}\nAntigamente,\nsó estar na escola já era divertido.{BE01}
 238 = Hmm... Entendi...{BE01}\n“{0113:0000}” parece ser\na matéria favorita das pessoas.{BE01}\nE “{0113:0001}” parece ser\na matéria mais difícil para elas.{BE01}\nO segredo de uma vida equilibrada\né se divertir e também estudar.{BE01}
 239 = Hmm... Entendi...{BE01}\nParece que o esporte mais popular é\n“{0113:0000}”.{BE01}\nExercitar-se também é importante.{BE01}\nNada vale mais\ndo que ter saúde.{BE01}
-240 = Hmm... Entendi...{BE01}\n“{0113:0000}” parece ser\no jeito mais popular de{BE00}\naproveitar um feriado.{BE01}\nE “{0113:0001}” parece ser\no lugar divertido mais popular.{BE01}\nIsso ajuda bastante.\nMeu encontro vai ser especial.{BE01}\nCom quem? É segredo!{BE01}
+240 = Hmm... Entendi...{BE01}\n“{0113:0000}” parece ser\no jeito mais popular de{BE00}\npassar as férias.{BE01}\nE “{0113:0001}” parece ser\no lugar divertido mais popular.{BE01}\nIsso ajuda bastante.\nMeu encontro vai ser especial.{BE01}\nCom quem? É segredo!{BE01}
 241 = Hmm... Entendi...{BE01}\nParece que o que as pessoas mais querem\nser é “{0113:0000}”.{BE01}\nQuerer ser como alguém não é ruim,\nmas primeiro devemos confiar{BE00}\nem nós mesmos.{BE01}
 242 = Hmm... Entendi...{BE01}\nParece que o Líder de Ginásio mais popular\né “{0113:0000}”.{BE01}\nLíderes de Ginásio são ídolos das crianças.\nAcho todos os Líderes atraentes.{BE01}
 243 = Hmm... Entendi...{BE01}\nParece que a parte mais divertida\nde Pokémon é “{0113:0000}”.{BE01}\nIsso ajuda bastante.{BE01}\nHá muitas formas de curtir Pokémon.\nA diversão nunca acaba!{BE01}
@@ -299,7 +299,7 @@
 302 = “Qual é a sua comida favorita?”
 303 = “Qual é o seu tipo favorito de\nprograma de TV?”
 304 = “Qual é a sua matéria escolar favorita?”
-305 = “O que você faz nos feriados?”
+305 = “O que você faz nas férias?”
 306 = “O que você gostaria de se tornar?”
 308 = “Qual é o seu tipo de Pokémon favorito?”
 309 = “O que é mais importante para você?”

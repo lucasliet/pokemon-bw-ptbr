@@ -4,7 +4,7 @@
 3 = Reduz um pouco a chance de\nencontrar Pokémon selvagens.\nO efeito dura três minutos.
 4 = Reduz a chance de encontrar\nPokémon selvagens.\nO efeito dura três minutos.
 5 = Reduz muito a chance de\nencontrar Pokémon selvagens.\nO efeito dura três minutos.
-6 = Ovos chocam um pouco mais rápido.\nO efeito dura três minutos.
+6 = Os Ovos eclodem um pouco mais rápido.\nO efeito dura três minutos.
 7 = Faz os Ovos eclodirem mais rápido.\nO efeito dura três minutos.
 8 = Faz os Ovos eclodirem muito mais rápido.\nO efeito dura três minutos.
 9 = Faz a amizade dos Pokémon\naumentar um pouco mais rápido.\nO efeito dura três minutos.
@@ -37,7 +37,7 @@
 36 = Aumenta muito os Pontos de Exp.\nobtidos em batalha.\nO efeito dura 30 minutos.
 37 = Aumenta muito o dinheiro de prêmio\nobtido em batalha.\nO efeito dura 30 minutos.
 38 = Aumenta muito a chance de capturar\nPokémon.\nO efeito dura 30 minutos.
-39 = Ao ser recebido, todos os Pokémon do\ngrupo se recuperam totalmente.
+39 = Ao receber, todos os Pokémon da\nequipe se recuperam totalmente.
 40 = Faz os Ovos eclodirem muito mais rápido.\nO efeito dura 60 minutos.
 41 = A Loja Pokémon oferece 50% de desconto.\nO efeito dura 60 minutos.
 42 = Faz a amizade dos Pokémon\naumentar muito mais rápido.\nO efeito dura 60 minutos.

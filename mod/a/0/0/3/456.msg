@@ -24,7 +24,7 @@
 23 = Caitlin: Não ter poderes psíquicos nenhum\né melhor do que ter poderes psíquicos{BE00}\nque você não consegue controlar.
 24 = Shauntal: Sem\ninspiração, meus{BE00}\nromances não ficam bons.{BE01}\nÉ igual para Treinadores.{BE01}\nPara crescer, Treinadores precisam\nlutar muito e aprender bastante.{BE01}\nDepois, devem testar\no aprendido em batalhas reais.
 25 = Shauntal: Asa Arco-íris...\nAsa Prateada...{BE00}\nElas agitam a imaginação!
-26 = Shauntal: Distortion World...\ne o único Pokémon encontrado lá...{BE00}\nQue cena incrível!
+26 = Shauntal: Mundo Distorcido...\ne o único Pokémon encontrado lá...{BE00}\nQue cena incrível!
 27 = Shauntal: Não importa quanta pesquisa\neu faça, ainda não tenho ideia.{BE01}\nQuantos anos você acha que Cynthia tem?\nAlgum palpite?
 28 = Shauntal: Escolhi meu lenço pensando em\num certo Pokémon.{BE01}\nPercebeu?\nUsar a imaginação é importante!
 29 = Cynthia: O que é necessário para ficar\nmais forte do que você é agora?{BE01}\nMinha resposta é simplesmente\namar Pokémon com todo o coração.{BE01}\nEu sou assim, então só posso dizer isso.
@@ -33,7 +33,7 @@
 32 = Cynthia: Aqui está o meu problema.{BE01}\nTenho um maiô branco e\num maiô preto...{BE00}\nQual ficaria melhor em mim?
 33 = Cynthia: Hmm. Isto é difícil.{BE01}\nFui gananciosa e trouxe muitos maiôs,\nmas agora não consigo escolher{BE00}\nqual vestir.
 34 = Iris: Oh, ei!\nVocê viu o Garchomp da Cynthia?{BE01}\nEle é fofo demais!
-35 = Iris: Logo mais, eu e Drayden vamos\npassear no navio de cruzeiro!{BE01}\nCidade de Castelia está lotada de gente,\nmas se eu estiver com ele, vou ficar bem!
+35 = Iris: Logo mais, eu e Drayden vamos\npassear no navio de cruzeiro!{BE01}\nA Cidade de Castelia está lotada de gente,\nmas se eu estiver com ele, vou ficar bem!
 36 = Iris: Às vezes penso na aldeia\nonde nasci, mas estou superbem!{BE01}\nPorque conheci muitos Pokémon...\ne todos vocês!
 37 = Iris: Olha! Olha! É o oceano!
 38 = Iris: O oceano é tão lindo. Eu amo ele!\nEntão fiquei muito tempo debaixo d'água.{BE00}\nFiz todo mundo se preocupar!
@@ -48,7 +48,7 @@
 47 = Elesa: Sem dizer uma palavra...\nSem sequer um sussurro...{BE01}\nMeus Pokémon me ligam a Treinadores,\nlevando o fluxo dos meus sentimentos.
 48 = Elesa: Sendo bem direta,\ntrajes de banho são só tecido, não é?
 49 = Lenora: Os fósseis não são incríveis?{BE01}\nEmbora não estejam vivos e\nnão possam falar, eles nos contam muito{BE00}\nsobre a época em que viveram.{BE01}\nHehe.\nFoi a Professora Juniper quem disse isso.
-50 = Lenora: As MTs podem ser usadas\nquantas vezes você quiser, é claro.{BE01}\nSe você ensinar Retaliação a vários\nPokémon diferentes, uma hora vai{BE00}\nachar o Pokémon perfeito para ele!
+50 = Lenora: As MTs podem ser usadas\nquantas vezes você quiser, é claro.{BE01}\nSe você ensinar Retaliação a vários\nPokémon diferentes, uma hora vai{BE00}\nachar o Pokémon perfeito para esse golpe!
 51 = Lenora: Quando eu era pequena,\nmeu pai, que era mineiro,{BE00}\nsempre trazia ossos para mim.{BE01}\nOs ossos conquistaram meu coração!\nQuando vi, já era pesquisadora.
 52 = Lenora: Outro dia, uma garota chamada\nBianca veio me perguntar sobre Pokémon.{BE01}\nA curiosidade de um Treinador é insaciável\nem qualquer fase.
 53 = Lenora: Cynthia é uma arqueóloga famosa.{BE01}\nNo decorrer de nossas pesquisas,\ntivemos muitas conversas acadêmicas.

@@ -14,7 +14,7 @@
 13 = Hã? Mas que coisa é essa?{BE01}\nMeu coração não vai bater mais forte\ncom um minério tão ruim!
 14 = Hmmm. Meus sentimentos não vão mudar.\nEspero que um dia você me venda.
 15 = Você não tem um minério lindo\nque faça meu coração bater mais forte?{BE01}\nHmmmm. Parece que você não tem.\nVolte outra hora.
-16 = Como você pode ver,\nsou um bilionário ultrarrico!{BE01}\nE, como pode ver,\nmeu passatempo é colecionar itens raros!{BE01}\nAliás, esta roupa\né superchique e rara.{BE00}\nViu só? Está vendo?{BE01}
+16 = Como você pode ver,\nsou um bilionário ultrarrico!{BE01}\nE, como pode ver,\nmeu passatempo é colecionar itens raros!{BE01}\nAliás, esta roupa\né supercara e rara.{BE00}\nViu só? Está vendo?{BE01}
 17 = Há coisas em que este bilionário\nquer pôr as mãos, mesmo que{BE00}\ncustem uma fortuna.{BE01}\nVocê tem um item tão raro assim?\nTem?{BE01}
 18 = Seu {0109:0000}!! Você me vende\npor ${0207:0001}? Vende?
 19 = Entregou {0109:0000}\ne recebeu ${0207:0001}!

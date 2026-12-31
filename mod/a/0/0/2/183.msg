@@ -55,8 +55,8 @@
 54 = O Pokémon não ataca em\nturnos consecutivos.
 55 = Aumenta o Ataque,\nmas reduz a precisão.
 56 = O contato com o Pokémon\npode causar paixão.
-57 = Aumenta o Atq. Esp. se\noutro tiver Plus ou Minus.
-58 = Aumenta o Atq. Esp. se\noutro tiver Plus ou Minus.
+57 = Aumenta o Atq. Esp. se\noutro tiver Mais ou Menos.
+58 = Aumenta o Atq. Esp. se\noutro tiver Mais ou Menos.
 59 = Castform muda de forma\ncom o clima.
 60 = Protege o Pokémon\nde roubo de itens.
 61 = Pode curar os próprios\nproblemas de status.
@@ -79,7 +79,7 @@
 78 = Ganha Velocidade ao\nreceber um golpe Elétrico.
 79 = Causa mais dano a Pokémon\ndo mesmo sexo.
 80 = Aumenta a Velocidade\nsempre que ele recua.
-81 = Aumenta a evasão durante\numa nevasca de granizo.
+81 = Aumenta a evasão durante\no granizo.
 82 = Incentiva o uso precoce\nde uma fruta equipada.
 83 = Leva o Ataque ao máximo ao\nreceber acerto crítico.
 84 = Aumenta a Velocidade ao\nusar o item segurado.
@@ -91,7 +91,7 @@
 90 = Recupera PS quando o\nPokémon está envenenado.
 91 = Aumenta a força de golpes\ndo mesmo tipo.
 92 = Acerta mais vezes com\ngolpes de vários acertos.
-93 = Cura problemas de estado\nquando está chovendo.
+93 = Cura problemas de status\nquando está chovendo.
 94 = Ao sol, aumenta o\nAtq. Esp. e perde PS.
 95 = Aumenta a Velocidade se\ntiver problema de status.
 96 = Todos os golpes se tornam\ndo tipo Normal.
@@ -100,7 +100,7 @@
 99 = Os ataques dele e contra\nele sempre acertam.
 100 = Move-se depois de todos\nos outros Pokémon.
 101 = Aumenta a força dos golpes\nmais fracos do Pokémon.
-102 = Evita problemas de estado\nsob sol forte.
+102 = Evita problemas de status\nsob sol forte.
 103 = O Pokémon não pode usar\nnenhum item equipado.
 104 = Usa golpes sem se importar\ncom as Habilidades.
 105 = Aumenta a chance de\nacerto crítico dos golpes.
@@ -116,7 +116,7 @@
 115 = Recupera PS aos poucos\nna tempestade de granizo.
 116 = Reduz o dano de golpes\nsupereficazes.
 117 = Provoca tempestade de\ngranizo na batalha.
-118 = O Pokémon pode coletar\nHoney de algum lugar.
+118 = O Pokémon pode coletar\nMel por aí.
 119 = O Pokémon pode ver o item\nsegurado pelo inimigo.
 120 = Fortalece golpes que\ncausam dano de recuo.
 121 = Muda de tipo conforme a\nPlaca que está segurando.

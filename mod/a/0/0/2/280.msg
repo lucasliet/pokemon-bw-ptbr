@@ -428,7 +428,7 @@
 449 = Caixas de Poffins
 450 = Bicicletas
 451 = Chaves da Suíte
-452 = Cartas do Carvalho
+452 = Cartas de Oak
 453 = Plumas Lunares
 454 = Cartões de Sócio
 455 = Flautas Celestes

@@ -5,7 +5,7 @@
 4 = SIM
 5 = NÃO
 6 = Salvando...\nNão desligue o console.
-7 = Deseja escolher as configurações de\nNintendo Wi-Fi Connection?
+7 = Deseja escolher as configurações\nde Conexão Nintendo Wi-Fi?
 8 = O Pokémon foi colocado para dormir.\nNão desligue o console...
 9 = 
 10 = Tudo bem acordar este Pokémon?

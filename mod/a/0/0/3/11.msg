@@ -12,9 +12,9 @@
 11 = No local de uma antiga fábrica, um lugar\nque chamamos de Jardim dos Sonhos, há um{BE00}\nPokémon incomum que consegue fazer{BE00}\nsonhos aparecerem!
 12 = Eu também estudei na Escola de Treinadores\nquando era iniciante.
 13 = Sabe como as Máquinas Técnicas funcionam?{BE01}\nUma MT ensina um golpe a um Pokémon\nna hora. Dá para usar várias vezes{BE00}\ncom Pokémon diferentes. Legal, não é?
-14 = É... Hã...{BE01}\nPokémon de tipo Planta são\nfracos contra golpes do tipo Fogo.{BE01}\nEu sei mais coisas!
-15 = É... Hã...{BE01}\nPokémon de tipo Água são\nfracos contra golpes do tipo Planta.{BE01}\nEu sei mais coisas!
-16 = Hã... É...{BE01}\nPokémon de tipo Fogo são\nfracos contra golpes do tipo Água.{BE01}\nEu sei mais coisas!
+14 = É... Hã...{BE01}\nPokémon do tipo Planta são\nfracos contra golpes do tipo Fogo.{BE01}\nEu sei mais coisas!
+15 = É... Hã...{BE01}\nPokémon do tipo Água são\nfracos contra golpes do tipo Planta.{BE01}\nEu sei mais coisas!
+16 = Hã... É...{BE01}\nPokémon do tipo Fogo são\nfracos contra golpes do tipo Água.{BE01}\nEu sei mais coisas!
 17 = Alguns Treinadores treinam a si mesmos\ne seus Pokémon no Jardim dos Sonhos.{BE01}\nQue tal dar um pulo lá?\nPode ser que você encontre algo...
 18 = Que bom que você veio.\nQuero dar isto a você!{BE01}
 19 = Viver tranquilo e pescar bastante...\nEsta é mesmo a vida que pedi!

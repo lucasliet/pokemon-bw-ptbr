@@ -16,7 +16,7 @@
 15 = Este vagão é um Trem Múltiplo! Poucos\nvagões deste modelo foram produzidos.
 16 = Este vagão é de um Trem Super Múltiplo!\nÉ o modelo de vagão mais recente!
 17 = Este vagão é um Trem Wi-Fi!\nÉ o trem-bala de longa distância{BE00}\nmais rápido do Metrô de Batalha!
-18 = Como você sabe, este é um trem local para\nCidade de Anville! Não é uma gracinha?
+18 = Como você sabe, este é um trem local para\na Cidade de Anville! Não é uma gracinha?
 19 = Este vagão é do tipo que circulava\nhá muito tempo.
 20 = Este vagão é de um trem novo\nque vai circular no futuro!
 21 = Eu consigo ver!\nConsigo ver direitinho!{BE01}\nEssa curva linda e suave! Ah, queria\npoder esticar a mão e tocar nela!

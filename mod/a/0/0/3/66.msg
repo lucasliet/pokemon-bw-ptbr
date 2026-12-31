@@ -1,5 +1,5 @@
 0 = Boas-vindas!\nBoas-vindas à minha festa!{BE01}\nAproveitem para conversar\ncom todo mundo!
-1 = Consegui comprar um carro!{BE01}\nAgora a próxima cidade está\nao meu alcance, mesmo sem Insígnias!{BE01}\nA não ser que eu seja reprovado\nno exame para tirar a carteira...
+1 = Ich habe mir nun ein Auto zugelegt!{BE01}\nDamit ist die nächste Stadt\nauch ganz ohne Orden zum Greifen nah!{BE01}\nEs sei denn, ich rassele durch meine\nFührerscheinprüfung...
 2 = Olá. Já provou um Cone de Castelia?{BE01}\nConsegui comprar um na terça-feira, mas\né muito difícil encontrar!
 3 = Ei, Treinador!\nOlha só meus passos!{BE01}\nJá foi à próxima cidade?\nAprendi este passo no{BE00}\nMusical de lá.{BE00}\nLegal, né?
 4 = Ahhh! Seus Pokémon são tão adoráveis!{BE01}\nTambém quero Pokémon fofos, para\npoder usar isto!{BE01}

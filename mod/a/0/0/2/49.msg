@@ -1,7 +1,7 @@
 0 = 
 1 = 
 2 = Conexão Infravermelha estabelecida!
-3 = Use a conexão infravermelha para\niniciar o Teste de Sentimentos.
+3 = Use a Conexão Infravermelha para\niniciar o Teste de Afinidade.
 4 = Verificando...\nMantenha a Conexão Infravermelha.
 5 = Toque no menu da Tela de Toque\npara começar!
 6 = INICIAR TESTE

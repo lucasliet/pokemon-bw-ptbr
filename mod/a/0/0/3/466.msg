@@ -16,15 +16,15 @@
 16 = Se meus óculos superfortes não falham,\nvi um pequeno Wurmple logo num{BE00}\ncantinho aqui adiante!{BE01}\nEste lugar é especial... Tão sereno!
 17 = Dave: E aí! Me chama de Dave!{BE01}\nEu vivia encarando batalhas com\n{0100:0000} lá na Cidade Preta!{BE01}\nPrazer em te conhecer!{BE01}\nAcho que este lugar aguenta bem\num cara durão como eu!{BE01}
 18 = Dave: E aí!\nHoje eu tô com tudo!{BE01}\nEscuta só! Vou espalhar por aí\ntudo o que a natureza tem de{BE00}\nincrível! Com toda a força!{BE01}
-19 = Que é que eu posso dizer?\nFloresta Branca é parada demais.{BE01}\nNão tem agito suficiente pra\nprender um cara como eu.
+19 = Que é que eu posso dizer? A\nFloresta Branca é parada demais.{BE01}\nNão tem agito suficiente pra\nprender um cara como eu.
 20 = Aaaaaaaaiiiiii!\nAquilo ali é um Gastly?{BE01}\nAh, ufa. É só a sua sombra.\nMas eu vi um Gastly há pouco tempo.
 21 = Britney: Sou Britney, amiga de {0100:0000}.{BE01}\nTô acostumada a viver no limite\nlá na Cidade Preta!{BE01}
 22 = Britney: Estamos cercados de natureza\naqui. Dá uma baita calmaria.{BE01}\nÉ bem diferente da vida solta\ne agitada da Cidade Preta!{BE01}
 23 = Hmm.{BE01}\nAgora que parei pra pensar,\nsinto falta da liberdade da Cidade Preta.
 24 = Tá procurando um Hoppip?\nTranquilo! Eu vi um!{BE00}\nCorre na grama alta pra pegar!
 25 = Robbie: Sou Robbie, da Cidade Preta,\npor onde {0100:0000} passou!{BE00}\nPrazer em te conhecer!{BE01}\nSabe de uma? Nunca imaginei que\num lugar assim existisse de verdade.{BE01}\nÉ só verde até onde a vista\nalcança! Que choque!{BE01}
-26 = Robbie: Fui pra Cidade Preta porque sou\nfascinado por arquitetura, mas ficar{BE00}\nnuma floresta também é bem legal!{BE01}
-27 = Ahhhhhh, que tédio! Que tédio!\nQuero voltar pra Cidade Preta!
+26 = Robbie: Fui pra a Cidade Preta porque sou\nfascinado por arquitetura, mas ficar{BE00}\nnuma floresta também é bem legal!{BE01}
+27 = Ahhhhhh, que tédio! Que tédio!\nQuero voltar pra a Cidade Preta!
 28 = Ah! Você não vai acreditar!{BE01}\nElekid! Eu vi um Elekid\ncorrendo pra lá!{BE01}\nAcho que vou atrás dele!
 29 = Miki: Olá!\nMeu nome é Miki! Prazer em te conhecer!{BE01}\nBatalhei com {0100:0000} na Cidade Preta!\nFoi bem difícil!{BE01}
 30 = Miki: Ahhh, hmm... Aqui é tão calmo.\nLi em algum lugar que o cheiro das{BE00}\nárvores e da grama acalma a mente,{BE00}\ntipo uma aromaterapia.{BE00}\nParece que aqui dá o mesmo efeito!{BE01}
@@ -38,9 +38,9 @@
 38 = Karenna: Continua! Isso aí!\nMeu Pokémon e eu estamos correndo!{BE01}
 39 = Ufa... Cansei de correr!{BE01}\nHora de outra batalha!\nPra isso, de volta à Cidade Preta!
 40 = Ah. Você vai correr comigo?{BE01}\nAcabei de ver um Slakoth selvagem.\nSe corrermos, talvez a gente o encontre.
-41 = Doug: Olá, olá! Sou Doug!!\nVim da Cidade Preta.{BE00}\nSou conhecido de {0100:0000}.{BE01}\nAh, e que batalhas Pokémon\nfuriosas rolam por lá!{BE01}
+41 = Doug: Olá, olá! Sou Doug!!\nVim da Cidade Preta.{BE00}\nSou conhecido de {0100:0000}.{BE01}\nE olha, é alguém\nque batalha com fúria!{BE01}
 42 = Doug: Quando estou cercado\npela natureza, eu trabalho!{BE00}\nE tá rendendo muito bem!{BE01}
-43 = Bom, já respirei bastante ar puro\ne me sinto bem revigorado!{BE01}\nTenho muito outro trabalho a fazer,\nentão quero voltar pra Cidade Preta.
+43 = Bom, já respirei bastante ar puro\ne me sinto bem revigorado!{BE01}\nTenho muito outro trabalho a fazer,\nentão quero voltar pra a Cidade Preta.
 44 = Há pouco vi um Shinx por aqui!\nSim, só de estar aqui já me revigoro!
 45 = Vincent: Ei, tudo bem?{BE01}\nNa Cidade Preta, eu treinava batalhas\ncom {0100:0000}.{BE01}\nAté que manda bem,\nmas não tanto quanto eu.{BE01}
 46 = Vincent: A imensidão da natureza\ndá um tempero à minha vida!{BE01}\nSim, peguei mesmo gosto\npor este lugar.{BE01}
@@ -48,7 +48,7 @@
 48 = Há pouco, um Magby\nme encarava dali!{BE01}\nFugiu assim que a gente se olhou.\nSe gosta de mim, é só dizer!
 49 = Marie: O oxigênio é tão rico!\nBem como {0100:0000} disse!{BE01}\nNum lugar assim, vou conseguir focar\ne escrever meu artigo!{BE01}
 50 = Marie: Ar puro e um bom artigo...\nQuando terminar, vou apresentá-lo na{BE00}\nCidade Preta!{BE01}
-51 = Já descansei e me renovei, então\nquero voltar pra Cidade Preta.
+51 = Já descansei e me renovei, então\nquero voltar pra a Cidade Preta.
 52 = Há alguns segundos, fazendo exercícios\nde respiração, vi um Magnemite{BE00}\nme imitando! Acabei rindo.
 53 = Lena: {0100:0000}...?\nDesculpe. Você lembra alguém...{BE01}\nUma pessoa que conheci na Cidade Preta\ne com quem batalhei...{BE01}
 54 = Lena: As plantas crescem fortes e verdes\ncom a bênção do solo.{BE00}\nQuero caminhar sentindo gratidão por isso.{BE01}
@@ -70,7 +70,7 @@
 70 = Lynette: Esse ambiente cercado só\npela natureza também é bom.{BE00}\nAcalma a alma.{BE01}
 71 = Mas tô um pouco cansada de ficar\nno meio do mato.{BE01}\nQuero passar um tempo num lugar\ncom mais coisas pra fazer.
 72 = Eu vi um Oddish hoje!{BE01}\nNunca tinha visto um de perto,\nentão fiquei fascinada!
-73 = Pierce: Até pouco tempo, eu estava em\nCidade Preta. Também batalhei com{BE00}\n{0100:0000} lá.{BE01}\nDesconfio que {0100:0000} goste da Floresta\nBranca mais do que você imagina.{BE01}
+73 = Pierce: Até pouco tempo, eu estava na\nCidade Preta. Também batalhei com{BE00}\n{0100:0000} lá.{BE01}\nDesconfio que {0100:0000} goste da Floresta\nBranca mais do que você imagina.{BE01}
 74 = Pierce: Viver com simplicidade junto\nà natureza e curtir a própria vida...{BE01}\nAcho que não é um jeito ruim de viver.{BE01}
 75 = Hmmm...{BE01}\nMas acho que tô cansando dessa\nvida devagar...
 76 = Hoje eu vi um Mareep!{BE01}\nIsso é algo que você só\npoderia ver na Floresta Branca!
@@ -98,7 +98,7 @@
 98 = Eliza: Perto da natureza,\no coração da gente fica mais rico.{BE01}
 99 = Mas...{BE01}\nSó olhar para a natureza não enche\no espírito.{BE01}\nÉ isso que tenho pensado ultimamente.
 100 = Vi um Trapinch, e isso\nalegrou meu coração.
-101 = Collin: Meu sucesso começa aqui!{BE01}\nNa Cidade Preta, eu tinha um rival chamado\n{0100:0000}, mas aqui não tenho nenhum!{BE01}\nVou fazer uma fortuna!{BE01}
+101 = Collin: Meu sucesso começa aqui!{BE01}\nNa Cidade Preta, eu rivalizava com\n{0100:0000}, mas aqui não tenho rival!{BE01}\nVou fazer uma fortuna!{BE01}
 102 = Collin: Adoro como todo mundo aqui parece\ntão feliz!{BE01}\nQuero deixá-los ainda mais felizes com\nmeu negócio!{BE01}
 103 = Oportunidades de negócio não aparecem\nassim tão fácil.{BE01}\nAhh... sinto que a Cidade Preta pode ser\no melhor lugar para mim...
 104 = Quem tem sucesso olha sempre para cima!{BE01}\nOlhei para cima ao andar\ne esbarrei sem querer num Abra.{BE00}\nDesculpa, Abra!

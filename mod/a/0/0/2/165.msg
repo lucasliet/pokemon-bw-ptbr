@@ -3,7 +3,7 @@
 2 = Pokémon especiais
 3 = Pokémon iguais
 4 = Itens iguais
-5 = Lançador Wonder
+5 = Lanç. Maravilha
 6 = : Sem restrições
 7 = : {0200:0000}
 8 = : {0200:0000} ou mais

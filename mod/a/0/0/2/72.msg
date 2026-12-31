@@ -33,7 +33,7 @@
 32 = A Cápsula Lacrada está sendo transferida\npelo Relocador.\nAguarde um instante...
 33 = A Cápsula Lacrada foi transferida\ncom segurança. Ela foi guardada\nno bolso de Itens-Chave.{BE01}
 34 = 
-35 = O Relocador foi concluído.\nPor favor, desligue o\noutro sistema DS.{BE01}
+35 = O Relocador terminou.\nPor favor, desligue o\noutro sistema DS.{BE01}
 36 = Este Pokémon conhece um golpe oculto.\nEle não pode ser transferido\ncom o Relocador.{BE01}\nNº de Pokémon sem MO: {0202:0000}!{BE01}
 37 = Você já recebeu\na Cápsula Lacrada.{BE01}
 38 = Falha ao salvar...\nO Relocador será fechado.{BE01}

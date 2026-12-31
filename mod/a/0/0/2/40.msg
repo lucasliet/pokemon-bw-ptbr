@@ -28,8 +28,8 @@
 27 = SIM
 28 = {0100:0000} {BD03:0001}ID: {0204:0001}\n{0124:0002}
 29 = Não há ninguém para encontrar...
-30 = SELECIONAR PARA RENDEZVOUS
-31 = Quer fazer Rendezvous com esta pessoa?
+30 = SELECIONAR PARA ENCONTRO
+31 = Quer se encontrar com esta pessoa?
 32 = Selecione como seu parceiro\nde troca será escolhido.
 33 = CANCELAR
 34 = {0124:0000}\n{0125:0001}
@@ -40,7 +40,7 @@
 39 = A troca vai começar.
 40 = {BD03:0001}Nº DE TROCAS
 41 = LOCAL
-42 = Tudo bem desconectar\nda Nintendo Wi-Fi Connection?
+42 = Tudo bem desconectar\nda Conexão Nintendo Wi-Fi?
 43 = Você precisa de pelo menos dois Pokémon\npara fazer uma troca!
 44 = ENCONTRO COM QUALQUER UM
 45 = Você quer trocar com alguém\ncom quem já trocou antes?

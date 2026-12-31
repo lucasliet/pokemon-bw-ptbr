@@ -20,7 +20,7 @@
 19 = Pai da Bianca: Vim levar você\nde volta para casa, é claro!{BE01}\nSua mãe me contou que você\nveio até aqui.{BE01}\nNão acha que já foi longe demais?{BE01}
 20 = Bianca: Nem pensar!{BE01}\nVou continuar viajando\ncom {0100:0000} e meus Pokémon!{BE01}
 21 = Pai da Bianca: De jeito nenhum! Cada um\né cada um, e nós somos nós!{BE01}
-22 = Bianca: É mesmo?{BE01}\nEntão você é você,\ne eu sou eu!{BE01}
+22 = Bianca: É mesmo?{BE01}\nEntão você faz do seu jeito,\ne eu faço do meu!{BE01}
 23 = Querida, continue sua viagem.{BE01}
 24 = Pai da Bianca: Ei! Quem você pensa\nque é? Isso é assunto de família!{BE01}
 25 = Meu nome é Elesa.{BE01}\nSou a Líder de Ginásio desta cidade.\nE também sou modelo.{BE01}

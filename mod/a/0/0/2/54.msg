@@ -429,7 +429,7 @@
 449 = Caixa de Poffins
 450 = Bicicleta
 451 = Chave da Suíte
-452 = Carta do Carvalho
+452 = Carta de Oak
 453 = Pluma Lunar
 454 = Cartão de Sócio
 455 = Flauta Celeste

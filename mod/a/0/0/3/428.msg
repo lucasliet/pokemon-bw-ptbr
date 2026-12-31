@@ -5,7 +5,7 @@
 4 = Bianca: Oiêêê!\n{0100:0000}, espera!{BE01}
 5 = Bianca: Anda!\n{0100:0000}, espera!{BE01}
 6 = Mãe: Ah, aí está você! E...?\nO que a professora disse?{BE01}\nEla pediu para você completar a Pokédex?!\nNão acredito!{BE01}
-7 = Bem, na verdade, eu consigo.\nEu já sabia que ela ia pedir.{BE01}
+7 = Bem, na verdade, acredito, sim.\nEu já sabia que ela ia pedir.{BE01}
 8 = É por isso que trouxe três\ndestes Mapas da Região. Levem com vocês!{BE01}
 9 = Mãe: Aqui está, Cheren.{BE01}
 10 = Cheren: Vou cuidar bem dele.{BE01}
@@ -13,7 +13,7 @@
 12 = Bianca: M-muito obrigada!{BE01}
 13 = Mãe: Quanto ao seu quarto, {0100:0000}...\nou o que sobrou dele...{BE01}\nNão precisam se preocupar com nada.\nEu cuido da arrumação.{BE01}\nOK, {0100:0000}?{BE01}
 14 = Mãe: Ah, Pokémon. São tão fofos,\nmas têm poder de sobra para destruir{BE00}\num quarto! São incríveis mesmo.{BE01}\nCom Pokémon assim ao seu lado,\nvocês estarão em segurança aonde forem!{BE01}
-15 = Eu aviso os seus pais!{BE01}\nEspero que, além de Pokémon,\nvocês encontrem muitos e muitos lugares{BE00}\nque gostem na região de Unova...{BE00}\ne se tornem adultos maravilhosos!{BE01}\nTenham uma ótima viagem!{BE01}
+15 = Eu aviso os seus pais!{BE01}\nEspero que, além de Pokémon,\nvocês encontrem muitos e muitos lugares de{BE00}\nque gostem na região de Unova...{BE00}\ne se tornem adultos maravilhosos!{BE01}\nTenham uma ótima viagem!{BE01}
 16 = Cheren: Se eu usar o Mapa da Região,\nvou sempre saber onde estou...{BE00}\nIsso é bem útil.{BE01}\nVamos seguir para a Rota 1?\nA professora está esperando.{BE01}
 17 = Bianca: Vamos, vamos!\n{0100:0000}, anda logo, tá?{BE01}
 18 = Bianca: {0100:0000}...\nÉ por aqui!{BE01}

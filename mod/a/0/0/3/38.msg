@@ -1,6 +1,6 @@
 0 = Finalmente vou comer!\nValeu a pena fazer fila!{BE01}
 1 = Vim lá da Cidade de Accumula\nsó pra provar!{BE01}
-2 = Esses doces são mega populares!!{BE01}
+2 = Esses doces são megapopulares!!{BE01}
 3 = Uma loja popular é assim mesmo!\nUma multidão incrível!{BE01}
 4 = Hã? Ah, aqui vendem a sobremesa\nque todo mundo na Cidade de Castelia{BE00}\nestá comentando!{BE01}\nVai entrar na fila?
 5 = Entendi!\nA fila fica enorme!{BE01}\nMas é gostoso demais.\nVale a pena fazer fila!{BE01}

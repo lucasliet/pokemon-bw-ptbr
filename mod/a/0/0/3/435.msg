@@ -26,9 +26,9 @@
 30 = Cedric: Ei, {0100:0000}!{BE01}
 31 = Skreet! Skreet!
 32 = Bianca: A Professora Juniper\nestá me deixando ajudar.{BE01}\nOlhando minha Pokédex,\npercebi uma coisa...{BE01}\nConheci tantos Pokémon na jornada.{BE01}\nQuero aprender cada vez mais\nsobre esses queridinhos!{BE01}
-33 = Ah, é verdade!{BE01}\n{0100:0000}, você sabe\nsobre os grandes surtos de Pokémon?
-34 = Bianca: Sabia que você saberia, {0100:0000}!{BE01}\nSabe também que muitos Pokémon da mesma\nespécie aparecem na grama por toda parte{BE00}\ne que, nos painéis eletrônicos{BE00}\ndos portões das Rotas, dá para ver{BE00}\nonde ocorrem surtos em massa{BE00}\nem Unova!{BE01}
-35 = Bianca: Hihi!\nBeleza, então vou te contar.{BE01}\nPrimeiro, muitos Pokémon de uma certa\nespécie surgem por toda a grama.{BE01}\nNos painéis eletrônicos dos portões das\nRotas, você vê onde os{BE00}\nsurtos em massa estão acontecendo na{BE00}\nregião de Unova! Não é incrível?{BE01}
+33 = Ah, é verdade!{BE01}\n{0100:0000}, você sabe sobre\nas grandes aparições de Pokémon?
+34 = Bianca: Sabia que você saberia, {0100:0000}!{BE01}\nSabe também que muitos Pokémon da mesma\nespécie aparecem na grama por toda parte{BE00}\ne que, nos painéis eletrônicos{BE00}\ndos portões das Rotas, dá para ver{BE00}\nonde ocorrem aparições em massa{BE00}\nem Unova!{BE01}
+35 = Bianca: Hihi!\nBeleza, então vou te contar.{BE01}\nPrimeiro, muitos Pokémon de uma certa\nespécie surgem por toda a grama.{BE01}\nNos painéis eletrônicos dos portões das\nRotas, você vê onde as{BE00}\naparições em massa estão acontecendo na{BE00}\nregião de Unova! Não é incrível?{BE01}
 36 = Tenho muita coisa para estudar,\nmas não ligo. Foi essa{BE00}\na resposta que achei na aventura!{BE00}\nNa verdade, é muito divertido!{BE01}\nE tenho uma ideia! De vez em quando,\nvenha batalhar comigo, tá?{BE01}\nPorque assim vou aprender\nmuito mais sobre Pokémon!
 37 = Bianca: {0100:0000}, você sabia disso?{BE01}\nSe você der uma Escama Prisma a um\nPokémon chamado Feebas e trocá-lo{BE00}\ncom alguém, parece que ele evolui.{BE01}\nNão é incrível?{BE01}\nPokémon são seres misteriosos,\nnão são?
 38 = Bianca: {0100:0000}, você sabia disso?{BE01}\nNa Floresta Pinwheel, tem uma pedra\ncoberta de musgo.{BE01}\nPode ter relação com a pedra, sei lá,\nmas existe um Pokémon que evolui{BE00}\nquando sobe de nível na Floresta Pinwheel!{BE01}\nPokémon são seres misteriosos,\nnão são?
@@ -41,7 +41,7 @@
 45 = Bianca: Ah, então você vai ter uma\nbatalha Pokémon comigo?
 46 = Bianca: Ufa! Agora não\nresta dúvida, {0100:0000}.{BE01}\nVocê é forte demais.{BE01}\nAdoro seu jeito de batalhar com\nPokémon, {0100:0000}.{BE01}\nSeus Pokémon parecem\nestar se divertindo muito!
 47 = Quem é este com a Professora Juniper?\nTem um homem sorridente na foto.
-48 = Pai e filha...{BE01}\nÉ uma foto das duas\nProfessoras Juniper.
+48 = Pai e filha...{BE01}\nÉ uma foto dos dois\nProfessores Juniper.
 49 = Regra de Aventura nº 1\nO botão X abre o menu.
 50 = Regra de Aventura nº 2\nRegistre seu progresso com SALVAR.
 51 = Há muitos livros sobre Pokémon!

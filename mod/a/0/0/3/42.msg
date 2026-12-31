@@ -1,7 +1,7 @@
 0 = Olá! Gostaria de ir à Torre União?
 1 = As pessoas são bem diferentes,\ndependendo de onde vivem.{BE01}\nChega a ser surpreendente como\nas regras e o jeito de pensar{BE00}\nmudam de um lugar para outro!
 2 = Uma pessoa vai embarcar!\nPode subir a bordo!{BE01}
-3 = A Torre União é um lugar onde Treinadores\nde todo o mundo se reúnem!{BE01}\nSe tiver amigos que moram longe,\ntalvez role um feliz reencontro!{BE01}
+3 = A A Torre União é um lugar onde\nTreinadores de todo o mundo se reúnem!{BE01}\nSe tiver amigos que moram longe,\ntalvez role um feliz reencontro!{BE01}
 4 = Volte sempre!
 5 = Sim
 6 = Não

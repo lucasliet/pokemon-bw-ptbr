@@ -1,6 +1,6 @@
 0 = Aguarde...
 1 = {0102:0000}
-2 = {0100:0001} recebeu\nO Ovo de {0100:0002}!
+2 = {0100:0001} recebeu\no Ovo de {0100:0002}!
 3 = Caiu numa Área Bônus!\nRecebeu um {0109:0000} de graça!
 4 = Ah, não. A Mochila está cheia...\nFoi preciso recusar a fruta.
 5 = Comunicando. Aguarde...

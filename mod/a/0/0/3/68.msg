@@ -8,7 +8,7 @@
 7 = Elesa: Acho que meu verdadeiro eu é\naquele que batalha como Líder de Ginásio.{BE01}\nO trabalho de modelo é fazer a visão\nde outra pessoa parecer realidade.{BE00}\nÉ interessante, mas não é fácil...
 8 = Você encara andar numa montanha-russa?{BE01}
 9 = Ao andar numa montanha-russa, a\nvelocidade pode deixar você tonto.{BE01}\nVou fazer sua cabeça girar com uma\nbatalha Pokémon tão intensa quanto ela!{BE01}
-10 = Seu jeito de batalhar...\nÉ elegante! Você tem estilo!{BE00}\nAté mais que a senhorita Elesa!{BE01}
+10 = Seu jeito de batalhar...\nÉ elegante! Você tem estilo!{BE00}\nAté ao lado da senhorita Elesa!{BE01}
 11 = Se apertar os interruptores, o trajeto\nda montanha-russa vai mudar.
 12 = Seu desafio ao Ginásio de Nimbasa\nestá chegando ao fim.{BE01}\nMas, se não me derrotar,\nnão vai conhecer a senhorita Elesa.{BE01}
 13 = Também sou Treinador Pokémon e fui\nfortalecido pela senhorita Elesa.{BE01}\nVou mostrar poder e estilo à altura\ndeste Ginásio.{BE01}

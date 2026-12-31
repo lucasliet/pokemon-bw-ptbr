@@ -1,4 +1,4 @@
-0 = Ah! Um Treinador!{BE01}\nDeixe-me me apresentar. Sou membro\ndo Clube Botas Altas. Como o nome sugere,{BE00}\né um clube de pesca!{BE01}\nPor que você não entra para o clube e\nse diverte pescando?
+0 = Ah! Um Treinador!{BE01}\nDeixe que eu me apresente. Sou membro\ndo Clube Botas Altas. Como o nome sugere,{BE00}\né um clube de pesca!{BE01}\nPor que você não entra para o clube e\nse diverte pescando?
 1 = Ei, Treinador!{BE01}\nPor que você não entra para o Clube\nBotas Altas e se diverte pescando?
 2 = A maré não virou a meu favor, né?{BE01}\nMas não vou desistir. Se mudar de\nideia, venha falar comigo de novo!
 3 = Incrível! Agora você é o segundo membro\ndo Clube Botas Altas!{BE01}
