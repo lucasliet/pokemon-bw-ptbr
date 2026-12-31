@@ -5,4 +5,4 @@
 4 = Ufa... Obrigado.{BE01}\nCuide bem do {0101:0001}.\nEle passou um verão comigo.{BE01}\nVou me esforçar para treinar seu\n{0101:0000} e fazer um exercício!
 5 = Ufa... O que eu quero é {0101:0000}.
 6 = Ufa... Que decepção.
-7 = Olá! Você gentilmente trocou\naquele Pokémon comigo, e{BE00}\nagora mal pode me reconhecer, hein?{BE01}\nPorque {0101:0000} está ao meu lado,\ne eu emagreci um pouco!
+7 = Olá! Você trocou\naquele Pokémon comigo e{BE00}\nagora mal me reconhece, hein?{BE01}\nÉ que, com {0101:0000} ao meu lado,\neu emagreci um pouco!

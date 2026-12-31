@@ -1,5 +1,5 @@
 0 = Há muitas estufas\nao redor da pista!{BE01}\nLegumes recém-colhidos podem ser enviados\npara regiões distantes bem rápido!
-1 = Você vê campo após campo localizado perto\nda pista!{BE01}\nLegumes recém-colhidos podem ser enviados\npara regiões distantes bem rápido!
+1 = Em volta da pista, é só\nplantação atrás de plantação!{BE01}\nLegumes recém-colhidos podem ser enviados\npara regiões distantes bem rápido!
 2 = Canhões! Canhões!\nO Ginásio da Skyla está cheio de canhões!
 3 = Pistaaaa! Pistaaaa!\nUma MT na pistaaaa!
 4 = Pistaaaa! Pistaaaa!\nCorrer por aqui é muito divertido!{BE01}\nEi, ei, qual é o Pokémon mais rápido\nnuma corrida?

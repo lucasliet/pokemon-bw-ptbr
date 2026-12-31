@@ -1,6 +1,6 @@
 2 = Cheren: Professora Juniper, desculpe\npor ter feito você esperar.{BE01}
 3 = Professora Juniper: Agora que todos\nchegaram, vou explicar.{BE01}\nAs páginas da Pokédex se atualizam\nsozinhas quando você vê um Pokémon!{BE01}\nAlém disso, você recebe\nainda mais informações{BE00}\nquando captura um Pokémon!{BE01}\nPara deixar isso bem claro, vou\ndemonstrar como capturar um Pokémon!{BE01}
-4 = Professora Juniper: Viram isso agora?\n{BE01}\nVou explicar passo a passo.\nPrimeiro, reduza os PS do Pokémon!{BE01}\nPokémon que ainda têm toda a\nenergia são difíceis de capturar.{BE01}\nSe puder, use os golpes do seu Pokémon\npara fazer o Pokémon que quer capturar{BE00}\ndormir. Ou paralise-o!{BE01}\nE, para encerrar da melhor forma,\ntenho um presente para vocês: Poké Bolas!{BE01}
+4 = Professora\nJuniper: Viram só?{BE01}\nVou explicar passo a passo.\nPrimeiro, reduza os PS do Pokémon!{BE01}\nPokémon que ainda têm toda a\nenergia são difíceis de capturar.{BE01}\nSe puder, use golpes\npara fazer o alvo dormir ou ficar{BE00}\nparalisado!{BE01}\nE, para encerrar da melhor forma,\ntenho um presente para vocês: Poké Bolas!{BE01}
 6 = Professora Juniper: As Poké Bolas servem\npara capturar Pokémon e carregar{BE00}\nos Pokémon que você capturou!{BE01}\nVou seguir em frente.\nEspero vocês na Cidade de Accumula!{BE01}
 7 = Cheren: Ela esqueceu de dizer que\nPokémon saltam da grama alta.{BE01}
 8 = Também estou indo para a Cidade de\nAccumula.{BE01}
@@ -9,11 +9,11 @@
 11 = Cheren: Mas precisamos ir! A professora\ntambém deve estar esperando.{BE01}
 12 = Bianca: Dá pra me escutar um instante?\nSério!{BE01}\nQue tal ver quem consegue capturar\nmais Pokémon?{BE01}\nQuem estiver com mais Pokémon, contando\naquele que recebeu da{BE00}\nProfessora Juniper, vence!{BE01}
 13 = Cheren: Hm.\nNa verdade, parece interessante.{BE01}\nIsso vai preencher as páginas da Pokédex,\nentão a professora também vai gostar.{BE01}\nCerto. Até chegarmos à Cidade de Accumula,\ncuide dos seus Pokémon em casa{BE00}\npara que se recuperem.{BE01}
-14 = Bianca: Eu e {0101:0000}\ncom certeza vamos arrasar!{BE01}
+14 = Bianca: Eu e {0101:0000}\ncom certeza vamos ganhar!{BE01}
 15 = Cheren: {0100:0000}, vai\ncomparar seus Pokémon com os da Bianca?{BE01}\nBianca e eu estamos com dois Pokémon\ncada um.
 16 = Bianca: E aí, {0100:0000}?{BE01}\nQuer comparar quem está com\nmais Pokémon?
 17 = Bianca: Hmm...\nAcho que vou esperar aqui, então.{BE01}
-18 = Bianca: Uau, {0200:0000}?! Que incrível!{BE01}\nEstá animado por estar com tantos\nPokémon?{BE01}
+18 = Bianca: Uau, {0200:0000}?! Que incrível!{BE01}\nNão é animado andar com tantos\nPokémon?{BE01}
 19 = Bianca: Parece que o número de Pokémon\nque {0100:0000} tem é...{BE01}\nDois!\nEntão todos temos o mesmo número!{BE01}
 20 = Bianca: O quê? O quê? O quê?\nVocê só tem {0101:0000}?!{BE01}\nSe não capturar nenhum Pokémon, não\nvai deixar {0101:0000} solitário?{BE01}
 21 = Cheren: A propósito, se consultar sua\nPokédex, verá quantos Pokémon{BE00}\nencontrou e quantos{BE00}\ncapturou.{BE01}\nVou para a Cidade de Accumula!\nA professora está esperando.{BE01}
@@ -25,4 +25,4 @@
 28 = Pokémon selvagens se escondem na\ngrama alta. Sabe o que isso significa?{BE01}\nQuando quiser batalhar ou capturar\nPokémon selvagens,{BE00}\nvá caminhar na grama alta.
 29 = Rota 1
 30 = Rota 1
-31 = Dicas para Treinadores!{BE01}\n\nConverse com todas as pessoas\nque encontrar durante sua jornada!{BE01}\nÉ bem provável que elas tenham\nalguma dica útil.
+31 = Dicas de Treinador!{BE01}\n\nConverse com todas as pessoas\nque encontrar durante sua jornada!{BE01}\nÉ bem provável que elas tenham\nalguma dica útil.

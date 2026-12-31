@@ -4,11 +4,11 @@
 3 = Finalmente consegui alcançar você... E\nolha só até onde já chegou!{BE01}\nA Professora Juniper disse que você já\ndevia estar indo para a Cidade de{BE00}\nStriaton.{BE01}\nTenho outro presente para você. {0100:0000}!\nExperimente!{BE01}
 4 = {0100:0000} recebeu um par de\n{FF00:0002}Tênis de Corrida{FF00:0000}!
 5 = Com os Tênis de Corrida,\nvocê chega a qualquer lugar num instante!{BE01}\nDeixe-me ler as instruções...{BE01}\n“Segure o botão B para correr mais rápido\ndo que o normal. Calce os Tênis de{BE00}\nCorrida e corra à vontade por aí!”{BE01}\nÉ isso que diz.{BE01}\nComprei estes há muito tempo\ne os guardei em algum lugar.{BE01}\nAchei quando estava arrumando a casa.\nFaz bem arrumar de vez em quando!{BE01}
-6 = {0100:0000}, você sabe que\n nunca está realmente só, não é?{BE01}\nVocê tem Pokémon, tem amigos\ne está sempre nos meus pensamentos.{BE01}\nMuito bem. Aproveite a viagem!{BE01}
+6 = {0100:0000}, você sabe que\n nunca vai estar só, não é?{BE01}\nVocê tem Pokémon, tem amigos\ne está sempre nos meus pensamentos.{BE01}\nMuito bem. Aproveite a viagem!{BE01}
 7 = Bianca: Ooooooh! Oi, {0100:0000}!{BE01}
 8 = Bianca: {0100:0000}! Anda, {0100:0000}!{BE01}
 9 = Bianca: Ei, escuta!\nVamos batalhar com nossos Pokémon!{BE01}\nPor favor? Os Pokémon que capturei\nficaram um pouquinho mais fortes!{BE01}\nPrepare-se, porque lá vou eu!{BE01}
-10 = Bianca: Uhuu!{BE01}\nVocê é durão, {0100:0000}.{BE01}\nVou treinar bastante meus Pokémon\npara a gente não perder mais!{BE00}\nTchau, tchau!{BE01}
+10 = Bianca: Uhuu!{BE01}\nVocê é forte, {0100:0000}.{BE01}\nVou treinar bastante para meus Pokémon\nnão perderem mais!{BE00}\nTchau, tchau!{BE01}
 11 = Ei, você!{BE01}\nVou fazer uma coisa incrível!\nQuer ver?
 12 = Tá bom! Espere um segundo!{BE01}
 13 = Uhuu!
@@ -18,4 +18,4 @@
 17 = Batalhas entre Treinadores Pokémon\nsão sérias, não dá para fugir delas!
 18 = Rota 2
 19 = Rota 2
-20 = Dicas para Treinadores!{BE01}\n\nPokémon que participam de batalhas\nrecebem Pontos de Exp.{BE01}\nFaça seus Pokémon batalharem bastante\ne ficarem cada vez mais fortes!
+20 = Dicas de Treinador!{BE01}\n\nPokémon que participam de batalhas\nrecebem Pontos de Exp.{BE01}\nFaça seus Pokémon batalharem bastante\ne ficarem cada vez mais fortes!

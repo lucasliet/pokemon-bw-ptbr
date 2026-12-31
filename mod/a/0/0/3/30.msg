@@ -1,6 +1,6 @@
 0 = Burgh usava este armazém até\ndois anos atrás!{BE01}\nQuando ele tem bloqueio criativo,\nvolta para cá, na Cidade de Nacrene!
 1 = Burgh é artista e também o\nLíder de Ginásio da Cidade de Castelia.{BE00}\nQueremos ser como ele!
-2 = Isso aí com você é uma Pokédex,\nnão é?{BE01}\nUau! Demaaaaais! Você coleciona Pokémon!\nBeleza! Vou te ajudar.{BE01}\nQual Pokémon você escolheu no\ncomeço da sua jornada?
+2 = Isso aí é uma\nPokédex, não é?{BE01}\nUau! Demaaaais! Você coleciona Pokémon!\nBeleza! Vou te ajudar.{BE01}\nQual Pokémon você escolheu no\ncomeço da sua jornada?
 3 = Você tem um Snivy! Então tome isto!{BE01}\nSe der para um Pokémon segurar, aumenta\na força dos golpes do tipo Planta!{BE01}
 4 = Você tem um Oshawott! Então tome\nisto!{BE01}\nSe der para um Pokémon segurar, aumenta\na força dos golpes do tipo Água!{BE01}
 5 = Você tem um Tepig! Então tome isto!{BE01}\nSe der para um Pokémon segurar, aumenta\na força dos golpes do tipo Fogo!{BE01}

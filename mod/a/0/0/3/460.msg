@@ -2,5 +2,5 @@
 1 = Tenho um objeto perdido\nque ninguém veio buscar.{BE01}\nSe não se importar, poderia tirá-lo\ndas minhas mãos?{BE01}
 2 = Ah! Estava esperando por você!{BE01}\nUltimamente chegaram mais passageiros,\nentão tem mais objetos perdidos!{BE01}\nNinguém veio buscar este, então, se não se\nimportar, poderia tirá-lo das minhas mãos?{BE01}
 3 = Sem preocupação. Sem preocupação.\nPode pegar!{BE01}\nMelhor um Treinador usar\ndo que eu guardar.{BE01}\nAté o item fica mais feliz!
-4 = Se eu tiver outro objeto perdido\nvem buscar, tá?{BE01}\nAliás, se tiver interesse, encare o\nMetrô de Batalha em Nimbasa!
+4 = Quando eu tiver outro objeto perdido,\nvem buscar, tá?{BE01}\nAliás, se tiver interesse, encare o\nMetrô de Batalha em Nimbasa!
 5 = Ai, meu Deus.\nNão há mais espaço para {0109:0000}.{BE01}\nVocê vai precisar tirar alguns\nitens da Mochila antes de aceitar mais!

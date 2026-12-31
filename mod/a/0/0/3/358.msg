@@ -8,7 +8,7 @@
 7 = {0100:0000} atendeu o Comunicador X.{BE01}
 8 = Cheren: O Acesso de Nimbasa fica\nlogo no fim da Rota 4.{BE01}
 9 = Quando olho para a rodovia,\nfico empolgado!
-10 = Ruínas soterradas no deserto...\nParece uma grande aventura de história.
+10 = Ruínas soterradas no deserto...\nParece coisa de livro de aventura.
 11 = Oh! Treinador, dê uma olhada na areia.{BE01}\nVê como algumas partes são mais claras?\nE outras parecem... mais escuras...{BE01}\nHá Pokémon na areia mais escura!
 12 = Rota 4
 14 = Dicas de Treinador!{BE01}\n\nOs Pokémon têm uma fonte de energia\npara usar golpes.{BE01}\nEla se chama PP, ou Pontos de Poder.\nCada golpe tem seus próprios PP.{BE01}\nQuando um golpe fica sem PP,\no Pokémon não pode mais usá-lo.{BE01}\nEssa é uma boa hora para ir até\no Centro Pokémon!

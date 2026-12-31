@@ -3,7 +3,7 @@
 2 = Amanhã também vou caçar tesouros\naqui.{BE01}\nTalvez eu ache algo, então, se tiver\ntempo, dê uma passada aqui.
 3 = Rota 13
 4 = Rota 13
-5 = Dicas de Treinador!{BE01}\nEnquanto usa o Comunicador X,\nse você pressionar para a esquerda,\ndireita, para cima ou para baixo{BE00}\nno +Control Pad, a aparência{BE00}\nda tela muda de várias formas!
+5 = Dicas de Treinador!{BE01}\nEnquanto usa o Comunicador X,\nse você pressionar para a esquerda,\ndireita, para cima ou para baixo{BE00}\nno Botão + de Controle, a aparência{BE00}\nda tela muda de várias formas!
 6 = Wreek... Wree...
 7 = Wreek!
 8 = Wree wreek!
@@ -19,4 +19,4 @@
 19 = Entendi. Aquele Wingull também estava\ntrabalhando duro por nós!
 20 = Por que a carta que enviei\ncaiu do céu...?
 21 = Por que a carta que enviei\ncaiu do céu...?{BE01}\n...Já sei!\nO Wingull a deixou cair.{BE01}\nAqui está! Por favor, dê isto ao Wingull!\nDiga para ele não deixar cair de novo!{BE01}
-22 = Não sou bom de conversa, então escrevo\numa Carta. Escrevo sobre minha viagem{BE00}\ne como ela me fez sentir.
+22 = Não sou bom de conversa, então escrevo\numa Carta. Escrevo sobre minha viagem{BE00}\ne o que senti nela.

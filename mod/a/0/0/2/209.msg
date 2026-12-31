@@ -104,13 +104,13 @@
 103 = Caixa de Batalha
 104 = Você não cumpre os requisitos,\nentão não pode batalhar.
 105 = Quer fazer uma Batalha Individual\nsem restrições?
-106 = Quer fazer uma Batalha em Dupla\nsem restrições?
+106 = Quer fazer uma Batalha Dupla\nsem restrições?
 107 = Quer fazer uma Batalha Tripla\nsem restrições?
-108 = Quer fazer uma Batalha de Rotação\nsem restrições?
+108 = Quer fazer uma Batalha Rotativa\nsem restrições?
 109 = Quer fazer uma Batalha Individual\ncom regras de nível?
-110 = Quer fazer uma Batalha em Dupla\ncom regras de nível?
+110 = Quer fazer uma Batalha Dupla\ncom regras de nível?
 111 = Quer fazer uma Batalha Tripla\ncom regras de nível?
-112 = Quer fazer uma Batalha de Rotação\ncom regras de nível?
+112 = Quer fazer uma Batalha Rotativa\ncom regras de nível?
 113 = Escolha se quer usar os Pokémon\nda sua equipe ou da Caixa de Batalha.
 114 = Você recusou a oferta.
 115 = Parece que seu amigo\nnão pode participar.
@@ -142,7 +142,7 @@
 141 = Individual
 142 = Dupla
 143 = Tripla
-144 = Rotação
+144 = Rotativa
 145 = Escolha o Pokémon que vai\nparticipar.
 146 = Selecione três Pokémon que vão\nparticipar.
 147 = Selecione quatro Pokémon que vão\nparticipar.

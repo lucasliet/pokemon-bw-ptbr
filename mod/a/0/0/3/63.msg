@@ -1,9 +1,9 @@
-0 = Sou um fanático por Pokémon.\nSou famoso em Castelia também!{BE01}\nOlha só!\nVocê tem uma Pokédex!{BE01}\nQuantos Pokémon\nvocê encontrou até agora?{BE01}\n...\n{0202:0000} Pokémon!{BE01}\nSe você tiver 20 Pokémon ou mais,\nvou te dar algo bom!
-1 = Sou um fanático por Pokémon.\nSou famoso em Castelia também!{BE01}\nOlha só!\nVocê tem uma Pokédex!{BE01}\nBem, quantos Pokémon\nvocê encontrou até agora?{BE01}\n...\n{0202:0000} Pokémon!{BE00}\nQue Pokédex impressionante!{BE01}\nImpressionante demais, então\nvou te dar isto!{BE01}
+0 = Sou um fanático por Pokémon.\nSou famoso até em Castelia!{BE01}\nOlha só!\nVocê tem uma Pokédex!{BE01}\nQuantos Pokémon\nvocê encontrou até agora?{BE01}\n...\n{0202:0000} Pokémon!{BE01}\nSe você tiver 20 Pokémon ou mais,\nvou te dar algo bom!
+1 = Sou um fanático por Pokémon.\nSou famoso até em Castelia!{BE01}\nOlha só!\nVocê tem uma Pokédex!{BE01}\nBem, quantos Pokémon\nvocê encontrou até agora?{BE01}\n...\n{0202:0000} Pokémon!{BE00}\nQue Pokédex impressionante!{BE01}\nImpressionante demais, então\nvou te dar isto!{BE01}
 2 = A Eviolita é ótima!{BE01}\nTanto a Defesa quanto a Defesa Especial\ndo Pokémon que a segura vão aumentar!{BE01}\nNo entanto, é uma pedra peculiar porque\nsó funciona em Pokémon que{BE00}\nainda podem evoluir.
-3 = Estava pensando em começar\num novo negócio...{BE01}\nMas dá um trabalhão.
+3 = Estava pensando em começar\num novo negócio...{BE01}\nMas é tão difícil.
 4 = Você acha boa ideia oferecer um serviço\npara criar Pokémon de Treinadores?{BE01}\nO quê?\nTem uma Creche Pokémon na Rota 3?!
 5 = Que tipos de Habilidades os\nseus Pokémon têm?
-6 = A Habilidade do meu Patrat é Keen Eye!{BE01}\nNem Cortina de Fumaça nem Ataque de Areia\nconseguem diminuir a precisão dele!
+6 = Meu Patrat tem a Habilidade Olhar Aguçado!{BE01}\nNem Cortina de Fumaça nem Ataque de Areia\nconseguem diminuir a precisão dele!
 7 = Skeeree!
 8 = Hmmm! Fantástico! Excelente!\nAs pinturas do Burgh são magníficas!

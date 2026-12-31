@@ -17,7 +17,7 @@
 16 = Desistir de aprender o\ngolpe {0107:0001}?
 17 = {0102:0000} não aprendeu\n{0107:0001}.{BE01}\n{0102:0000} saiu do motor.
 18 = Tudo bem esquecer\no golpe {0107:0001}?
-19 = 1, {BE02:0014}2, e{BE02:0014}... {BE02:0014}... {BE02:0014}... Ta-da!{BE05:0003}{BE05:0006}{BE01}\n{0102:0000} esqueceu como\nusar {0107:0001}.{BE01}\nE...{BE01}
+19 = 1, {BE02:0014}2, e{BE02:0014}... {BE02:0014}... {BE02:0014}... Tcharam!{BE05:0003}{BE05:0006}{BE01}\n{0102:0000} esqueceu como\nusar {0107:0001}.{BE01}\nE...{BE01}
 20 = {0102:0000} aprendeu {0107:0002}!
 21 = {0102:0000} esqueceu {0107:0002}...{BE01}
 22 = {0102:0000} já entrou\nno motor do aparelho.{BE01}

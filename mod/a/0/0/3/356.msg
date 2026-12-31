@@ -1,4 +1,4 @@
-0 = Cheren: {0100:0000}!{BE01}\nEssa turma irritante não\nescuta a voz da razão.{BE01}
+0 = Cheren: {0100:0000}!{BE01}\nEssa turma irritante não\ndá ouvidos à razão.{BE01}
 1 = Equipe Plasma: Aquela criança não sabe\nextrair todo o potencial de um Pokémon.{BE01}\nIsso não deixa o Pokémon triste?{BE01}\nÉ o mesmo com todos os seus Pokémon,\nentão entreguem todos a nós agora!{BE01}\nOu melhor...\nNós mesmos vamos pegá-los!{BE01}
 2 = Equipe Plasma: Quê...? Como perdemos\nse a razão está do nosso lado?!{BE01}
 3 = Cheren: Nada mal, {0100:0000}. Beleza,\nvá devolver o Pokémon para a garota.{BE01}
@@ -8,10 +8,10 @@
 7 = Cheren: Então havia mais deles...{BE01}\nMas por que ladrões de Pokémon\nagem como se fossem os donos da verdade?{BE01}
 8 = {0100:0000}!{BE01}\nSomos amigos desde sempre.\nA gente sempre se apoia na hora{BE00}\nque importa. Vamos mostrar como se faz!{BE01}
 9 = Equipe Plasma: Para libertar os\nPokémon de pessoas tolas,{BE00}\nnós vamos tomá-los!{BE01}
-10 = Cheren: Tanto faz...\nQue perda de tempo.{BE01}\nFala sério, que motivo poderia\njustificar roubar o Pokémon dos outros?{BE01}
+10 = Cheren: Tanto faz...\nQue perda de tempo.{BE01}\nFala sério, que motivo justificaria\nroubar o Pokémon dos outros?{BE01}
 11 = Equipe Plasma: Treinadores Pokémon\ncomo vocês fazem os Pokémon sofrerem...{BE01}
 12 = Cheren: Como assim os Treinadores\nfazem os Pokémon sofrerem?{BE00}\nNão entendo isso de jeito nenhum!{BE01}
 13 = Equipe Plasma: Vamos devolver\no Pokémon...{BE01}\nMas tenham consciência de como ele sofre\npor ser usado por pessoas.{BE01}
-14 = Equipe Plasma: Um dia, abram os olhos\npara a própria cumplicidade.{BE01}
-15 = Cheren: Os Treinadores despertam\na força dos seus Pokémon.{BE01}\nOs Pokémon acreditam em seus\nTreinadores e correspondem a isso.{BE01}\nNão consigo entender o que nisso\nfaz os Pokémon sofrerem!{BE01}
+14 = Equipe Plasma: Um dia, abram os olhos\npara a culpa que vocês têm.{BE01}
+15 = Cheren: Os Treinadores despertam\na força dos seus Pokémon.{BE01}\nOs Pokémon acreditam em seus\nTreinadores e correspondem a isso.{BE01}\nNão entendo o que há nisso\nque faça os Pokémon sofrerem!{BE01}
 16 = Certo, {0100:0000},\neu devolvo o Pokémon.{BE01}

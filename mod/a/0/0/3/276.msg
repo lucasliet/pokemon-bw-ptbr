@@ -1,7 +1,7 @@
-0 = Vou buscar um novo começo! Eu e o\nPatrat conseguimos fazer isso juntos!{BE01}\nObrigado, Ponte da Vila, por nos ajudar\na ser quem somos... Adeus!{BE01}
+0 = Vou recomeçar! Junto com o\nPatrat, eu consigo!{BE01}\nObrigado por tudo,\nPonte da Vila... Adeus!{BE01}
 1 = Swonweeya!
 2 = Essa casa não tem um\nambiente incrível?
-3 = Será que essa sala inteira não tem cheiro\nde Patrat?
+3 = Não acha que a sala toda\nestá cheirando a Patrat?
 4 = Não é incrível que essa casa fique na\nponte?
 5 = Hmmm...{BE01}\nEstou um pouco preocupado com o cara\ncantando lá fora...
 6 = A gente pode se mudar pra cá já?!

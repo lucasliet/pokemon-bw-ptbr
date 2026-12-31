@@ -1,9 +1,9 @@
-1 = Porque ele está sozinho e parece triste,\neu estava lendo um livro para ele!{BE00}\nVou ler para você também!{BE01}
-2 = Porque ele está sozinho e parece triste,\neu estava lendo um livro para ele!{BE00}\nVou ler para você também!{BE01}
-3 = Aqui, vou continuar lendo!{BE01}\n...\nZorua, que ficou sozinho, vagava{BE00}\npelo mundo procurando a mãe...{BE01}
+1 = Ele estava sozinho e parecia triste, então\neu estava lendo um livro para ele!{BE00}\nVou ler para você também!{BE01}
+2 = Ele estava sozinho e parecia triste, então\neu estava lendo um livro para ele!{BE00}\nVou ler para você também!{BE01}
+3 = Bom, vou continuar lendo!{BE01}\n...\nZorua, que ficou sozinho, vagava{BE00}\npelo mundo procurando a mãe...{BE01}
 4 = Você viu o Zorua? Olha, é\no Pokémon que parece com isto!{BE01}
 5 = Dizem que o Zorua tem o poder\nde enfeitiçar pessoas!{BE01}\nSeria assustador se eu fosse enfeitiçado,\nmas eu gosto do Zorua!{BE00}\nPorque ele é fofo!{BE01}\n...Hã?\nPor que você está corado?
-6 = Cidade de Castelia é tão grande\nque me dá tontura.{BE00}\nAté eu posso me perder!
+6 = A Cidade de Castelia é tão grande\nque me dá tontura.{BE00}\nAté eu posso me perder!
 7 = Esse menino se perdeu!\nEle parece triste, então{BE00}\nvá conversar com ele!
 8 = Esse menino se perdeu!\nEle parece triste, então {BE00}\nvá conversar com ele!
 9 = Yip yap!

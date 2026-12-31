@@ -1,1 +1,1 @@
-0 = Yahoo!{BE01}\nNão tem quase nada aqui\narredor, não é?
+0 = Yahoo!{BE01}\nNão tem quase nada por\naqui, não é?

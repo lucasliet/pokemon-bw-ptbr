@@ -1,9 +1,9 @@
-0 = Dizem que quem obtém este Pokémon\nvence qualquer tipo{BE00}\nde competição...{BE01}\nPodemos obter um poder que nos\ntornaria invencíveis!{BE01}\nEsse é o valor deste Pokémon\nmítico, Victini!{BE01}
+0 = Dizem que quem obtém\neste Pokémon vence{BE00}\nqualquer competição...{BE01}\nPodemos obter um poder que nos\ntornaria invencíveis!{BE01}\nEsse é o valor deste Pokémon\nmítico, Victini!{BE01}
 1 = Este é um cômodo secreto feito\npara esconder Victini!{BE01}\nDuzentos anos atrás, uma pessoa rica\ncomprou a ilha inteira e escondeu{BE00}\nVictini neste cômodo subterrâneo.{BE01}\nDepois disso, ninguém mais viu Victini, e ele\nse tornou um Pokémon mítico...{BE01}
 2 = Nós, da Equipe Plasma, vamos libertar\nVictini deste cômodo e usar seus poderes{BE00}\npara tornar nosso objetivo realidade!{BE01}\nNão vamos deixar um pirralho como você\nficar no nosso caminho!{BE01}
 3 = Parece que subestimei\na sua força.{BE01}\nMas Victini não vai ser tão fácil!\nOlhe!{BE01}
 4 = Parece que está esperando para testar\nsua força. É melhor se preparar!
-5 = Viver com Victini significa aceitar\nseu destino cruel...{BE01}\nUm dia vamos testar você para ver se está\nmesmo pronto para isso.{BE01}
+5 = Viver com Victini é aceitar\no destino cruel que ele carrega...{BE01}\nUm dia saberemos se você está\nmesmo à altura disso.{BE01}
 6 = Victini ainda está por perto, observando\nseus movimentos...{BE01}\nSe sair deste cômodo e voltar, talvez\nele reapareça...
 7 = Ta-ta-ta-tá!
 8 = Victini desapareceu do\ncômodo subterrâneo...{BE01}

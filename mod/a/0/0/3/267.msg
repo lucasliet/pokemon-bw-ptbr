@@ -1,4 +1,4 @@
-0 = Olá! Se cruzar a Ponte Flecha Celeste a\npartir daqui, chegará à Cidade de{BE00}\nCastelia.
-1 = Nas batalhas, atacar primeiro é essencial!\nEntão, aqui!{BE01}
-2 = Se der isso para um Pokémon segurar,\ntalvez ele consiga usar o golpe{BE00}\nantes do inimigo.{BE01}\nFoi isso que eu te dei.\nChama-se Quick Claw!
-3 = Há pessoas obcecadas por\ncertos itens.{BE01}\nElas chegam a pagar muito dinheiro\npelos seus itens!{BE01}\nTalvez você consiga vender itens que\nnão usa para essas pessoas, então{BE00}\nseria bom guardá-los.
+0 = Olá! Se cruzar a Ponte Skyarrow a\npartir daqui, chegará à Cidade de{BE00}\nCastelia.
+1 = Nas batalhas, atacar primeiro é essencial!\nEntão, toma isto!{BE01}
+2 = Se um Pokémon segurar\nisto, às vezes ele ataca{BE00}\nantes do inimigo.{BE01}\nO nome do item\né Garra Rápida!
+3 = Tem gente obcecada por\ncertos itens.{BE01}\nE que paga muito dinheiro\npor eles!{BE01}\nVale a pena guardar\nos itens que você não usa{BE00}\npara vender a essas pessoas.

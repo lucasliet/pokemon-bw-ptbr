@@ -10,10 +10,10 @@
 10 = Se tiver um Fóssil, traga para mim!
 13 = Fóssil Raiz
 14 = Fóssil Garra
-15 = Fóssil Espiral
+15 = Fóssil Hélix
 16 = Fóssil Domo
-17 = Âmbar Velho
-18 = Fóssil de Armadura
+17 = Âmbar Antigo
+18 = Fóssil Armadura
 19 = Fóssil Crânio
 20 = Cancelar
 21 = M-Me desculpe. Receio que você\ntenha que voltar mais tarde.

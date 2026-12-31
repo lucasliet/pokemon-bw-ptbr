@@ -1,14 +1,14 @@
 11 = O que eu mais gosto de fazer hoje em dia\né caminhar sob a ponte!
-13 = Durante o dia, tomo banho de sol.\nDurante a noite, tomo banho de lua...{BE00}\nA natureza penetra no meu corpo.
+13 = Durante o dia, tomo banho de sol.\nDurante a noite, tomo banho de lua...{BE00}\nSinto a natureza no corpo todo.
 15 = Vou atravessar todas as pontes de Unova!
 17 = Derleth: Fiu fiu...\nFiuuuuuu fiu fiu...
-18 = Derleth: O que fere minha mente é\num som triste.{BE01}\nO que fere meu coração é\num vento frio da noite.
+18 = Derleth: O que fere minha alma é\num som triste.{BE01}\nO que fere meu coração é\num vento frio da noite.
 19 = Derleth: Fiu... Fiu...\nFfiuuu fiu...
-20 = Derleth: As únicas coisas que saem\npela minha boca são meus assobios e{BE00}\nreclamações sobre a minha vida.{BE01}\nEsta ponte é o ponto de encontro de\npessoas como eu, que adoram reclamar.
+20 = Derleth: Da minha boca\nsó saem assobios{BE00}\ne queixas da vida.{BE01}\nEsta ponte é o ponto de encontro de\npessoas como eu, que adoram reclamar.
 21 = Aickman: Que tal isto? Este som! Não mexe\ncom o seu coração? Com a sua mente?
-22 = Aickman: Eu sei que meu som não combina\ncom esta cidade, com este vilarejo.{BE01}\nMas eu... Eu não consigo mudar\nminha vida, meu estilo.
+22 = Aickman: Eu sei que meu som não combina\ncom esta cidade, com este lugar.{BE01}\nMas eu... Eu não consigo mudar\nminha vida, meu estilo.
 23 = Aickman: É meu melhor amigo. Ele conhece\ntoda a minha dor e as minhas lágrimas.
-24 = Aickman: V-você tem um grande brilho...\nUm brilho nos olhos.{BE01}\nPor favor, transforme nossas esperanças,\nnossos sonhos, em realidade.{BE01}\nBusque a glória e vá enfrentar o mundo!
+24 = Aickman: V-você tem um brilho...\nUm brilho nos olhos.{BE01}\nPor favor, realize as nossas\nesperanças e os nossos sonhos.{BE01}\nBusque a glória e vá enfrentar o mundo!
 25 = Russo: La la la la la...
 26 = Russo: Cof, cof!\nHmm, tem algo errado aqui.{BE01}\nEste microfone está desregulado.\nEu canto bem de verdade, prometo!
 27 = Russo: Testando...\nUm, dois, teste, teste, isso.
@@ -23,7 +23,7 @@
 36 = Você devia trabalhar aqui! O que acha?
 37 = Ah... Que pena, mas eu entendo!
 38 = Que ótimo! Fico muito feliz!{BE01}\nMas você já sabe\no que vai fazer?
-39 = Esta loja é uma lanchonete especial.\nVocê vai anotar os pedidos dos clientes.{BE01}\nDepois, eu preparo os sanduíches\nconforme os pedidos.{BE01}
+39 = Aqui funciona assim: você anota\nos pedidos dos clientes.{BE01}\nDepois, eu preparo os sanduíches\nconforme os pedidos.{BE01}
 40 = Você vai servir os sanduíches aos\nclientes que fizeram os pedidos.{BE01}\nPreste atenção para não entregá-los\naos clientes errados!{BE01}
 41 = Obrigado! Faça um ótimo trabalho!{BE01}
 42 = Obrigado! Faça um ótimo trabalho!
@@ -31,8 +31,8 @@
 44 = Muito bem! Obrigado! Me dê um instante\npara preparar os sanduíches.{BE01}
 45 = Os sanduíches estão prontos! Por favor,\nentregue-os aos clientes certos.
 46 = Acho que você esqueceu algumas pessoas.\nPor favor, anote o pedido de todo mundo!
-47 = Aqui está sua avaliação!\nSeu trabalho foi...{BE01}\nPerfeito! Os clientes também parecem\nestar satisfeitos.{BE01}
-48 = Tenho uma avaliação para você.\nSeu trabalho foi...{BE01}\nBem, você ainda precisa praticar.\nMas logo vai pegar o jeito!{BE01}
+47 = Hora da avaliação!\nSeu trabalho foi...{BE01}\nPerfeito! Os clientes também parecem\nestar satisfeitos.{BE01}
+48 = Hora da avaliação!\nSeu trabalho foi...{BE01}\nBem, você ainda precisa praticar.\nMas logo vai pegar o jeito!{BE01}
 49 = Este é um presente de agradecimento.\nVocê se esforçou muito!{BE01}
 50 = Por hoje é só. Ficarei feliz se\nvocê puder voltar amanhã!
 51 = Vai se demitir? Bem, tudo bem. Hoje não\nestá movimentado, então não tem problema.
@@ -64,4 +64,4 @@
 77 = Fruta Chesto
 78 = Você vai servir o sanduíche de\n{0109:0000} para este cliente?
 79 = Ponte da Vila
-80 = Restaurante Ponte da Vila Os sanduíches\nVillage são nossa especialidade!
+80 = Restaurante Ponte da Vila Sanduíches da\nVila são nossa especialidade!

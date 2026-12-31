@@ -1,6 +1,6 @@
-0 = Brycen: {0100:0000}!\nNós vamos contê-los aqui!{BE01}\nVocê segue na frente!{BE01}
-1 = Brycen: Estou bem, mas não há tempo!
-2 = Cheren: Isso não é nada! Mas são\nmesmo muitos deles...{BE01}\nAh, que baita chatice!{BE01}
+0 = Brycen: {0100:0000}!\nNós os seguramos aqui!{BE01}\nSiga em frente!{BE01}
+1 = Brycen: Estou bem! Vá, não há tempo!
+2 = Cheren: Isso não é nada! Mas são\nmesmo muitos deles...{BE01}\nAh, que amolação!{BE01}
 3 = Cheren: Por que você se esforça\ntanto assim?{BE01}\nDe onde vem essa força?
 5 = Equipe Plasma: Então esta é a\nverdadeira força de um Líder de Ginásio!
 6 = Equipe Plasma: Essa força...\nSerá que equivale à dos Sete Sábios?

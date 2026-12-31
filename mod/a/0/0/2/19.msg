@@ -30,10 +30,10 @@
 29 = Coliseu, Tripla\nNivelada
 30 = Coliseu, Tripla\nSem restrições, com Lançador
 31 = Coliseu, Tripla\nNivelada, com Lançador
-32 = Coliseu, Rotação\nSem restrições
-33 = Coliseu, Rotação\nNivelada
-34 = Coliseu, Rotação\nSem restrições, com Lançador
-35 = Coliseu, Rotação\nNivelada, com Lançador
+32 = Coliseu, Rotativa\nSem restrições
+33 = Coliseu, Rotativa\nNivelada
+34 = Coliseu, Rotativa\nSem restrições, com Lançador
+35 = Coliseu, Rotativa\nNivelada, com Lançador
 36 = Coliseu, Múltipla\nSem restrições
 37 = Coliseu, Múltipla\nNivelada
 38 = Coliseu, Múltipla\nSem restrições, com Lançador
@@ -44,12 +44,12 @@
 43 = Batalha Aleatória, Livre\nIndividual
 44 = Batalha Aleatória, Livre\nDupla
 45 = Batalha Aleatória, Livre\nTripla
-46 = Batalha Aleatória, Livre\nRotação
+46 = Batalha Aleatória, Livre\nRotativa
 47 = Batalha Aleatória, Livre\nBatalha com Lançador
 48 = Batalha Aleatória, Ranqueada\nIndividual
 49 = Batalha Aleatória, Ranqueada\nDupla
 50 = Batalha Aleatória, Ranqueada\nTripla
-51 = Batalha Aleatória, Ranqueada\nRotação
+51 = Batalha Aleatória, Ranqueada\nRotativa
 52 = Batalha Aleatória, Ranqueada\nBatalha com Lançador
 53 = Competição, Individual\nSem Lançador
 54 = Competição, Individual\nCom Lançador
@@ -57,5 +57,5 @@
 56 = Competição, Dupla\nCom Lançador
 57 = Competição, Tripla\nSem Lançador
 58 = Competição, Tripla\nCom Lançador
-59 = Competição, Rotação\nSem Lançador
-60 = Competição, Rotação\nCom Lançador
+59 = Competição, Rotativa\nSem Lançador
+60 = Competição, Rotativa\nCom Lançador

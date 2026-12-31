@@ -49,8 +49,8 @@
 48 = {0201:0002}/{0201:0001}/20{0201:0000}\n{FF00:0002}{0105:0004}{FF00:0000}\nAparentemente chegou no Nv. {0202:0003}\napós uma longa viagem no tempo.\nEncontro por destino.
 49 = {0201:0002}/{0201:0001}/20{0201:0000}\nTeve um encontro por destino\nem {FF00:0002}um lugar especial{FF00:0000}.\nÉ um Pokémon mítico.\nTente levá-lo à {FF00:0002}Cidade de Castelia{FF00:0000}.
 50 = {0201:0002}/{0201:0001}/20{0201:0000}\nEncontro por destino. Finalmente\nencontrou seu amigo Zorua na\n{FF00:0002}Cidade de Castelia{FF00:0000}.
-51 = {0201:0002}/{0201:0001}/20{0201:0000}\nTeve um encontro por destino\nem {FF00:0002}um lugar especial{FF00:0000}.\nÉ um Pokémon lendário. Leve-o\nao {FF00:0002}Bosque dos Perdidos{FF00:0000}.
-52 = {0201:0002}/{0201:0001}/20{0201:0000}\nEncontro por destino.\nDerrotou a ilusão de Zoroark\nem {FF00:0002}Bosque dos Perdidos{FF00:0000}.
+51 = {0201:0002}/{0201:0001}/20{0201:0000} Teve\num encontro por destino\nem {FF00:0002}um lugar especial{FF00:0000}.\nÉ um Pokémon lendário.\nLeve-o ao {FF00:0002}Floresta Lostlorn{FF00:0000}.
+52 = {0201:0002}/{0201:0001}/20{0201:0000} Encontro\npor destino. Derrotou\na ilusão de Zoroark\nem {FF00:0002}Floresta Lostlorn{FF00:0000}.
 53 = Adora comer.
 54 = Costuma cochilar.
 55 = Costuma espalhar coisas.

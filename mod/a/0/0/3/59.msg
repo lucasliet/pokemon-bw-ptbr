@@ -2,10 +2,10 @@
 1 = Ah, entendi.\nPor favor, volte se mudar de ideia.
 2 = Certo! Vamos começar.{BE01}
 3 = Fazer massagem no Ovo?\nPode ser cedo demais para isso.
-4 = Pronto. Tudo feito!{BE01}\nA massagem deixou seu Pokémon\nbem mais amigável com você!
-5 = Pronto. Tudo feito!{BE01}\nA massagem deixou seu Pokémon\nmais amigável com você!
-6 = Pronto. Tudo feito!{BE01}\nA massagem deixou seu Pokémon\num pouco mais amigável com você!
+4 = Pronto. Terminei!{BE01}\nA massagem deixou seu Pokémon\nbem mais apegado a você!
+5 = Pronto. Terminei!{BE01}\nA massagem deixou seu Pokémon\nmais apegado a você!
+6 = Pronto. Terminei!{BE01}\nA massagem deixou seu Pokémon\num pouco mais apegado a você!
 7 = Desculpe!\nA massagem de antes me deixou sem energia.{BE01}\nVolte amanhã, por favor!
 8 = Quando os Pokémon ficam felizes,\neu fico feliz, e dou risada!{BE01}\nQuando os Pokémon me veem rindo,\neles também ficam felizes!
 9 = Gahoohoo!
-10 = Daqui é difícil assistir TV.\nMas isso não é da sua conta.
+10 = Daqui é difícil assistir TV.\nNão que isso seja da sua conta.

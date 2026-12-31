@@ -1,4 +1,4 @@
-0 = Nossa, as Insígnias que existem na região\nde Unova! Quer ouvir sobre elas?
+0 = Ah, as Insígnias da região\nde Unova! Quer que eu fale delas?
 1 = Combinado. Se quiser saber\nsobre elas, volte depois.
 2 = Com a Insígnia Trio, Pokémon até o Nv. 20\nobedecerão a você sem questionar.{BE01}
 3 = Com a Insígnia Básica, Pokémon até o\nNv. 30 obedecerão a você sem questionar.{BE01}

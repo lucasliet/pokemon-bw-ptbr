@@ -4,7 +4,7 @@
 6 = {0109:0000} custa {0203:0002} BP.\nTudo bem?
 7 = Não. {0201:0000}, {0107:0001}?\nVai dar ${0204:0002}. Tudo bem?
 8 = Não. {0201:0000}, {0107:0001}?\nVai dar {0203:0002} BP. Tudo bem?
-9 = Aqui está!\nObrigado!{BE05:0001}{BE01}\nVocê guardou {0109:0000}\nno Estojo de {0112:0001}.{BE01}
+9 = Aqui está!\nObrigado!{BE05:0001}{BE01}\nVocê guardou {0109:0000}\nno bolso de {0112:0001}.{BE01}
 10 = Você não pode levar mais desse item.{BE01}
 11 = Cancelar
 13 = {0201:0001} BP

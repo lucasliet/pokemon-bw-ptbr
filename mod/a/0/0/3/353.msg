@@ -1,5 +1,5 @@
 1 = Você só tem um Pokémon?\nE ainda se chama Treinador?{BE01}\nBem, é perigoso demais para\ncontinuar por aqui!{BE01}
-2 = Vamos unir nossas forças e dar o\nnosso melhor, então fique para ver!{BE01}
+2 = Vamos unir nossas forças e dar o\nnosso melhor, então se prepare!{BE01}
 3 = Humm...\nUm mais um é dois, né?{BE01}
 4 = Talvez eu tivesse vencido se tivesse usado\numa Poção em algum momento.
 5 = É difícil vencer uma Batalha Dupla se\num Pokémon desmaiar.
@@ -21,15 +21,15 @@
 21 = Bianca: Por favor, {0100:0000}.{BE01}\nA Equipe Plasma levou aquele Pokémon.\nRecupere-o!
 22 = Bianca: Por favor, {0100:0000}.{BE01}\nA Equipe Plasma levou aquele Pokémon.\nRecupere-o!{BE01}
 23 = Menina: Ah, por que eles\nroubam os Pokémon das pessoas?
-24 = Cheren: Eles entraram aqui!{BE01}\n{0100:0000}, os PS do seu Pokémon estão bem\ne você está pronto, certo?
+24 = Cheren: Eles entraram aqui!{BE01}\n{0100:0000}, os PS do seu Pokémon estão bem\ne podemos ir, certo?
 25 = Então vamos.{BE01}
 26 = Eu nunca me perdoaria se perdêssemos\npara esses bandidos que{BE00}\nroubam os Pokémon das pessoas!{BE01}\nVou esperar aqui. Prepare-se logo!
 27 = Eu nunca me perdoaria se perdêssemos\npara esses bandidos que{BE00}\nroubam os Pokémon das pessoas!{BE01}\nVou esperar aqui. Prepare-se logo!{BE01}
-28 = Cheren: {0100:0000}, os PS do seu Pokémon\nestão bem e você está pronto, certo?
+28 = Cheren: {0100:0000}, os PS do seu Pokémon\nestão bem e podemos ir, certo?
 29 = Bianca: {0100:0000}, muito obrigada!\nVocês dois recuperaram o Pokémon dela!{BE01}\nQue sorte a minha ter amigos como vocês!{BE01}
-30 = Menina: Obrigado, moço! Por favor,\naceite isto como agradecimento.{BE01}
-31 = Menina: Obrigado, moça! Por favor,\naceite isto como agradecimento.{BE01}
-32 = Bianca: Uau! São Heal Balls!{BE01}\nElas recuperam completamente o Pokémon\ncapturado na hora! Que gentileza!{BE01}\nVou acompanhar a menina até em casa.\nAté mais, {0100:0000}. Tchau!{BE01}
+30 = Menina: Obrigada, moço! Por favor,\naceite isto como agradecimento.{BE01}
+31 = Menina: Obrigada, moça! Por favor,\naceite isto como agradecimento.{BE01}
+32 = Bianca: Uau! São Bolas Cura!{BE01}\nElas recuperam completamente o Pokémon\ncapturado na hora! Que gentileza!{BE01}\nVou acompanhar a menina até em casa.\nAté mais, {0100:0000}. Tchau!{BE01}
 33 = Cheren: {0100:0000}, pare!{BE01}
 34 = Aquela grama escura ali...{BE01}\nDe vez em quando, dois Pokémon\naparecem ao mesmo tempo.{BE01}
 35 = Ou seja, é bom tomar cuidado\nna grama mais escura.{BE01}\nVou seguir para a Cidade de Nacrene.{BE01}
@@ -40,5 +40,5 @@
 40 = Nossa combinação perfeita deixa todos\nos outros Treinadores nervosos!
 41 = Às vezes eles deixam\na gente brincar com Pokémon!
 42 = Rota 3
-44 = Dicas de Treinador!{BE01}\n\nO Pokémon no topo à esquerda\nda lista de Pokémon é importante!{BE01}\nO Pokémon colocado ali é o primeiro\na entrar numa batalha Pokémon!
-45 = Creche Pokémon\nCuidamos dos Seus Preciosos Pokémon
+44 = Dicas de Treinador!{BE01}\nO primeiro Pokémon\nda lista, no alto\nà esquerda, é importante!{BE01}\nO Pokémon colocado ali é o primeiro\na entrar numa batalha Pokémon!
+45 = Creche Pokémon Cuidamos\ndos seus queridos Pokémon

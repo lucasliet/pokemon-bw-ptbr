@@ -7,8 +7,8 @@
 6 = Ghetsis...\nOnde ele arranjou essas coisas?{BE00}\nPara que ele planejava usá-las?{BE00}\nPor que ele deu isso a você?{BE00}\nAgora não tem como saber.{BE01}\nEle está te testando?\nOu... está te usando?{BE01}
 7 = Nós, a Tríade das Sombras, sempre fomos\ne sempre seremos os{BE00}\nservos leais de Ghetsis.{BE01}\nE as ambições de Ghetsis nunca cessarão!{BE01}
 8 = Nunca mais nos encontraremos.{BE01}\nAdeus!{BE01}
-9 = Você vem ver o famoso show do Patrat\nem Ponte Maravilhosa?
-10 = Beleza!\nVou ficar super animado!{BE01}
+9 = Você vem ver o famoso show do Patrat\nna Ponte Maravilhosa?
+10 = Beleza! Vou\nficar superanimado!{BE01}
 11 = Ah... Tenho certeza de que você vai\nse divertir muito, então volte outra hora!
 12 = Todos os Patrat, prontos!\nTodo mundo se reúna!{BE01}
 13 = O Patrat que eu quero que você siga\nhoje é...{BE01}
@@ -18,9 +18,9 @@
 17 = Este aqui... o pequenino Patrat com a\nmaior barriga!{BE01}\nEle está com {0109:0000}!\nPreparar, apontar, já!{BE01}
 18 = Beleza! Encontre o Patrat que\neu pedi para você seguir!
 19 = Esse Patrat está com\n{0109:0000}, né?
-20 = Você é...\n...{BE00}\n...{BE00}\n...{BE00}\ncompletamente certo!{BE01}\nReceba seu prêmio, {0109:0000},\ndaquele Patrat!{BE01}
-21 = Você é...\n...{BE00}\n...{BE00}\n...{BE00}\ninconcebivelmente errado! Sinto muito...{BE01}
-22 = Isso marca o grande final do\nnosso show do Patrat!{BE00}\nObrigado a todos!{BE01}
+20 = E a resposta\nestá...{BE00}\n... ...{BE00}\n...{BE00}\ncertíssima!{BE01}\nReceba seu prêmio, {0109:0000},\ndaquele Patrat!{BE01}
+21 = E a resposta\nestá...{BE00}\n... ... ...{BE00}\nerradíssima!{BE00}\nSinto muito...{BE01}
+22 = E assim termina o\nnosso show do Patrat!{BE00}\nObrigado a todos!{BE01}
 23 = Quer ver o Patrat de novo?{BE01}\nTem muitos preparativos e\ncoisas para fazer, então volte amanhã!
 24 = Skreeet?
 25 = Homem: Filho! Tenho uma oferta\npara VOCÊ! E só para você.{BE01}\nEsta é sua chance. Vou vender para você o\nPokémon Magikarp secreto...{BE00}\nPor incríveis $500!{BE01}\nQue tal? Interessado?

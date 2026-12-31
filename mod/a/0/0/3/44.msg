@@ -1,10 +1,10 @@
-0 = Boas-vindas ao Royal Unova!{BE01}\nA paisagem é deslumbrante,\nas batalhas são empolgantes.{BE01}\nA passagem custa $1.000.\nGostaria de embarcar?
-1 = O Royal Unova parte uma vez por dia,\nsomente à noite.{BE00}\nÉ um navio de cruzeiro.{BE01}
+0 = Boas-vindas ao Royal Unova!{BE01}\nPaisagem deslumbrante e\nbatalhas empolgantes esperam por você.{BE01}\nA passagem custa $1.000.\nGostaria de embarcar?
+1 = O navio de cruzeiro Royal\nUnova parte uma vez{BE00}\npor dia, somente à noite.{BE01}
 2 = O Royal Unova só opera\nà noite.{BE00}\nPor favor, volte outra vez.
 3 = Sinto muito, você não tem dinheiro\nsuficiente. Por favor, volte outra vez.
 4 = A passagem custa $1.000.\nGostaria de embarcar?
-5 = O navio passa sob uma grande ponte\nchamada Ponte Flecha Celeste, na região de{BE00}\nUnova, depois dá meia-volta na Ponte{BE00}\nMaravilhosa e retorna à Cidade de Castelia.{BE01}\nAvisaremos quando for hora de partir,\nsoando o apito cinco vezes.{BE01}
-6 = Do convés do mundialmente famoso Royal\nUnova, aprecie uma vista espetacular.{BE01}\nE as cabines dos passageiros estão cheias\nde Treinadores que adoram batalhar.{BE01}\nAproveite tanto a vista\nquanto as batalhas!{BE01}\nComo o C-Gear pode interferir nos sinais\nde rádio ou instrumentos do navio,{BE00}\npedimos que não o utilize.{BE00}\nAgradecemos.{BE01}
+5 = O navio passa sob uma grande ponte\nchamada Ponte Skyarrow, na região de{BE00}\nUnova, depois dá meia-volta na Ponte{BE00}\nMaravilhosa e retorna à Cidade de Castelia.{BE01}\nAvisaremos quando for hora de partir,\nsoando o apito cinco vezes.{BE01}
+6 = Aprecie uma vista espetacular do convés\ndo mundialmente famoso Royal Unova.{BE01}\nE as cabines dos passageiros estão cheias\nde Treinadores que adoram batalhar.{BE01}\nAproveite tanto a vista\nquanto as batalhas!{BE01}\nComo o C-Gear pode interferir nos sinais\nde rádio ou instrumentos do navio,{BE00}\npedimos que não o utilize.{BE00}\nAgradecemos.{BE01}
 7 = O C-Gear será desligado.\nTudo bem?
 8 = Partiremos do porto em breve.\nBoa viagem!{BE01}
 9 = Claro.\nVolte sempre.

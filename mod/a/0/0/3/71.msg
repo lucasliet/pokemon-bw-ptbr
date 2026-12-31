@@ -7,10 +7,10 @@
 6 = Por favor, me diga como se sente\nquando perde uma batalha.{BE01}
 7 = Por favor, me diga como se sente\nquando vence uma batalha!{BE01}
 8 = Por favor, me diga como se sente\nquando se torna Nº 1!{BE01}
-9 = Entendi! Agradeço!\n{011C:0000}, é...
+9 = Entendi! Obrigado!\n{011C:0000}, é...
 10 = Ah, você prefere não dizer?\nTudo bem, então...
-11 = Agradeço! Quer me contar seus outros\nsentimentos também?
-12 = Entendi! Agradeço!
+11 = Obrigado! Quer me contar seus outros\nsentimentos também?
+12 = Entendi! Obrigado!
 13 = APRESENTAÇÃO
 14 = QUANDO VENCE
 15 = QUANDO PERDE

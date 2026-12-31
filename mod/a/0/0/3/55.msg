@@ -1,9 +1,9 @@
-0 = Meu nome é Mr. Lock.{BE01}\nSou um palhaço mágico que consegue\nabrir qualquer coisa.{BE01}\nSeu nome é {0100:0000}.\nCertamente nos veremos de novo.
+0 = Meu nome é Mr. Lock.{BE01}\nSou um palhaço mágico que consegue\nabrir qualquer coisa.{BE01}\nSeu nome é {0100:0000}.\nCom certeza nos veremos de novo.
 1 = Você tem uma Cápsula Lacrada na Mochila...{BE01}\nSou a única pessoa no mundo inteiro\nque consegue abrir a cápsula.{BE01}\nPosso abri-la num piscar de olhos!{BE01}
-2 = Olhe! Como pode ver, abri rapidamente\ne com precisão!{BE01}\nDentro da cápsula...\nO que seu coração mais deseja...{BE00}\numa MT!{BE01}
+2 = Olhe! Como pode ver, abri rapidamente\ne com precisão!{BE01}\nDentro da cápsula...\nAquilo que seu coração{BE00}\nmais deseja... uma MT!{BE01}
 3 = Hm. Há uma carta junto com\na MT...{BE01}
 4 = “Confio a MT que está na Cápsula Lacrada\na um Treinador de confiança da região{BE00}\nde Unova.{BE01}\nNão permita que ela caia nas mãos de\nvilões como a Equipe Rocket...”{BE01}
-5 = Há mais algo escrito aqui...{BE01}\n“MT95 é Rosnado.\nÉ um ataque especial do tipo Sombrio{BE00}\ne reduz o Atq. Esp. dos inimigos.”{BE01}\nEntão é isso... um golpe que testa\no senso de quem o usa!
+5 = Há mais algo escrito aqui...{BE01}\n“MT95 é Rosnado.\nÉ um ataque especial do tipo Sombrio{BE00}\ne reduz o Atq. Esp. dos inimigos.”{BE01}\nEntão é isso... um golpe que põe à prova\no bom senso de quem o usa!
 6 = Mesmo tendo aberto a Cápsula Lacrada, não\nconsigo destrancar um coração fechado.{BE01}\nSou mesmo um palhaço triste...
 7 = Inventei uma máquina especial em segredo.{BE01}\nSó as pessoas que conhecem a senha\nsecreta podem usá-la.{BE01}
 8 = E tem mais!{BE01}

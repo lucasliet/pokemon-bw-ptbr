@@ -1,4 +1,4 @@
-0 = Alder: Esta sala é o Hall da Fama.{BE01}\nEla existe para homenagear os Treinadores\ne Pokémon que demonstraram sua{BE00}\nforça extraordinária e bondade.{BE01}
+0 = Alder: Esta sala é o Hall da Fama.{BE01}\nEla existe para homenagear os Treinadores\ne Pokémon que mostraram uma{BE00}\nforça e uma bondade extraordinárias.{BE01}
 1 = Alder: Por mais que eu venha aqui,\nsempre fico impressionado com os nomes{BE00}\ngravados neste lugar.{BE01}
 2 = Ora, ora, {0100:0000}.{BE01}
 3 = Ora, ora, {0100:0000}.{BE01}

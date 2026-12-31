@@ -1,7 +1,7 @@
-0 = Bem-vindos!\nBem-vindos à minha festa!{BE01}\nAproveitem para conversar\ncom todo mundo!
-1 = Consegui comprar um carro!{BE01}\nAgora a próxima cidade está\nao meu alcance, mesmo sem Insígnias!{BE01}\nA não ser que eu seja reprovado\nno exame para tirar carteira...
+0 = Boas-vindas!\nBoas-vindas à minha festa!{BE01}\nAproveitem para conversar\ncom todo mundo!
+1 = Consegui comprar um carro!{BE01}\nAgora a próxima cidade está\nao meu alcance, mesmo sem Insígnias!{BE01}\nA não ser que eu seja reprovado\nno exame para tirar a carteira...
 2 = Olá. Já provou um Cone de Castelia?{BE01}\nConsegui comprar um na terça-feira, mas\né muito difícil encontrar!
-3 = Ei, Treinador!\nOlha só meus movimentos!{BE01}\nJá foi à próxima cidade?\nAprendi este movimento no{BE00}\nMusical de lá.{BE00}\nLegal, né?
+3 = Ei, Treinador!\nOlha só meus passos!{BE01}\nJá foi à próxima cidade?\nAprendi este passo no{BE00}\nMusical de lá.{BE00}\nLegal, né?
 4 = Ahhh! Seus Pokémon são tão adoráveis!{BE01}\nTambém quero Pokémon fofos, para\npoder usar isto!{BE01}
 5 = Este golpe deixa seu Pokémon\nencantador demais!{BE01}\nTodos os Pokémon do sexo oposto\nvão se apaixonar!
 6 = Você viu o vestido que a\nsupermodelo Elesa estava usando?{BE01}
@@ -9,5 +9,5 @@
 8 = Meu namorado não consegue sair da cama\nde manhã...{BE01}\nEle demora tanto para levantar que pedi\nao Pokémon dele que usasse{BE00}\nTapa Despertador nele!
 9 = Ciao!\nTi stai divertendo?{BE01}\nNon sentirti in imbarazzo.\nParla pure con chi vuoi.
 10 = É difícil levantar na manhã seguinte\na um dia tão divertido como hoje.
-11 = Pedi ao meu Pokémon que usasse Cantar\nem vez de programar o despertador.{BE01}\nMas não consigo levantar de jeito nenhum.\nNão sei por quê.
+11 = Pedi ao meu Pokémon que usasse Cantar\nem vez de programar o despertador.{BE01}\nMas não consigo levantar de jeito nenhum.\nPor que será?
 12 = Es la primera vez que vengo aquí!{BE01}\nPero este precioso paisaje hace\nque me sienta como en casa!{BE01}\nLa próxima vez traeré a mis amigos!

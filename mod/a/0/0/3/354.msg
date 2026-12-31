@@ -1,8 +1,8 @@
-0 = Eu sou a filha do casal que\ncuida da Creche Pokémon{BE00}\naqui ao lado!{BE01}\nÉ bem fofo, né?{BE01}\nPais e filha trabalhando juntos para\ncriar os pequenos.{BE01}\nAjudar Pokémon e pessoas a crescerem\nsaudáveis é uma coisa maravilhosa!
+0 = Eu sou a filha do casal que\ncuida da Creche Pokémon{BE00}\naqui ao lado!{BE01}\nÉ bem fofo, né?{BE01}\nPais e filha trabalhando juntos para\ncuidar dos pequenos.{BE01}\nAjudar Pokémon e pessoas a crescerem\nsaudáveis é uma coisa maravilhosa!
 1 = Você conhece Batalhas Duplas?
 2 = Ah, adoro explicar como tudo funciona.{BE01}\nBem, uma Batalha Dupla é uma batalha\nPokémon com dois Pokémon de cada lado.{BE01}\nEscolher dois que combinem bem é essencial.
 3 = Você já tem uma Insígnia de Ginásio, afinal.{BE01}\nEntão já sabe bem que Batalhas Duplas\nsão batalhas Pokémon em que cada lado{BE00}\nusa dois Pokémon!
-4 = Sério. Garotos são todos umas crianças.
+4 = Fala sério. Garotos são tão infantis.
 5 = Isso! Isso!
 6 = Rrrraaaaar!{BE01}\nEu corro! Você vem atrás?\nVocê corre! Será que eu vou atrás?{BE01}\nMude o seu ponto de vista,\ne a realidade muda.
 7 = Seus Pokémon estão cheios de energia!

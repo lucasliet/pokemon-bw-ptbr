@@ -1,4 +1,4 @@
-0 = Bem-vindo ao Musical Pokémon!{BE01}\nAqui você pode participar\nsozinho de um musical.{BE01}\nQuer participar?
+0 = Boas-vindas ao Musical Pokémon!{BE01}\nAqui você pode participar\nsozinho de um musical.{BE01}\nQuer participar?
 1 = Ótimo! Por aqui, por favor!{BE01}
 2 = Volte sempre.
 3 = De qual espetáculo você gostaria\nde participar?
@@ -9,8 +9,8 @@
 8 = {0100:0000}! Esse musical foi\no melhor de todos!{BE01}\nFiquei cheio de energia! Volte\ne se apresente para nós outra vez!
 9 = Ah, essa apresentação foi inspiradora!{BE01}\nTinha tanta esperança e tantos sonhos!\nSenti que podia escalar montanhas!
 10 = {0100:0000}! Que espetáculo hoje!{BE01}\nFico emocionado, não importa quantas\nvezes vejo sua apresentação!
-11 = Todo mundo no trabalho está falando\ndo musical, e é tudo graças a você!{BE01}\nAdoramos seu visual inovador.\nVocê é nossa musa da moda!
-12 = Que bom que pude ver seu Pokémon\nno palco. Estou transbordando de emoção!{BE01}\nNão estou exagerando!
+11 = Todo mundo no trabalho está falando\ndo musical, e é tudo graças a você!{BE01}\nAdoramos seu visual inovador.\nVocê é nossa inspiração na moda!
+12 = Que bom que pude ver seu Pokémon\nno palco. Estou transbordando de emoção!{BE01}\nE não é exagero!
 13 = Sua apresentação... Antes que eu\npercebesse, já estava envolvido.{BE01}\nÉ quase como se tivesse algum\npoder estranho...
 14 = Suas apresentações são tão artísticas!{BE01}\nSe um artista como eu diz isso,\npode acreditar!
 15 = Ah, {0100:0000}, {0100:0000}...{BE01}\nEstou tão emocionado que nem sei\no que dizer...{BE01}\nAceite este adereço\ncomo prova do meu carinho!{BE01}
@@ -19,8 +19,8 @@
 18 = {0100:0000}! Esse musical foi\no melhor de todos!{BE01}\nFiquei cheio de energia! Volte\ne se apresente para nós outra vez!{BE01}\nEi, talvez você possa usar este\nadereço na próxima vez!{BE01}
 19 = Ah, essa apresentação foi inspiradora!{BE01}\nTinha tanta esperança e tantos sonhos!\nSenti que podia escalar montanhas!{BE01}\nTome, isto é para você. Obrigado\npela inspiração!{BE01}
 20 = {0100:0000}! Que espetáculo hoje!{BE01}\nFico emocionado, não importa quantas\nvezes vejo sua apresentação!{BE01}\nAdoraria ver você usando isto no palco!{BE01}
-21 = Todo mundo no trabalho está falando\ndo musical, e é tudo graças a você!{BE01}\nAdoramos seu visual inovador.\nVocê é nossa musa da moda!{BE01}\nQuem sabe você não inclui este adereço\nem um dos seus visuais incríveis!{BE01}
-22 = Que bom que pude ver seu Pokémon\nno palco. Estou transbordando de emoção!{BE01}\nNão estou exagerando!{BE01}\nTome, aceite esta pequena lembrança\ncomo agradecimento.{BE01}
+21 = Todo mundo no trabalho está falando\ndo musical, e é tudo graças a você!{BE01}\nAdoramos seu visual inovador.\nVocê é nossa inspiração na moda!{BE01}\nQuem sabe você não inclui este adereço\nem um dos seus visuais incríveis!{BE01}
+22 = Que bom que pude ver seu Pokémon\nno palco. Estou transbordando de emoção!{BE01}\nE não é exagero!{BE01}\nTome, aceite esta pequena lembrança\ncomo agradecimento.{BE01}
 23 = Sua apresentação... Antes que eu\npercebesse, já estava envolvido.{BE01}\nÉ quase como se tivesse algum\npoder estranho...{BE01}\nEncantei isto para que seja útil.{BE01}
 24 = Suas apresentações são tão artísticas!{BE01}\nSe um artista como eu diz isso,\npode acreditar!{BE01}\nAqui está um novo adereço para sua arte!{BE01}
 25 = Na verdade, essa pessoa não existe...
@@ -38,14 +38,14 @@
 38 = Tornar-se líder
 39 = Entrar no grupo
 40 = Cancelar
-43 = Bem-vindo ao Musical Pokémon!{BE01}\nAqui você e seus amigos podem\nse apresentar juntos!{BE01}\nQuer participar?
+43 = Boas-vindas ao Musical Pokémon!{BE01}\nAqui você e seus amigos podem\nse apresentar juntos!{BE01}\nQuer participar?
 44 = Desculpe, mas você não tem nenhum\nPokémon apto na equipe.{BE01}\nVolte com outros\nPokémon, por favor!{BE01}
 46 = Quer usar a comunicação\ninfravermelha ou{BE00}\na comunicação sem fio do DS?
 47 = Comunicação infravermelha
 48 = Comunicação sem fio do DS
-50 = Quer iniciar a\nComunicação Infravermelha e a{BE00}\nComunicação sem fio DS?
-51 = Um de vocês vai ser o líder.\nEssa pessoa vai escolher o show{BE00}\nque vocês vão apresentar!{BE01}\nOs outros membros devem escolher\n“Entrar no grupo.”
-52 = Iniciar Comunicação sem fio DS?
+50 = Quer iniciar a Comunicação\nInfravermelha e a{BE00}\nComunicação sem Fio do DS?
+51 = Um de vocês vai ser o líder.\nEssa pessoa vai escolher o show{BE00}\nque vocês vão apresentar!{BE01}\nOs outros membros devem escolher\n“Entrar no grupo”.
+52 = Iniciar a Comunicação sem Fio do DS?
 53 = Agradecemos por esperar.\nPor aqui, por favor!{BE02:003C}
 54 = Participar do musical?
 56 = Boas-vindas ao Musical Pokémon!{BE01}\nEste é um camarim só para fantasiar.\nQuer fantasiar o seu Pokémon?
@@ -58,7 +58,7 @@
 63 = Você pode entrar no musical em qualquer\numa das três recepções.{BE01}\nA recepção do centro é para\nparticipar por conta própria.{BE01}\nQuando participa por conta própria, outros\nTreinadores de toda a região{BE00}\nde Unova se juntam a você.{BE01}\nSe quiser fazer um musical com seus\namigos, vá à recepção da esquerda.{BE01}\nVocês escolherão um Líder que vai\ndecidir qual show apresentar,{BE00}\ne os outros entrarão no grupo.{BE01}\nA recepção da direita é apenas\npara fantasiar.{BE01}
 64 = Pokémon Elegíveis
 65 = Os Pokémon que vão participar do\nmusical são escolhidos da sua equipe na{BE00}\nrecepção.{BE01}\nPor causa do formato, alguns Pokémon têm\ndificuldade para usar certos adereços.{BE01}\nSe tiver dúvida, experimente a fantasia\nno camarim antes!{BE01}
-66 = fantasia
+66 = Fantasia
 67 = Ah, a fantasia é minha parte favorita! É lá\nque você põe os adereços que juntou{BE00}\nno Pokémon que vai se apresentar.{BE01}\nDependendo do Pokémon, dá para colocar\nos adereços em lugares diferentes.{BE01}\nQuando usa adereços que combinam com o\ntema do show escolhido, o público{BE00}\nnota ainda mais o seu Pokémon!{BE01}\nÀs vezes um adereço fora do tema\ntambém faz o seu Pokémon se{BE00}\ndestacar.{BE01}\nSe quiser ter uma ideia, observe como\nas outras pessoas fazem a fantasia e{BE00}\ndepois tente você também!{BE01}
 68 = Shows
 69 = Você pode escolher qual show apresentar\nquando participa do musical.{BE01}\nOs Treinadores não precisam dar ordens,\nmas se o seu Pokémon estiver segurando{BE00}\num adereço nos braços, poderá usá-lo{BE00}\npara se exibir e encantar o público.{BE01}\nDependendo da fantasia que você fizer,\nas reações da plateia vão{BE00}\nmudar!{BE01}

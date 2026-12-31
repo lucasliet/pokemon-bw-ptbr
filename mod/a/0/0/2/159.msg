@@ -130,7 +130,7 @@
 129 = Enviando {0102:0000} para {0100:0001}.\nTchau, {0102:0000}!
 130 = Devolvendo {0102:0000} para {0100:0001}.\nTchau, {0102:0000}!
 131 = {0102:0001} voltou\nde {0100:0000}!
-132 = Bem-vindo de volta, {0102:0001}!
+132 = Boas-vindas de volta, {0102:0001}!
 133 = TROCA DESEJADA
 134 = Escolha o Pokémon que quer oferecer.\nVocê pode selecionar até três Pokémon.
 135 = Sua seleção está boa?

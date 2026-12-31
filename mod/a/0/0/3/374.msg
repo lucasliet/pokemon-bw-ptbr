@@ -14,6 +14,6 @@
 13 = Meu antigo companheiro descansa\naqui, na Torre Celestial.{BE01}\nFoi o primeiro Pokémon\nque recebi quando me tornei Treinador.{BE01}\nVenho aqui tocar o sino\ne confortar seu espírito.{BE01}
 14 = Era um Pokémon forte.\nCorajoso, nobre e gentil...{BE01}\nJuntos, perseguimos a força\nobsessivamente... Sem sequer{BE00}\nconhecer o significado da força.{BE01}
 15 = Mas, assim como toda história\ntem um começo e um fim,{BE00}\ntoda vida também chega ao fim...{BE01}\nFoi então que entendi que\na força não é algo que{BE00}\npermanece igual para sempre.{BE01}
-16 = Mas a alegria de conviver com\nPokémon--essa é verdadeira.{BE01}\nPara espalhar essa mensagem, deixei\na Liga Pokémon e continuei viajando...{BE01}\nIsso mesmo! Viajar é maravilhoso.{BE01}\nConheci muitos Pokémon diferentes,\nmuitos Treinadores diferentes,{BE00}\ne agora conheci todos vocês.{BE01}
+16 = Mas a alegria de conviver com\nPokémon, essa é verdadeira.{BE01}\nPara espalhar essa mensagem, deixei\na Liga Pokémon e continuei viajando...{BE01}\nIsso mesmo! Viajar é maravilhoso.{BE01}\nConheci muitos Pokémon diferentes,\nmuitos Treinadores diferentes,{BE00}\ne agora conheci todos vocês.{BE01}
 17 = Ainda há muitos Treinadores e\nPokémon para conhecer pelo mundo!{BE01}\n{0100:0000}! Saia por aí e conheça\no máximo que puder!{BE01}
 18 = Bem, {0100:0000}, vou esperar\npor você na Liga Pokémon!{BE01}

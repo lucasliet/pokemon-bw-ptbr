@@ -4,5 +4,5 @@
 3 = Acabei de jogar a MT56 Arremessar!{BE01}\nVocê arremessa um item para\ncausar dano ao alvo, e o dano muda{BE00}\ndependendo do item que você arremessa!
 4 = Rota 9
 5 = Shopping Nine\nColorido e maravilhoso!
-6 = Dica de Treinador!{BE01}\n\nTente apertar SELECT enquanto\norganiza sua PC Box.{BE01}\nIsso permite mover seus Pokémon\npor aí com mais facilidade!
-7 = Ponte Ferroviária\nA famosa ponte ferroviária de Unova
+6 = Dica de Treinador!{BE01}\nTente apertar\nSELECT enquanto\norganiza sua Caixa do PC.{BE01}\nAssim fica mais fácil\nmover seus Pokémon!
+7 = Ponte Tubeline A famosa\nponte ferroviária de Unova
