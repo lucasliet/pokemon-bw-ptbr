@@ -21,7 +21,7 @@ Como Pokémon Black e White nunca tiveram tradução oficial em português, o mo
 
 - Toda a história, diálogos de campo, mensagens de batalha, menus, Pokédex, descrições, títulos dos Musicais e os créditos originais do jogo (com apenas *Entralink* traduzido para *Conectamundos* em `a/0/0/2/177.msg`).
 - Nomes de golpes, habilidades, itens (com artigos e plurais), locais, fitas, classes de treinadores, artigos de espécies e expressões do Easy Chat (`a/0/0/2/100..125`).
-- A interface do próprio eidos (`ui_text.txt`, com 1.844 rótulos).
+- A interface do próprio eidos (`ui_text.txt`, com 2.139 rótulos).
 - Imagens com texto traduzido (títulos, botões e menus gráficos), reaproveitadas da tradução da **Elite dos Quatro Traduções**.
 
 ## Diferença em relação à tradução da Elite dos Quatro (Versão Preta)
@@ -49,7 +49,7 @@ Este projeto **não é uma cópia** da [Pokémon Versão Preta](https://github.c
 ## Como instalar
 
 - **Pelo gerenciador de mods / launcher:** instale ou atualize diretamente pelo catálogo.
-- **Manualmente:** baixe `pokemon-bw-ptbr-v1.2.0.zip` na página de [Releases](https://github.com/lucasliet/pokemon-bw-ptbr/releases) e extraia a pasta `ptbr` dentro de `profiles/Black/mods/` (ou `profiles/White/mods/`).
+- **Manualmente:** baixe `pokemon-bw-ptbr-v1.2.1.zip` na página de [Releases](https://github.com/lucasliet/pokemon-bw-ptbr/releases) e extraia a pasta `ptbr` dentro de `profiles/Black/mods/` (ou `profiles/White/mods/`).
 - Se você já tinha instalado uma pasta `ptbr` manualmente antes, apague a versão antiga antes de copiar a nova para não carregar a tradução em duplicidade.
 
 ## Limitações conhecidas
